@@ -1,5 +1,7 @@
 # Global statistical resolution of positive kinetic mixtures under correlated measurements
 
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24756333.svg)](https://doi.org/10.5281/zenodo.24756333) [![Software v1.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24756587.svg)](https://doi.org/10.5281/zenodo.24756587)
+
 **Research software · version 1.0.0**
 
 Kaizhe Zhang, School of Energy and Environment, City University of Hong Kong, Hong Kong SAR, China ([ORCID](https://orcid.org/0009-0007-5676-122X)). Mingkang Zhao, School of Physics and Astronomy, Sun Yat-sen University, China ([ORCID](https://orcid.org/0009-0003-4485-8092)).
@@ -33,4 +35,7 @@ All paths under `reviews/` in this software archive are standalone verification 
 The article bibliography is reproduced in `REFERENCES.tex`. Use the author order and version in `CITATION.cff`; Zenodo reads `.zenodo.json`. The earlier public DOI identifies the predecessor. This release and its associated paper have their own identifiers.
 
 - [Software repository](https://github.com/xarryzero/statistical-kinetic-resolution)
+- [Software version DOI](https://doi.org/10.5281/zenodo.24756587)
+- [All software versions](https://doi.org/10.5281/zenodo.24756586)
+- [Zenodo preprint DOI](https://doi.org/10.5281/zenodo.24756333)
 
