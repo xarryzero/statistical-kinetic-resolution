@@ -1,5 +1,7 @@
-# Release notes · v1.0.0 candidate
+# Release notes for v1.0.0
 
-The archive includes the collision, quotient covariance, endpoint aperture, fixed-variance degeneration, general-kernel and Stieltjes proofs, Gaussian decision and design components, and tools to reconstruct deterministic certificates and measured-data summaries. The additional formal checks connect a shortened singular-covariance proof to the physical recovery law. Independent rational regressions cover normalized moment completion with degenerating weights and gaps, endpoint cosines, ray attainment, finite budgets and the nonmonic Stieltjes endpoint penalty.
+This initial release accompanies *Global statistical resolution of positive kinetic mixtures under correlated measurements* by Kaizhe Zhang and Mingkang Zhao.
 
-Use the reproduction commands in README.md and identify results by their version-specific software DOI once assigned. The candidate has not been publicly released.
+- Includes Lean 4 proofs for the sharp collision distance, covariance and endpoint calculations, general smooth observation kernels, and related finite-error Stieltjes results. The theorem map records the formal scope of each result.
+- Includes 178 Lean sources, pinned dependencies, exact rational certificates, and scripts to retrieve and verify the source data. The numerical examples reproduce the 106 and 37 replicate counts and the approximately 29.7% limiting worst-case power.
+- Project code is distributed under the MIT License. The third-party notices describe reused code and data attribution.

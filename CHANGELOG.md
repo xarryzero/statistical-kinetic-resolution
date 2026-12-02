@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 candidate
+## 1.0.0
 
 * Add the physical-witness alignment certificate for the fixed-diagonal joint limit.
 * Add exact regression checks for compensated local moment completion and both endpoints of the two three-channel example grids.
