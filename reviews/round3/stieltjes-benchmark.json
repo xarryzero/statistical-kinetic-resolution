@@ -1,0 +1,31 @@
+{
+  "arithmetic": "All assertions use exact rational arithmetic; displayed diagnostics are rounded.",
+  "cases": 216,
+  "physical_sufficient": 168,
+  "largest_certified_fraction": {
+    "normalized": 0.20011668712006456,
+    "signed": 0.2001781073336285,
+    "error": 6.14202135639657e-05,
+    "certified_bound": 0.0001638639121776205,
+    "utilization": 0.37482452815717704,
+    "physical_sufficient": true,
+    "order": 3,
+    "separation_denominator": 32,
+    "spacing_and_weights": "vanishing",
+    "active": "one",
+    "xi": "1/4"
+  },
+  "largest_absolute_error": {
+    "normalized": 0.9477726272617285,
+    "signed": 0.9330006457438221,
+    "error": 0.014771981517906459,
+    "certified_bound": 0.19612860262233947,
+    "utilization": 0.07531783391304242,
+    "physical_sufficient": false,
+    "order": 3,
+    "separation_denominator": 8,
+    "spacing_and_weights": "regular",
+    "active": "one",
+    "xi": "4"
+  }
+}

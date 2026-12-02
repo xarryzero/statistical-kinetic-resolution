@@ -1,0 +1,361 @@
+name = "StatisticalKineticResolution"
+version = "0.3.0"
+defaultTargets = ["BudgetDistortion", "ClusterAtomic", "ClusterBanachDual", "ClusterBanachPlan", "ClusterBanachSlice", "ClusterBanachTaylor", "ClusterBarrier", "ClusterCardinal", "ClusterCertificate", "ClusterCompactChart", "ClusterDesignDistance", "ClusterDiagonalAverage", "ClusterDiagonalCriterion", "ClusterDiagonalGeometry", "ClusterDiagonalMinors", "ClusterDiagonalPhysical", "ClusterExactNodes", "ClusterFactorBounds", "ClusterGlobalLower", "ClusterGram", "ClusterIntegratedLower", "ClusterJetCriterion", "ClusterJets", "ClusterKernelInverse", "ClusterKernelPlan", "ClusterLocalHermite", "ClusterLocalUpper", "ClusterMassInverse", "ClusterMoving", "ClusterNodal", "ClusterObservedNorm", "ClusterPhysicalDistance", "ClusterPhysicalSites", "ClusterPlan", "ClusterRateBasis", "ClusterReadings", "ClusterRealNodes", "ClusterRecovery", "ClusterRemoteTools", "ClusterRemoteUpper", "ClusterRolle", "ClusterScalarAllocation", "ClusterScalarExchange", "ClusterScalarFinite", "ClusterScalarKinetic", "ClusterScalarMenu", "ClusterScalarPivot", "ClusterSchurEnvelope", "ClusterSchurInverse", "ClusterSchurOrthogonal", "ClusterSharpDistance", "ClusterSlice", "ClusterStaticDesign", "ClusterSupport", "ClusterTheoremOne", "CompactEscape", "CompanionSupport", "ConeBudget", "ConeExample", "CovarianceRealization", "CubicAttainment", "CubicClip", "CubicContact", "CubicCritical", "CubicCriticalExpose", "CubicCriticalPhysical", "CubicCriticalRoot", "CubicFinite", "CubicIdent", "CubicLaw", "CubicLimit", "CubicPhysical", "CubicRates", "CubicUnique", "ECTBasis", "ECTCounterexample", "EndpointAnchored", "EndpointAngle", "EndpointAperture", "EndpointBinet", "EndpointBoundary", "EndpointCompact", "EndpointCone", "EndpointContacts", "EndpointFace", "EndpointIdentification", "EndpointInverse", "EndpointOneSurplus", "EndpointOrientation", "EndpointPhysical", "EndpointPhysicalFace", "EndpointPrescribed", "EndpointProjection", "EndpointRaw", "EndpointRayMinimum", "EndpointRealization", "EndpointSecant", "EndpointSlice", "EndpointSubgrid", "EndpointSupportBudget", "EndpointThree", "EndpointWhitening", "EndpointWitness", "EndpointWorstDesign", "ExponentialConfluence", "GaussianBudgetPhysical", "GaussianContinuity", "GaussianCoordinates", "GaussianDecision", "GaussianExperiment", "GaussianIsotropy", "GaussianObserved", "GaussianQuantile", "GaussianReplication", "GaussianTail", "GaussianThreshold", "KernelBarrier", "KernelCoordinates", "KernelDesign", "KernelDistance", "KernelGlobal", "KernelLocal", "KernelMeasurement", "KernelMoving", "KernelNaturalLower", "KernelPhysical", "KernelReference", "KernelRemote", "KernelSurrogate", "KernelTransfer", "KernelUpper", "LocalRankBlind", "MeasuredCone", "NormConeDual", "OddResponse", "OddWeighted", "PhysicalCollision", "PhysicalDecision", "PhysicalLimit", "PhysicalMetricTransport", "PhysicalMomentModel", "PoissonWindow", "QuotientMetric", "RateCoordinates", "ReferenceCalibration", "ReplicationAsymptotics", "SeparationGeometry", "SharpLimit", "SharpTwo", "SingularBudget", "SingularFixed", "SingularJoint", "SingularMetric", "SingularRates", "SingularRecovery", "StaticProjection", "StieltjesAddedPoint", "StieltjesAxis", "StieltjesCompact", "StieltjesDeficit", "StieltjesDesign", "StieltjesEndpoint", "StieltjesGram", "StieltjesLift", "StieltjesMoments", "StieltjesPerturb", "StieltjesPerturbMatrix", "StieltjesPerturbPole", "StieltjesPerturbPoly", "StieltjesPerturbRaw", "StieltjesPerturbSupport", "StieltjesPhysical", "StieltjesTimeCompact", "StieltjesUnique", "TwoReadings", "WindowConfidence"]
+[leanOptions]
+warningAsError = true
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+[[lean_lib]]
+name = "BudgetDistortion"
+[[lean_lib]]
+name = "ClusterAtomic"
+[[lean_lib]]
+name = "ClusterBanachDual"
+[[lean_lib]]
+name = "ClusterBanachPlan"
+[[lean_lib]]
+name = "ClusterBanachSlice"
+[[lean_lib]]
+name = "ClusterBanachTaylor"
+[[lean_lib]]
+name = "ClusterBarrier"
+[[lean_lib]]
+name = "ClusterCardinal"
+[[lean_lib]]
+name = "ClusterCertificate"
+[[lean_lib]]
+name = "ClusterCompactChart"
+[[lean_lib]]
+name = "ClusterDesignDistance"
+[[lean_lib]]
+name = "ClusterDiagonalAverage"
+[[lean_lib]]
+name = "ClusterDiagonalCriterion"
+[[lean_lib]]
+name = "ClusterDiagonalGeometry"
+[[lean_lib]]
+name = "ClusterDiagonalMinors"
+[[lean_lib]]
+name = "ClusterDiagonalPhysical"
+[[lean_lib]]
+name = "ClusterExactNodes"
+[[lean_lib]]
+name = "ClusterFactorBounds"
+[[lean_lib]]
+name = "ClusterGlobalLower"
+[[lean_lib]]
+name = "ClusterGram"
+[[lean_lib]]
+name = "ClusterIntegratedLower"
+[[lean_lib]]
+name = "ClusterJetCriterion"
+[[lean_lib]]
+name = "ClusterJets"
+[[lean_lib]]
+name = "ClusterKernelInverse"
+[[lean_lib]]
+name = "ClusterKernelPlan"
+[[lean_lib]]
+name = "ClusterLocalHermite"
+[[lean_lib]]
+name = "ClusterLocalUpper"
+[[lean_lib]]
+name = "ClusterMassInverse"
+[[lean_lib]]
+name = "ClusterMoving"
+[[lean_lib]]
+name = "ClusterNodal"
+[[lean_lib]]
+name = "ClusterObservedNorm"
+[[lean_lib]]
+name = "ClusterPhysicalDistance"
+[[lean_lib]]
+name = "ClusterPhysicalSites"
+[[lean_lib]]
+name = "ClusterPlan"
+[[lean_lib]]
+name = "ClusterRateBasis"
+[[lean_lib]]
+name = "ClusterReadings"
+[[lean_lib]]
+name = "ClusterRealNodes"
+[[lean_lib]]
+name = "ClusterRecovery"
+[[lean_lib]]
+name = "ClusterRemoteTools"
+[[lean_lib]]
+name = "ClusterRemoteUpper"
+[[lean_lib]]
+name = "ClusterRolle"
+[[lean_lib]]
+name = "ClusterScalarAllocation"
+[[lean_lib]]
+name = "ClusterScalarExchange"
+[[lean_lib]]
+name = "ClusterScalarFinite"
+[[lean_lib]]
+name = "ClusterScalarKinetic"
+[[lean_lib]]
+name = "ClusterScalarMenu"
+[[lean_lib]]
+name = "ClusterScalarPivot"
+[[lean_lib]]
+name = "ClusterSchurEnvelope"
+[[lean_lib]]
+name = "ClusterSchurInverse"
+[[lean_lib]]
+name = "ClusterSchurOrthogonal"
+[[lean_lib]]
+name = "ClusterSharpDistance"
+[[lean_lib]]
+name = "ClusterSlice"
+[[lean_lib]]
+name = "ClusterStaticDesign"
+[[lean_lib]]
+name = "ClusterSupport"
+[[lean_lib]]
+name = "ClusterTheoremOne"
+[[lean_lib]]
+name = "CompactEscape"
+[[lean_lib]]
+name = "CompanionSupport"
+[[lean_lib]]
+name = "ConeBudget"
+[[lean_lib]]
+name = "ConeExample"
+[[lean_lib]]
+name = "CovarianceRealization"
+[[lean_lib]]
+name = "CubicAttainment"
+[[lean_lib]]
+name = "CubicClip"
+[[lean_lib]]
+name = "CubicContact"
+[[lean_lib]]
+name = "CubicCritical"
+[[lean_lib]]
+name = "CubicCriticalExpose"
+[[lean_lib]]
+name = "CubicCriticalPhysical"
+[[lean_lib]]
+name = "CubicCriticalRoot"
+[[lean_lib]]
+name = "CubicFinite"
+[[lean_lib]]
+name = "CubicIdent"
+[[lean_lib]]
+name = "CubicLaw"
+[[lean_lib]]
+name = "CubicLimit"
+[[lean_lib]]
+name = "CubicPhysical"
+[[lean_lib]]
+name = "CubicRates"
+[[lean_lib]]
+name = "CubicUnique"
+[[lean_lib]]
+name = "ECTBasis"
+[[lean_lib]]
+name = "ECTCounterexample"
+[[lean_lib]]
+name = "EndpointAnchored"
+[[lean_lib]]
+name = "EndpointAngle"
+[[lean_lib]]
+name = "EndpointAperture"
+[[lean_lib]]
+name = "EndpointBinet"
+[[lean_lib]]
+name = "EndpointBoundary"
+[[lean_lib]]
+name = "EndpointCompact"
+[[lean_lib]]
+name = "EndpointCone"
+[[lean_lib]]
+name = "EndpointContacts"
+[[lean_lib]]
+name = "EndpointFace"
+[[lean_lib]]
+name = "EndpointIdentification"
+[[lean_lib]]
+name = "EndpointInverse"
+[[lean_lib]]
+name = "EndpointOneSurplus"
+[[lean_lib]]
+name = "EndpointOrientation"
+[[lean_lib]]
+name = "EndpointPhysical"
+[[lean_lib]]
+name = "EndpointPhysicalFace"
+[[lean_lib]]
+name = "EndpointPrescribed"
+[[lean_lib]]
+name = "EndpointProjection"
+[[lean_lib]]
+name = "EndpointRaw"
+[[lean_lib]]
+name = "EndpointRayMinimum"
+[[lean_lib]]
+name = "EndpointRealization"
+[[lean_lib]]
+name = "EndpointSecant"
+[[lean_lib]]
+name = "EndpointSlice"
+[[lean_lib]]
+name = "EndpointSubgrid"
+[[lean_lib]]
+name = "EndpointSupportBudget"
+[[lean_lib]]
+name = "EndpointThree"
+[[lean_lib]]
+name = "EndpointWhitening"
+[[lean_lib]]
+name = "EndpointWitness"
+[[lean_lib]]
+name = "EndpointWorstDesign"
+[[lean_lib]]
+name = "ExponentialConfluence"
+[[lean_lib]]
+name = "GaussianBudgetPhysical"
+[[lean_lib]]
+name = "GaussianContinuity"
+[[lean_lib]]
+name = "GaussianCoordinates"
+[[lean_lib]]
+name = "GaussianDecision"
+[[lean_lib]]
+name = "GaussianExperiment"
+[[lean_lib]]
+name = "GaussianIsotropy"
+[[lean_lib]]
+name = "GaussianObserved"
+[[lean_lib]]
+name = "GaussianQuantile"
+[[lean_lib]]
+name = "GaussianReplication"
+[[lean_lib]]
+name = "GaussianTail"
+[[lean_lib]]
+name = "GaussianThreshold"
+[[lean_lib]]
+name = "KernelBarrier"
+[[lean_lib]]
+name = "KernelCoordinates"
+[[lean_lib]]
+name = "KernelDesign"
+[[lean_lib]]
+name = "KernelDistance"
+[[lean_lib]]
+name = "KernelGlobal"
+[[lean_lib]]
+name = "KernelLocal"
+[[lean_lib]]
+name = "KernelMeasurement"
+[[lean_lib]]
+name = "KernelMoving"
+[[lean_lib]]
+name = "KernelNaturalLower"
+[[lean_lib]]
+name = "KernelPhysical"
+[[lean_lib]]
+name = "KernelReference"
+[[lean_lib]]
+name = "KernelRemote"
+[[lean_lib]]
+name = "KernelSurrogate"
+[[lean_lib]]
+name = "KernelTransfer"
+[[lean_lib]]
+name = "KernelUpper"
+[[lean_lib]]
+name = "LocalRankBlind"
+[[lean_lib]]
+name = "MeasuredCone"
+[[lean_lib]]
+name = "NormConeDual"
+[[lean_lib]]
+name = "OddResponse"
+[[lean_lib]]
+name = "OddWeighted"
+[[lean_lib]]
+name = "PhysicalCollision"
+[[lean_lib]]
+name = "PhysicalDecision"
+[[lean_lib]]
+name = "PhysicalLimit"
+[[lean_lib]]
+name = "PhysicalMetricTransport"
+[[lean_lib]]
+name = "PhysicalMomentModel"
+[[lean_lib]]
+name = "PoissonWindow"
+[[lean_lib]]
+name = "QuotientMetric"
+[[lean_lib]]
+name = "RateCoordinates"
+[[lean_lib]]
+name = "ReferenceCalibration"
+[[lean_lib]]
+name = "ReplicationAsymptotics"
+[[lean_lib]]
+name = "SeparationGeometry"
+[[lean_lib]]
+name = "SharpLimit"
+[[lean_lib]]
+name = "SharpTwo"
+[[lean_lib]]
+name = "SingularBudget"
+[[lean_lib]]
+name = "SingularFixed"
+[[lean_lib]]
+name = "SingularJoint"
+[[lean_lib]]
+name = "SingularMetric"
+[[lean_lib]]
+name = "SingularRates"
+[[lean_lib]]
+name = "SingularRecovery"
+[[lean_lib]]
+name = "StaticProjection"
+[[lean_lib]]
+name = "StieltjesAddedPoint"
+[[lean_lib]]
+name = "StieltjesAxis"
+[[lean_lib]]
+name = "StieltjesCompact"
+[[lean_lib]]
+name = "StieltjesDeficit"
+[[lean_lib]]
+name = "StieltjesDesign"
+[[lean_lib]]
+name = "StieltjesEndpoint"
+[[lean_lib]]
+name = "StieltjesGram"
+[[lean_lib]]
+name = "StieltjesLift"
+[[lean_lib]]
+name = "StieltjesMoments"
+[[lean_lib]]
+name = "StieltjesPerturb"
+[[lean_lib]]
+name = "StieltjesPerturbMatrix"
+[[lean_lib]]
+name = "StieltjesPerturbPole"
+[[lean_lib]]
+name = "StieltjesPerturbPoly"
+[[lean_lib]]
+name = "StieltjesPerturbRaw"
+[[lean_lib]]
+name = "StieltjesPerturbSupport"
+[[lean_lib]]
+name = "StieltjesPhysical"
+[[lean_lib]]
+name = "StieltjesTimeCompact"
+[[lean_lib]]
+name = "StieltjesUnique"
+[[lean_lib]]
+name = "TwoReadings"
+[[lean_lib]]
+name = "WindowConfidence"

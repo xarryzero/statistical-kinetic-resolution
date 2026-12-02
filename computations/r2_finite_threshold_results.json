@@ -1,0 +1,1406 @@
+[
+ {
+  "lam": "1/3",
+  "shear": "2",
+  "h": "1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-332306523347126723283719892082933871/680564733841876926926749214863536422912",
+   "-166153261673563361641859946041466935/340282366920938463463374607431768211456"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "4103/2048",
+  "h": "1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-20769157709170773515992987162393139/42535295865117307932921825928971026432",
+   "-332306523346732376255887794598290223/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "4107/2048",
+  "h": "1/1024",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "-166154204481339613125156795028438175/340282366920938463463374607431768211456",
+   "-332308408962679226250313590056876349/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 3.9627706699259453,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "2",
+  "h": "1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-332306969232048998683623802467054721/2722258935367507707706996859454145691648",
+   "-2596148197125382802215810956773865/21267647932558653966460912964485513216"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "16391/8192",
+  "h": "1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-332306969232047451428759641308435385/2722258935367507707706996859454145691648",
+   "-41538371154005931428594955163554423/340282366920938463463374607431768211456"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "16395/8192",
+  "h": "1/4096",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "-332307087827371794140776786295039771/2722258935367507707706996859454145691648",
+   "-166153543913685897070388393147519885/1361129467683753853853498429727072845824"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 3.990715126904345,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "2",
+  "h": "1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-166153498544631135583668559088033775/5444517870735015415413993718908291383296",
+   "-332306997089262271167337118176067549/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "65543/32768",
+  "h": "1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-5192296829519722892448691871087643/170141183460469231731687303715884105728",
+   "-332306997089262265116716279749609151/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "65547/32768",
+  "h": "1/16384",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "-332307004513047882714793863520794217/10889035741470030830827987437816582766592",
+   "-41538375564130985339349232940099277/1361129467683753853853498429727072845824"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 3.997680192979334,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "2",
+  "h": "-1/1024",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "332297983267172114734221494053237147/680564733841876926926749214863536422912",
+   "83074495816793028683555373513309287/170141183460469231731687303715884105728"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 17.98373838633712,
+  "limiting_mass_at_exact_threshold": 18.0
+ },
+ {
+  "lam": "1/3",
+  "shear": "4089/2048",
+  "h": "-1/1024",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "332304638143242061445650546105697429/680564733841876926926749214863536422912",
+   "166152319071621030722825273052848715/340282366920938463463374607431768211456"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 3.970628382144782,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "4085/2048",
+  "h": "-1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "332306523810720827300866920251123307/680564733841876926926749214863536422912",
+   "83076630952680206825216730062780827/170141183460469231731687303715884105728"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "2",
+  "h": "-1/4096",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "166153217348528986860097323182565127/1361129467683753853853498429727072845824",
+   "332306434697057973720194646365130255/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 17.996053806582673,
+  "limiting_mass_at_exact_threshold": 18.0
+ },
+ {
+  "lam": "1/3",
+  "shear": "16377/8192",
+  "h": "-1/4096",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "332306850643775355978770503818985041/2722258935367507707706996859454145691648",
+   "166153425321887677989385251909492521/1361129467683753853853498429727072845824"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 3.992671059493625,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "16373/8192",
+  "h": "-1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "10384592788728128399954302813608619/85070591730234615865843651857942052864",
+   "332306969239300108798537690035475809/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "2",
+  "h": "-1/16384",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "166153481834426407581349538981087525/5444517870735015415413993718908291383296",
+   "332306963668852815162699077962175051/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 17.999020938630608,
+  "limiting_mass_at_exact_threshold": 18.0
+ },
+ {
+  "lam": "1/3",
+  "shear": "65529/32768",
+  "h": "-1/16384",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "10384593427049662464664565853949011/340282366920938463463374607431768211456",
+   "332306989665589198869266107326368353/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 3.9981686494147297,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "65525/32768",
+  "h": "-1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "332306997089375598441719049405620995/10889035741470030830827987437816582766592",
+   "83076749272343899610429762351405249/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-2",
+  "h": "1/1024",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-83074495816793028683555373513309287/170141183460469231731687303715884105728",
+   "-332297983267172114734221494053237147/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 17.98373838633712,
+  "limiting_mass_at_exact_threshold": 18.0
+ },
+ {
+  "lam": "1/3",
+  "shear": "-4089/2048",
+  "h": "1/1024",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-166152319071621030722825273052848715/340282366920938463463374607431768211456",
+   "-332304638143242061445650546105697429/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 3.970628382144782,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-4085/2048",
+  "h": "1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-83076630952680206825216730062780827/170141183460469231731687303715884105728",
+   "-332306523810720827300866920251123307/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-2",
+  "h": "1/4096",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-332306434697057973720194646365130255/2722258935367507707706996859454145691648",
+   "-166153217348528986860097323182565127/1361129467683753853853498429727072845824"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 17.996053806582673,
+  "limiting_mass_at_exact_threshold": 18.0
+ },
+ {
+  "lam": "1/3",
+  "shear": "-16377/8192",
+  "h": "1/4096",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-166153425321887677989385251909492521/1361129467683753853853498429727072845824",
+   "-332306850643775355978770503818985041/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 3.992671059493625,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-16373/8192",
+  "h": "1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-332306969239300108798537690035475809/2722258935367507707706996859454145691648",
+   "-10384592788728128399954302813608619/85070591730234615865843651857942052864"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-2",
+  "h": "1/16384",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-332306963668852815162699077962175051/10889035741470030830827987437816582766592",
+   "-166153481834426407581349538981087525/5444517870735015415413993718908291383296"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 17.999020938630608,
+  "limiting_mass_at_exact_threshold": 18.0
+ },
+ {
+  "lam": "1/3",
+  "shear": "-65529/32768",
+  "h": "1/16384",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-332306989665589198869266107326368353/10889035741470030830827987437816582766592",
+   "-10384593427049662464664565853949011/340282366920938463463374607431768211456"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 3.9981686494147297,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-65525/32768",
+  "h": "1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-83076749272343899610429762351405249/2722258935367507707706996859454145691648",
+   "-332306997089375598441719049405620995/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-2",
+  "h": "-1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "166153261673563361641859946041466935/340282366920938463463374607431768211456",
+   "332306523347126723283719892082933871/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-4103/2048",
+  "h": "-1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "332306523346732376255887794598290223/680564733841876926926749214863536422912",
+   "20769157709170773515992987162393139/42535295865117307932921825928971026432"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-4107/2048",
+  "h": "-1/1024",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "332308408962679226250313590056876349/680564733841876926926749214863536422912",
+   "166154204481339613125156795028438175/340282366920938463463374607431768211456"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 3.9627706699259453,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-2",
+  "h": "-1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "2596148197125382802215810956773865/21267647932558653966460912964485513216",
+   "332306969232048998683623802467054721/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-16391/8192",
+  "h": "-1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "41538371154005931428594955163554423/340282366920938463463374607431768211456",
+   "332306969232047451428759641308435385/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-16395/8192",
+  "h": "-1/4096",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "166153543913685897070388393147519885/1361129467683753853853498429727072845824",
+   "332307087827371794140776786295039771/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 3.990715126904345,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-2",
+  "h": "-1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "332306997089262271167337118176067549/10889035741470030830827987437816582766592",
+   "166153498544631135583668559088033775/5444517870735015415413993718908291383296"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-65543/32768",
+  "h": "-1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "332306997089262265116716279749609151/10889035741470030830827987437816582766592",
+   "5192296829519722892448691871087643/170141183460469231731687303715884105728"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/3",
+  "shear": "-65547/32768",
+  "h": "-1/16384",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "41538375564130985339349232940099277/1361129467683753853853498429727072845824",
+   "332307004513047882714793863520794217/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 3.997680192979334,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "2",
+  "h": "1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-664611455183130292687324916223384261/680564733841876926926749214863536422912",
+   "-166152863795782573171831229055846065/170141183460469231731687303715884105728"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "2055/1024",
+  "h": "1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-664611455157743434382041870270977925/680564733841876926926749214863536422912",
+   "-166152863789435858595510467567744481/170141183460469231731687303715884105728"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "2057/1024",
+  "h": "1/1024",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "-10384630876754630440302379300526745/10633823966279326983230456482242756608",
+   "-664616376112296348179352275233711679/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 7.748795009964601,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "2",
+  "h": "1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-332306919660075876590667391695113473/1361129467683753853853498429727072845824",
+   "-664613839320151753181334783390226945/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "8199/4096",
+  "h": "1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-664613839320052583627231036341687891/2722258935367507707706996859454145691648",
+   "-332306919660026291813615518170843945/1361129467683753853853498429727072845824"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "8201/4096",
+  "h": "1/4096",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "-664614153907276125128936093498066351/2722258935367507707706996859454145691648",
+   "-332307076953638062564468046749033175/1361129467683753853853498429727072845824"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 7.937424307190352,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "2",
+  "h": "1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-332306993993562264374744012055538781/5444517870735015415413993718908291383296",
+   "-664613987987124528749488024111077561/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "32775/16384",
+  "h": "1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-664613987987124141367897121395719647/10889035741470030830827987437816582766592",
+   "-332306993993562070683948560697859823/5444517870735015415413993718908291383296"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "32777/16384",
+  "h": "1/16384",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "-166153501939470057709016436199696515/2722258935367507707706996859454145691648",
+   "-664614007757880230836065744798786059/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 7.984370263365103,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "2",
+  "h": "-1/1024",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "664571146945502669339792774982793035/680564733841876926926749214863536422912",
+   "166142786736375667334948193745698259/170141183460469231731687303715884105728"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 63.74355085965874,
+  "limiting_mass_at_exact_threshold": 64.0
+ },
+ {
+  "lam": "1/2",
+  "shear": "2041/1024",
+  "h": "-1/1024",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "10384477613276953579927713017898561/10633823966279326983230456482242756608",
+   "664606567249725029115373633145507905/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 7.750360667042694,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "2039/1024",
+  "h": "-1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "332305735002715252795869551170282331/340282366920938463463374607431768211456",
+   "664611470005430505591739102340564663/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "2",
+  "h": "-1/4096",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "166152826995225681649163693374037845/680564733841876926926749214863536422912",
+   "664611307980902726596654773496151381/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 63.937092382214026,
+  "limiting_mass_at_exact_threshold": 64.0
+ },
+ {
+  "lam": "1/2",
+  "shear": "8185/4096",
+  "h": "-1/4096",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "166153381317034777789088019842485637/680564733841876926926749214863536422912",
+   "664613525268139111156352079369942549/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 7.937521731301983,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "8183/4096",
+  "h": "-1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "664613839552137674793424805143793389/2722258935367507707706996859454145691648",
+   "332306919776068837396712402571896695/1361129467683753853853498429727072845824"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "2",
+  "h": "-1/16384",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "664613829592517509070698411199473449/10889035741470030830827987437816582766592",
+   "332306914796258754535349205599736725/5444517870735015415413993718908291383296"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 63.98434945315604,
+  "limiting_mass_at_exact_threshold": 64.0
+ },
+ {
+  "lam": "1/2",
+  "shear": "32761/16384",
+  "h": "-1/16384",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "41538373014050374415569684509390155/680564733841876926926749214863536422912",
+   "664613968224805990649114952150242481/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 7.984376345390255,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "32759/16384",
+  "h": "-1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "664613987990750807822027285623838623/10889035741470030830827987437816582766592",
+   "20769187124710962744438352675744957/340282366920938463463374607431768211456"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-2",
+  "h": "1/1024",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-166142786736375667334948193745698259/170141183460469231731687303715884105728",
+   "-664571146945502669339792774982793035/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 63.74355085965874,
+  "limiting_mass_at_exact_threshold": 64.0
+ },
+ {
+  "lam": "1/2",
+  "shear": "-2041/1024",
+  "h": "1/1024",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-664606567249725029115373633145507905/680564733841876926926749214863536422912",
+   "-10384477613276953579927713017898561/10633823966279326983230456482242756608"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 7.750360667042694,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-2039/1024",
+  "h": "1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-664611470005430505591739102340564663/680564733841876926926749214863536422912",
+   "-332305735002715252795869551170282331/340282366920938463463374607431768211456"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-2",
+  "h": "1/4096",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-664611307980902726596654773496151381/2722258935367507707706996859454145691648",
+   "-166152826995225681649163693374037845/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 63.937092382214026,
+  "limiting_mass_at_exact_threshold": 64.0
+ },
+ {
+  "lam": "1/2",
+  "shear": "-8185/4096",
+  "h": "1/4096",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-664613525268139111156352079369942549/2722258935367507707706996859454145691648",
+   "-166153381317034777789088019842485637/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 7.937521731301983,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-8183/4096",
+  "h": "1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-332306919776068837396712402571896695/1361129467683753853853498429727072845824",
+   "-664613839552137674793424805143793389/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-2",
+  "h": "1/16384",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-332306914796258754535349205599736725/5444517870735015415413993718908291383296",
+   "-664613829592517509070698411199473449/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 63.98434945315604,
+  "limiting_mass_at_exact_threshold": 64.0
+ },
+ {
+  "lam": "1/2",
+  "shear": "-32761/16384",
+  "h": "1/16384",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-664613968224805990649114952150242481/10889035741470030830827987437816582766592",
+   "-41538373014050374415569684509390155/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 7.984376345390255,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-32759/16384",
+  "h": "1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-20769187124710962744438352675744957/340282366920938463463374607431768211456",
+   "-664613987990750807822027285623838623/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-2",
+  "h": "-1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "166152863795782573171831229055846065/170141183460469231731687303715884105728",
+   "664611455183130292687324916223384261/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-2055/1024",
+  "h": "-1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "166152863789435858595510467567744481/170141183460469231731687303715884105728",
+   "664611455157743434382041870270977925/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-2057/1024",
+  "h": "-1/1024",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "664616376112296348179352275233711679/680564733841876926926749214863536422912",
+   "10384630876754630440302379300526745/10633823966279326983230456482242756608"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 7.748795009964601,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-2",
+  "h": "-1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "664613839320151753181334783390226945/2722258935367507707706996859454145691648",
+   "332306919660075876590667391695113473/1361129467683753853853498429727072845824"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-8199/4096",
+  "h": "-1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "332306919660026291813615518170843945/1361129467683753853853498429727072845824",
+   "664613839320052583627231036341687891/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-8201/4096",
+  "h": "-1/4096",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "332307076953638062564468046749033175/1361129467683753853853498429727072845824",
+   "664614153907276125128936093498066351/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 7.937424307190352,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-2",
+  "h": "-1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "664613987987124528749488024111077561/10889035741470030830827987437816582766592",
+   "332306993993562264374744012055538781/5444517870735015415413993718908291383296"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-32775/16384",
+  "h": "-1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "332306993993562070683948560697859823/5444517870735015415413993718908291383296",
+   "664613987987124141367897121395719647/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "1/2",
+  "shear": "-32777/16384",
+  "h": "-1/16384",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "664614007757880230836065744798786059/10889035741470030830827987437816582766592",
+   "166153501939470057709016436199696515/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 7.984370263365103,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "2",
+  "h": "1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-1329212665332380825692314247219477979/680564733841876926926749214863536422912",
+   "-664606332666190412846157123609738989/340282366920938463463374607431768211456"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "1031/512",
+  "h": "1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-664606332258825899581921587960057167/340282366920938463463374607431768211456",
+   "-1329212664517651799163843175920114333/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "129/64",
+  "h": "1/1024",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "-664613004049550261666241114494264977/340282366920938463463374607431768211456",
+   "-1329226008099100523332482228988529953/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 13.980608263471202,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "2",
+  "h": "1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-332306760797700105700812754203311357/680564733841876926926749214863536422912",
+   "-1329227043190800422803251016813245427/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "4103/2048",
+  "h": "1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-83076690199226542506631288294116981/170141183460469231731687303715884105728",
+   "-1329227043187624680106100612705871695/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "513/256",
+  "h": "1/4096",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "-1329227965041018758814371446899979381/2722258935367507707706996859454145691648",
+   "-332306991260254689703592861724994845/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 15.498781361214856,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "2",
+  "h": "1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-1329227936334782653119911537689881273/10889035741470030830827987437816582766592",
+   "-166153492041847831639988942211235159/1361129467683753853853498429727072845824"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "16391/8192",
+  "h": "1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-1329227936334770254640968886243789023/10889035741470030830827987437816582766592",
+   "-664613968167385127320484443121894511/5444517870735015415413993718908291383296"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "2049/1024",
+  "h": "1/16384",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "-664613997652885676575119313702382483/5444517870735015415413993718908291383296",
+   "-1329227995305771353150238627404764965/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 15.874923737866704,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "2",
+  "h": "-1/1024",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "664494030621859439070855686940953547/340282366920938463463374607431768211456",
+   "1328988061243718878141711373881907095/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 237.42466445578614,
+  "limiting_mass_at_exact_threshold": 240.0
+ },
+ {
+  "lam": "2/3",
+  "shear": "1017/512",
+  "h": "-1/1024",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "166149961087062058985569419286083625/85070591730234615865843651857942052864",
+   "1329199688696496471884555354288669001/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 13.952788673142855,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "127/64",
+  "h": "-1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "83075806379665000395108252068805601/42535295865117307932921825928971026432",
+   "1329212902074640006321732033100889617/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "2",
+  "h": "-1/4096",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "1329212837172330365691778677921558993/2722258935367507707706996859454145691648",
+   "664606418586165182845889338960779497/1361129467683753853853498429727072845824"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 239.37016072365282,
+  "limiting_mass_at_exact_threshold": 240.0
+ },
+ {
+  "lam": "2/3",
+  "shear": "4089/2048",
+  "h": "-1/4096",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "1329226127645660530242811951432001661/2722258935367507707706996859454145691648",
+   "664613063822830265121405975716000831/1361129467683753853853498429727072845824"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 15.485317840952643,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "511/256",
+  "h": "-1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "1329227046900980273354657960731545641/2722258935367507707706996859454145691648",
+   "664613523450490136677328980365772821/1361129467683753853853498429727072845824"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "2",
+  "h": "-1/16384",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "1329227045874945439400618851092217025/10889035741470030830827987437816582766592",
+   "664613522937472719700309425546108513/5444517870735015415413993718908291383296"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 239.8434455041872,
+  "limiting_mass_at_exact_threshold": 240.0
+ },
+ {
+  "lam": "2/3",
+  "shear": "16377/8192",
+  "h": "-1/16384",
+  "active": true,
+  "remote_survival_coordinate": "1/2",
+  "stationary_root_endpoints": [
+   "1329227877464586037359659564441064355/10889035741470030830827987437816582766592",
+   "332306969366146509339914891110266089/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 15.871152470687303,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "2047/1024",
+  "h": "-1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "1329227936392796912178643825472441667/10889035741470030830827987437816582766592",
+   "332306984098199228044660956368110417/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-2",
+  "h": "1/1024",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-1328988061243718878141711373881907095/680564733841876926926749214863536422912",
+   "-664494030621859439070855686940953547/340282366920938463463374607431768211456"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 237.42466445578614,
+  "limiting_mass_at_exact_threshold": 240.0
+ },
+ {
+  "lam": "2/3",
+  "shear": "-1017/512",
+  "h": "1/1024",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-1329199688696496471884555354288669001/680564733841876926926749214863536422912",
+   "-166149961087062058985569419286083625/85070591730234615865843651857942052864"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 13.952788673142855,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-127/64",
+  "h": "1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-1329212902074640006321732033100889617/680564733841876926926749214863536422912",
+   "-83075806379665000395108252068805601/42535295865117307932921825928971026432"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-2",
+  "h": "1/4096",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-664606418586165182845889338960779497/1361129467683753853853498429727072845824",
+   "-1329212837172330365691778677921558993/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 239.37016072365282,
+  "limiting_mass_at_exact_threshold": 240.0
+ },
+ {
+  "lam": "2/3",
+  "shear": "-4089/2048",
+  "h": "1/4096",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-664613063822830265121405975716000831/1361129467683753853853498429727072845824",
+   "-1329226127645660530242811951432001661/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 15.485317840952643,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-511/256",
+  "h": "1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-664613523450490136677328980365772821/1361129467683753853853498429727072845824",
+   "-1329227046900980273354657960731545641/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-2",
+  "h": "1/16384",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-664613522937472719700309425546108513/5444517870735015415413993718908291383296",
+   "-1329227045874945439400618851092217025/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 239.8434455041872,
+  "limiting_mass_at_exact_threshold": 240.0
+ },
+ {
+  "lam": "2/3",
+  "shear": "-16377/8192",
+  "h": "1/16384",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "-332306969366146509339914891110266089/2722258935367507707706996859454145691648",
+   "-1329227877464586037359659564441064355/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 15.871152470687303,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-2047/1024",
+  "h": "1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "-332306984098199228044660956368110417/2722258935367507707706996859454145691648",
+   "-1329227936392796912178643825472441667/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-2",
+  "h": "-1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "664606332666190412846157123609738989/340282366920938463463374607431768211456",
+   "1329212665332380825692314247219477979/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-1031/512",
+  "h": "-1/1024",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "1329212664517651799163843175920114333/680564733841876926926749214863536422912",
+   "664606332258825899581921587960057167/340282366920938463463374607431768211456"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-129/64",
+  "h": "-1/1024",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "1329226008099100523332482228988529953/680564733841876926926749214863536422912",
+   "664613004049550261666241114494264977/340282366920938463463374607431768211456"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 13.980608263471202,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-2",
+  "h": "-1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "1329227043190800422803251016813245427/2722258935367507707706996859454145691648",
+   "332306760797700105700812754203311357/680564733841876926926749214863536422912"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-4103/2048",
+  "h": "-1/4096",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "1329227043187624680106100612705871695/2722258935367507707706996859454145691648",
+   "83076690199226542506631288294116981/170141183460469231731687303715884105728"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-513/256",
+  "h": "-1/4096",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "332306991260254689703592861724994845/680564733841876926926749214863536422912",
+   "1329227965041018758814371446899979381/2722258935367507707706996859454145691648"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 15.498781361214856,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-2",
+  "h": "-1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "166153492041847831639988942211235159/1361129467683753853853498429727072845824",
+   "1329227936334782653119911537689881273/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-16391/8192",
+  "h": "-1/16384",
+  "active": false,
+  "remote_survival_coordinate": null,
+  "stationary_root_endpoints": [
+   "664613968167385127320484443121894511/5444517870735015415413993718908291383296",
+   "1329227936334770254640968886243789023/10889035741470030830827987437816582766592"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 0.0,
+  "limiting_mass_at_exact_threshold": null
+ },
+ {
+  "lam": "2/3",
+  "shear": "-2049/1024",
+  "h": "-1/16384",
+  "active": true,
+  "remote_survival_coordinate": "-1/2",
+  "stationary_root_endpoints": [
+   "1329227995305771353150238627404764965/10889035741470030830827987437816582766592",
+   "664613997652885676575119313702382483/5444517870735015415413993718908291383296"
+  ],
+  "remote_mass_over_abs_h_cubed_display": 15.874923737866704,
+  "limiting_mass_at_exact_threshold": null
+ }
+]

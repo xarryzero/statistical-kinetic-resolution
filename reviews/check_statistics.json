@@ -1,0 +1,8 @@
+{
+  "independent_distance_cases": 9,
+  "max_distance_difference": 2.7972416050126014e-15,
+  "pointwise_MC_95_intervals_checked": 36,
+  "intervals_covering_prediction": 33,
+  "max_abs_binomial_MC_standard_errors": 2.485084832483397,
+  "integer_budgets_checked": 9
+}

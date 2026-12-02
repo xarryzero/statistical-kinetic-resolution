@@ -1,0 +1,50 @@
+{
+  "title": "Global statistical resolution of positive kinetic mixtures under correlated measurements — software and mathematical certificates",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "description": "Lean 4 proofs, numerical certificates and reproduction scripts accompanying the seven results on positive kinetic mixtures, correlated measurements and experimental budgets. The archive includes checksum-verified retrieval of third-party data.",
+  "creators": [
+    {
+      "name": "Zhang, Kaizhe",
+      "affiliation": "School of Energy and Environment, City University of Hong Kong, Hong Kong SAR, China",
+      "orcid": "0009-0007-5676-122X"
+    },
+    {
+      "name": "Zhao, Mingkang",
+      "affiliation": "School of Physics and Astronomy, Sun Yat-sen University, China",
+      "orcid": "0009-0003-4485-8092"
+    }
+  ],
+  "keywords": [
+    "kinetic inverse problems",
+    "positive mixtures",
+    "statistical resolution",
+    "correlated measurements",
+    "Lean 4",
+    "reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24566956",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0169337",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://github.com/bryankaye1/bayesian-analysis-of-fluorescent-lifetime-data/tree/f0db816995ea2aede852547dee251d82be36492e",
+      "relation": "requires"
+    },
+    {
+      "identifier": "https://github.com/ARTS-Laboratory/Dataset-time-domain-NMR-hydrocarbon-and-fuel-relaxometry/tree/b42b70089bf97f75e3062b1487f77cd35e85f800",
+      "relation": "requires"
+    },
+    {
+      "identifier": "https://github.com/xarryzero/statistical-kinetic-resolution/tree/v1.0.0",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}
