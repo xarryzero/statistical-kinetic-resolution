@@ -6,6 +6,8 @@ Kaizhe Zhang, School of Energy and Environment, City University of Hong Kong, Ho
 
 The software studies statistical separation for positive kinetic mixtures measured with correlated errors. It includes formal proofs, exact and numerical certificates, and reproducible figures. Version 1.1.0 adds three Lean modules for constrained moment recovery, contact and support tests, and a uniform quadrature and reading estimate. It also includes new numerical checks and a two-panel covariance and power figure.
 
+This release accompanies the manuscript submitted to *Inverse Problems*. Start with the [complete Lean 4 download](https://github.com/xarryzero/statistical-kinetic-resolution/releases/download/v1.1.0/statistical-kinetic-resolution-v1.1.0-lean-verification.zip), the [seven-result theorem map](THEOREM_LEAN_MAP.md), or the [arbitrary-size collision theorem](lean/ClusterTheoremOne.lean). The [exact reserved-mass construction](lean/Round7SharpAnchor.lean) supplies the new quadrature and scalar reading estimate.
+
 ## Verification and reproduction
 
 - **Lean.** The audited project contains 181 Lean files, 932 explicit theorem or lemma declarations and 1,776 kernel theorem constants, including generated auxiliaries. The frozen evidence records Lean 4.19.0, pinned mathlib objects and the transitive proof axioms propext, Classical.choice and Quot.sound. See [the theorem map](THEOREM_LEAN_MAP.md) and [verification instructions](verification/v1.1.0/lean/README.md).
