@@ -1,0 +1,4 @@
+Finite support example: corrected slack 1/9387; former slack -148/9387.
+h=1/100: signed slacks verified; xi=899968750/899937501; both support margins hold.
+h=1/10000: signed slacks verified; xi=1836734687500000/1836734681122449; both support margins hold.
+h=1/1000000: signed slacks verified; xi=8999999999996875000000000/8999999999993750000000001; both support margins hold.

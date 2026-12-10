@@ -1,0 +1,1018 @@
+ClusterTheoremOne.exponentialDistance : PhysicalCollision.exponentialDistance
+'ClusterTheoremOne.exponentialDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ClusterPhysicalSites.finiteWitness : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] {n r : ℕ},
+  0 < r →
+    2 * r ≤ n →
+      ∀ (t : Fin n → ℝ),
+        Function.Injective t →
+          (∀ (i : Fin n), 0 < t i) →
+            ∀ (c : ℝ),
+              0 < c →
+                ∀ (W : (Fin n → ℝ) ≃L[ℝ] E) (lo hi : ℝ),
+                  0 < lo →
+                    lo ≤ hi →
+                      hi < 1 →
+                        let f := PhysicalCollision.expDesign t ↑W;
+                        let g := PhysicalCollision.gamma (2 * r) (PhysicalCollision.expJet t (↑W) c) (Set.Ici 0) f c;
+                        ∃ m ≤ n - 2 * r,
+                          ∃ R K h,
+                            1 ≤ R ∧
+                              0 < K ∧
+                                0 < h ∧
+                                  ∀ (x w : Fin r → ℝ) (z H lam : ℝ),
+                                    Function.Injective x →
+                                      (∀ (i : Fin r), z ≠ x i) →
+                                        (∀ (i : Fin r), 0 < w i) →
+                                          ∑ i, w i = 1 →
+                                            (∀ (i : Fin r), |x i| ≤ H) →
+                                              |z| ≤ H →
+                                                0 < H →
+                                                  H ≤ h →
+                                                    lo ≤ lam →
+                                                      lam ≤ hi →
+                                                        ∃ μ site,
+                                                          MeasureTheory.IsProbabilityMeasure μ ∧
+                                                            (∀ᵐ (y : ℝ) ∂μ, y ∈ Set.range site) ∧
+                                                              (∀ (j : Fin (r + 1) ⊕ Fin m), 0 ≤ site j) ∧
+                                                                (Function.Injective fun j => site (Sum.inl j)) ∧
+                                                                  (∃ j, site (Sum.inl j) = c + z) ∧
+                                                                    (∀ (j : Fin (r + 1)),
+                                                                        |site (Sum.inl j) - c| ≤ R * H) ∧
+                                                                      ClusterCardinal.massScale x w z * lam ≤
+                                                                          μ.real {c + z} ∧
+                                                                        dist (∑ i, w i • f (c + x i))
+                                                                            (∫ (k : ℝ), f k ∂μ) ≤
+                                                                          lam / (1 - lam) *
+                                                                              ClusterCardinal.gapScale x w z *
+                                                                            (g + K * H)
+'ClusterPhysicalSites.finiteWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EndpointFace.face_count : ∀ {n M : ℕ} {t : Fin (n + 1) → ℝ},
+  StrictMono t →
+    ∀ (w : Fin (n + 1) → ℝ),
+      (∃ i, w i ≠ 0) →
+        ∀ (z E : ℝ),
+          z < E →
+            ∀ (I B : Finset ℝ),
+              z ∉ I →
+                (∀ x ∈ I, x < E) →
+                  (∀ x ∈ B, x = E) →
+                    (∀ x ≤ E, 0 ≤ EndpointFace.score t w x) →
+                      (∀ j < M, ∑ k, w k * t k ^ j * Real.exp (t k * z) = 0) →
+                        (∀ x ∈ I, EndpointFace.score t w x = 0) →
+                          (∀ x ∈ B, EndpointFace.score t w x = 0) →
+                            (M + 2 * I.card + B.card + if w 0 = 0 then 1 else 0) ≤ n
+'EndpointFace.face_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EndpointWhitening.absolute : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] {m : ℕ},
+  Even (m + 1) →
+    ∀ {t : Fin (m + 1 + 1) → ℝ},
+      StrictMono t →
+        (∀ (i : Fin (m + 1 + 1)), 0 < t i) →
+          ∀ (W : (Fin (m + 1 + 1) → ℝ) ≃L[ℝ] E) {c : ℝ},
+            0 < c →
+              let Q := EndpointWhitening.P m t (ClusterRateBasis.offset t c W);
+              let v := Q (ClusterSlice.jet t (m + 1));
+              let q := fun u => Q (ClusterSlice.response t u);
+              PhysicalCollision.gamma (m + 1) (PhysicalCollision.expJet t (↑W) c) (Set.Ici 0)
+                    (PhysicalCollision.expDesign t ↑W) c ^
+                  2 =
+                ‖v‖ ^ 2 - max (EndpointRayMinimum.gain v (q 0)) (EndpointRayMinimum.gain v (q (Real.exp c)))
+'EndpointWhitening.absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ConeBudget.sharp_closed_cone : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  {m M c : ℝ},
+  0 < m →
+    m ≤ M →
+      0 ≤ c →
+        ∀ (u : E),
+          ‖u‖ = 1 →
+            ∀ (S : Set E),
+              (∀ w ∈ S, c * ‖w‖ ≤ inner u w) →
+                (∃ w ∈ S, ‖w‖ = 1 ∧ inner u w = c) →
+                  IsLeast (ConeBudget.possible m M u {w | w ∈ closure {x | ConeBudget.PositiveSpan S x} ∧ ‖w‖ = 1})
+                    (BudgetDistortion.worstSq m M c)
+'ConeBudget.sharp_closed_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhysicalMetricTransport.exponential : ∀ {E : Type u_1} {F : Type u_2} [inst : NormedAddCommGroup E]
+  [inst_1 : InnerProductSpace ℝ E] [inst_2 : NormedAddCommGroup F] [inst_3 : InnerProductSpace ℝ F]
+  [inst_4 : FiniteDimensional ℝ E] [inst_5 : FiniteDimensional ℝ F] (B : E ≃L[ℝ] F) {n : ℕ} (W₀ : (Fin n → ℝ) ≃L[ℝ] E)
+  (t : Fin n → ℝ) (M : ℕ) (c : ℝ),
+  let j := PhysicalCollision.expJet t (↑W₀) c;
+  let f := PhysicalCollision.expDesign t ↑W₀;
+  let N := PhysicalCollision.nuisance M j;
+  let v := Nᗮ.orthogonalProjection (j M);
+  let W := W₀.trans B;
+  let g :=
+    PhysicalCollision.gamma M (PhysicalCollision.expJet t (↑W) c) (Set.Ici 0) (PhysicalCollision.expDesign t ↑W) c;
+  let T := MeasuredCone.closedCone (⇑Nᗮ.orthogonalProjection '' PhysicalCollision.changes (Set.Ici 0) f c);
+  IsLeast ((fun u => ConeBudget.energy (PhysicalMetricTransport.G N B) (v + u)) '' T) (g ^ 2) ∧
+    IsLeast
+      ((fun u =>
+          ConeBudget.energy (PhysicalMetricTransport.G N B) (v + u) /
+            ConeBudget.energy (PhysicalMetricTransport.G N B) v) ''
+        T)
+      (g ^ 2 /
+        ‖(Submodule.map (↑B.toLinearEquiv) N)ᗮ.orthogonalProjection
+              (W fun i => (-t i) ^ M * Real.exp (-t i * c) / ↑M.factorial)‖ ^
+          2)
+'PhysicalMetricTransport.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EndpointBoundary.raw_minimal_cosine : ∀ {N : Type u_1} [inst : Fintype N] {m : ℕ},
+  Even (m + 1) →
+    ∀ {t sc : N → ℝ},
+      Function.Injective t →
+        (∀ (i : N), 0 < t i) →
+          (∀ (i : N), 0 < sc i) →
+            Fintype.card N = m + 1 →
+              ∀ {x y : ℝ}, 0 ≤ x → 0 ≤ y → EndpointAperture.pair (EndpointRaw.phys m t sc) x y = 1
+'EndpointBoundary.raw_minimal_cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EndpointWorstDesign.all_designs : ∀ {K : ℝ},
+  1 ≤ K → IsLUB ((fun a => 1 / BudgetDistortion.worstSq 1 K a) '' EndpointWorstDesign.apertures) ((K + 1) ^ 2 / (4 * K))
+'EndpointWorstDesign.all_designs' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SingularRates.raw_joint : ∀ {l : ℝ},
+  0 < l →
+    l < 1 →
+      ∃ K,
+        0 < K ∧
+          ∀ᶠ (x : ℝ × ℝ) in nhds 0,
+            0 < x.2 →
+              x.1 ≠ 0 →
+                |√(sInf (SingularRates.rates l x.1 x.2)) / (4 * SingularRecovery.B l * x.1 ^ 2) - 1| ≤ K * (|x.1| + x.2)
+'SingularRates.raw_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+@KernelDistance.chart : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] {r n : ℕ},
+  0 < r →
+    ((Fin n → ℝ) ≃L[ℝ] E) →
+      ∀ (Y F : ℝ → E) (D K U : Set ℝ),
+        MeasurableSet D →
+          D ∈ nhds 0 →
+            IsCompact K →
+              0 ∈ K →
+                ContinuousOn F K →
+                  ContinuousOn Y D →
+                    IsOpen U →
+                      Convex ℝ U →
+                        0 ∈ U →
+                          ContDiffOn ℝ (2 * ↑r) Y U →
+                            Set.EqOn F Y U →
+                              ∀ (φ : ℝ → ℝ),
+                                closure (φ '' D) = K →
+                                  (∀ x ∈ D, Y x = F (φ x)) →
+                                    (∀ (ρ : ℝ), 0 < ρ → ∃ d, 0 < d ∧ ∀ x ∈ D, |φ x| < d → |x| < ρ) →
+                                      (LinearIndependent ℝ fun j => KernelDesign.B Y U (↑j + 1)) →
+                                        ∀ (u : E →L[ℝ] ℝ),
+                                          (∀ (j : ℕ), 0 < j → j < 2 * r → u (KernelDesign.B Y U j) = 0) →
+                                            0 < u (KernelDesign.B Y U (2 * r)) →
+                                              (∀ y ∈ K, y ≠ 0 → 0 < u (F y - F 0)) →
+                                                ∀ (lo hi : ℝ),
+                                                  0 < lo →
+                                                    lo ≤ hi →
+                                                      let γ := ClusterKernelPlan.gamma (2 * r) (KernelDesign.B Y U) F K;
+                                                      0 < γ ∧
+                                                        ∃ m A' C h,
+                                                          m ≤ n - 2 * r ∧
+                                                            1 ≤ A' ∧
+                                                              0 < C ∧
+                                                                0 < h ∧
+                                                                  ∀ (x w : Fin r → ℝ) (z H β : ℝ),
+                                                                    Function.Injective x →
+                                                                      (∀ (i : Fin r), z ≠ x i) →
+                                                                        (∀ (i : Fin r), 0 < w i) →
+                                                                          ∑ i, w i = 1 →
+                                                                            (∀ (i : Fin r), |x i| ≤ H) →
+                                                                              |z| ≤ H →
+                                                                                0 < H →
+                                                                                  H ≤ h →
+                                                                                    lo ≤ β →
+                                                                                      β ≤ hi →
+                                                                                        ∃ μ sites,
+                                                                                          MeasureTheory.IsProbabilityMeasure
+                                                                                              μ ∧
+                                                                                            (∀ᵐ (y : ℝ) ∂μ,
+                                                                                                y ∈ Set.range sites) ∧
+                                                                                              (∀
+                                                                                                  (j :
+                                                                                                    Fin (r + 1) ⊕
+                                                                                                      Fin m),
+                                                                                                  sites j ∈ D) ∧
+                                                                                                (Function.Injective
+                                                                                                    fun j =>
+                                                                                                    sites (Sum.inl j)) ∧
+                                                                                                  (∃ j,
+                                                                                                      sites
+                                                                                                          (Sum.inl j) =
+                                                                                                        z) ∧
+                                                                                                    (∀
+                                                                                                        (j :
+                                                                                                          Fin (r + 1)),
+                                                                                                        |sites
+                                                                                                              (Sum.inl
+                                                                                                                j)| ≤
+                                                                                                          A' * H) ∧
+                                                                                                      ClusterCardinal.massScale
+                                                                                                              x w z *
+                                                                                                            ClusterCardinal.profile
+                                                                                                              β ≤
+                                                                                                          μ.real {z} ∧
+                                                                                                        ∀ (ω : ℝ),
+                                                                                                          0 ≤ ω →
+                                                                                                            (∀ (y : ℝ),
+                                                                                                                |y| ≤
+                                                                                                                    A' *
+                                                                                                                      H →
+                                                                                                                  ‖KernelDesign.A
+                                                                                                                          Y
+                                                                                                                          U
+                                                                                                                          (2 *
+                                                                                                                            r)
+                                                                                                                          y -
+                                                                                                                        KernelDesign.A
+                                                                                                                          Y
+                                                                                                                          U
+                                                                                                                          (2 *
+                                                                                                                            r)
+                                                                                                                          0‖ ≤
+                                                                                                                    ω) →
+                                                                                                              |sInf
+                                                                                                                          (KernelDistance.values
+                                                                                                                            Y
+                                                                                                                            D
+                                                                                                                            x
+                                                                                                                            w
+                                                                                                                            z
+                                                                                                                            (ClusterCardinal.massScale
+                                                                                                                                x
+                                                                                                                                w
+                                                                                                                                z *
+                                                                                                                              ClusterCardinal.profile
+                                                                                                                                β)) /
+                                                                                                                        (ClusterCardinal.gapScale
+                                                                                                                            x
+                                                                                                                            w
+                                                                                                                            z *
+                                                                                                                          β) -
+                                                                                                                      γ| ≤
+                                                                                                                  C *
+                                                                                                                    (H +
+                                                                                                                      ω) ∧
+                                                                                                                ‖KernelMeasurement.lawGap
+                                                                                                                      Y
+                                                                                                                      x
+                                                                                                                      w
+                                                                                                                      μ‖ ≤
+                                                                                                                  ClusterCardinal.gapScale
+                                                                                                                        x
+                                                                                                                        w
+                                                                                                                        z *
+                                                                                                                      β *
+                                                                                                                    (γ +
+                                                                                                                      C *
+                                                                                                                        (H +
+                                                                                                                          ω))
+'KernelDistance.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+@StieltjesDesign.time_max : ∀ {r : ℕ},
+  0 < r →
+    ∀ (τ σ : Fin (2 * r) → ℝ) (x W : Fin r → ℝ) (z η L eps : ℝ),
+      StrictMono τ →
+        (∀ (j : Fin (2 * r)), 0 < τ j) →
+          Function.Injective x →
+            (∀ (i : Fin r), z ≠ x i) →
+              (∀ (i : Fin r), 0 < W i) →
+                ∑ i, W i = 1 →
+                  (∀ (j : Fin (2 * r)), 0 ≤ σ j) →
+                    (∃ j, 0 < σ j) →
+                      0 < L →
+                        (∀ (i : Fin r), L ≤ x i) →
+                          0 < z →
+                            (∀ (i : Fin r),
+                                |ClusterGram.scale x (StieltjesPerturbRaw.tilt (StieltjesDesign.poles τ) x W) z i| ≤
+                                  eps) →
+                              0 < η →
+                                (let p := StieltjesDesign.poles τ;
+                                  let w := StieltjesPerturbRaw.tilt p x W;
+                                  let a := StieltjesPerturbRaw.poleWidth p fun j => τ j * σ j;
+                                  let t := StieltjesPerturbPole.t p a x w z η;
+                                  2 * StieltjesPerturb.F t ^ 2 * (2 + t) * (↑r * (eps / L) ^ 2) <
+                                    ((1 - StieltjesPerturb.F t) / 2) ^ 2) →
+                                  (let p := StieltjesDesign.poles τ;
+                                    let w := StieltjesPerturbRaw.tilt p x W;
+                                    let a := StieltjesPerturbRaw.poleWidth p fun j => τ j * σ j;
+                                    let t := StieltjesPerturbPole.t p a x w z η;
+                                    ↑r * eps * √t < L * ((1 - StieltjesPerturb.F t) / 2)) →
+                                    let p := StieltjesDesign.poles τ;
+                                    let w := StieltjesPerturbRaw.tilt p x W;
+                                    let b := fun j => τ j * σ j;
+                                    let a := StieltjesPerturbRaw.poleWidth p b;
+                                    let t := StieltjesPerturbPole.t p a x w z η;
+                                    let Gs := StieltjesGram.gram r p (StieltjesPerturbRaw.obs p x W) fun j => η * b j;
+                                    let Kz := StieltjesGram.vec r z ⬝ᵥ Gs⁻¹.mulVec (StieltjesGram.vec r z);
+                                    let A := Polynomial.eval z (StieltjesMoments.den p) / Kz;
+                                    IsGreatest {m | ∃ μ, StieltjesDesign.timeAdmissible τ σ x W η μ ∧ m = μ.real {z}}
+                                        A ∧
+                                      (∃ y d i₀ μ,
+                                          Function.Injective y ∧
+                                            y i₀ = z ∧
+                                              (∀ (i : Fin (r + 1)), 0 < y i) ∧
+                                                (∀ (i : Fin (r + 1)), 0 < d i) ∧
+                                                  ∑ i, d i = 1 ∧
+                                                    d i₀ = A ∧
+                                                      StieltjesDesign.timeAdmissible τ σ x W η μ ∧
+                                                        μ.real {z} = A ∧
+                                                          (∀ (f : ℝ → ℝ), ∫ (k : ℝ), f k ∂μ = ∑ i, d i * f (y i)) ∧
+                                                            (∀ (ν : MeasureTheory.Measure ℝ),
+                                                                StieltjesDesign.timeAdmissible τ σ x W η ν →
+                                                                  ν.real {z} = A → ν = μ) ∧
+                                                              ∀ (j : Fin (2 * r)),
+                                                                StieltjesDesign.measurement (τ j) μ =
+                                                                  StieltjesDesign.baseline x W (τ j) +
+                                                                    (-1) ^ (↑j + 1) * η * σ j) ∧
+                                        |A /
+                                                (Polynomial.eval z (StieltjesMoments.den p) *
+                                                  ClusterCardinal.massScale x w z) -
+                                              (StieltjesPerturb.F t -
+                                                2 * StieltjesPerturb.F t ^ 2 * StieltjesPerturbPole.corr p a x w z)| ≤
+                                          StieltjesPerturb.F t ^ 2 * max 1 t * (↑r * (eps / L) ^ 2)
+'StieltjesDesign.time_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+@StieltjesAxis.added_point_max : ∀ {r : ℕ},
+  0 < r →
+    ∀ (τ σ : Fin (2 * r) → ℝ) (x W : Fin r → ℝ) (z η L eps : ℝ),
+      StrictMono τ →
+        (∀ (j : Fin (2 * r)), 0 < τ j) →
+          Function.Injective x →
+            (∀ (i : Fin r), z ≠ x i) →
+              (∀ (i : Fin r), 0 < W i) →
+                ∑ i, W i = 1 →
+                  (∀ (j : Fin (2 * r)), 0 ≤ σ j) →
+                    (∃ j, 0 < σ j) →
+                      0 < L →
+                        (∀ (i : Fin r), L ≤ x i) →
+                          0 < z →
+                            (∀ (i : Fin r),
+                                |ClusterGram.scale x (StieltjesPerturbRaw.tilt (StieltjesDesign.poles τ) x W) z i| ≤
+                                  eps) →
+                              0 < η →
+                                (let p := StieltjesDesign.poles τ;
+                                  let w := StieltjesPerturbRaw.tilt p x W;
+                                  let a := StieltjesPerturbRaw.poleWidth p fun j => τ j * σ j;
+                                  let t := StieltjesPerturbPole.t p a x w z η;
+                                  2 * StieltjesPerturb.F t ^ 2 * (2 + t) * (↑r * (eps / L) ^ 2) <
+                                    ((1 - StieltjesPerturb.F t) / 2) ^ 2) →
+                                  (let p := StieltjesDesign.poles τ;
+                                    let w := StieltjesPerturbRaw.tilt p x W;
+                                    let a := StieltjesPerturbRaw.poleWidth p fun j => τ j * σ j;
+                                    let t := StieltjesPerturbPole.t p a x w z η;
+                                    ↑r * eps * √t < L * ((1 - StieltjesPerturb.F t) / 2)) →
+                                    let p := StieltjesDesign.poles τ;
+                                    let Gs :=
+                                      StieltjesGram.gram r p (StieltjesPerturbRaw.obs p x W) fun j => η * (τ j * σ j);
+                                    let q := Gs⁻¹.mulVec (StieltjesGram.vec r z);
+                                    let Kz := StieltjesGram.vec r z ⬝ᵥ q;
+                                    let d := Polynomial.eval z (StieltjesMoments.den p);
+                                    let A := d / Kz;
+                                    let pen := (StieltjesGram.poly q).leadingCoeff ^ 2 * d / Kz ^ 2;
+                                    0 < pen ∧
+                                      IsGreatest
+                                          {m |
+                                            ∃ μ,
+                                              StieltjesAxis.admissible τ σ x W η μ ∧
+                                                m = μ.real {StieltjesAddedPoint.incl z}}
+                                          A ∧
+                                        ∃ ν,
+                                          StieltjesDesign.timeAdmissible τ σ x W η ν ∧
+                                            ν.real {z} = A ∧
+                                              ∀ (μ : MeasureTheory.Measure StieltjesAddedPoint.Axis),
+                                                StieltjesAxis.admissible τ σ x W η μ →
+                                                  μ.real {StieltjesAddedPoint.incl z} +
+                                                        μ.real {StieltjesAddedPoint.atInf} * pen ≤
+                                                      A ∧
+                                                    (0 < μ.real {StieltjesAddedPoint.atInf} →
+                                                        μ.real {StieltjesAddedPoint.incl z} < A) ∧
+                                                      (μ.real {StieltjesAddedPoint.incl z} = A ↔
+                                                        μ = MeasureTheory.Measure.map StieltjesAddedPoint.incl ν)
+'StieltjesAxis.added_point_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GaussianBudgetPhysical.exact : ∀ {E : Type u_1} {X : Type u_2} [inst : NormedAddCommGroup E]
+  [inst_1 : InnerProductSpace ℝ E] [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [inst_4 : BorelSpace E]
+  [inst_5 : NormedAddCommGroup X] [inst_6 : NormedSpace ℝ X] [inst_7 : MeasurableSpace X] [inst_8 : BorelSpace X]
+  {n N : ℕ},
+  0 < N →
+    ∀ (W : X ≃L[ℝ] E) (bref : OrthonormalBasis (Fin (n + 1)) ℝ E) (I : Set ℝ) (f : ℝ → E),
+      Measurable f →
+        ∀ {B : ℝ},
+          (∀ x ∈ I, ‖f x‖ ≤ B) →
+            ∀ (q mass : ℝ) (m : E),
+              (PhysicalCollision.alternatives I f q mass).Nonempty →
+                0 < Metric.infDist m (PhysicalCollision.alternatives I f q mass) →
+                  ∀ {α β : ℝ},
+                    0 < α →
+                      0 < β →
+                        α + β < 1 →
+                          let C := PhysicalCollision.alternatives I f q mass;
+                          let D := Metric.infDist m C;
+                          let μ := GaussianObserved.readout W bref (1 / ↑N);
+                          IsLeast {b | GaussianObserved.observedFeasible C μ m b b}
+                              (GaussianDecision.Phi (-(√↑N * D / 2))) ∧
+                            (GaussianObserved.observedFeasible C μ m α β ↔
+                              ⌈((GaussianQuantile.quantile (1 - α) + GaussianQuantile.quantile (1 - β)) / D) ^ 2⌉₊ ≤ N)
+'GaussianBudgetPhysical.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Round7Interfaces.exact_lower_moment_recovery : ∀ (r : ℕ),
+  0 < r →
+    ∀ (lo hi B : ℝ),
+      0 < lo →
+        lo ≤ hi →
+          ∃ R A H₀,
+            1 ≤ R ∧
+              0 < A ∧
+                0 < H₀ ∧
+                  ∀ (x w : Fin r → ℝ) (z H β : ℝ) (u : Fin (2 * r + 1) → ℝ),
+                    Function.Injective x →
+                      (∀ (i : Fin r), z ≠ x i) →
+                        (∀ (i : Fin r), 0 < w i) →
+                          ∑ i, w i = 1 →
+                            0 < H →
+                              H ≤ H₀ →
+                                |z| ≤ H →
+                                  (∀ (i : Fin r), |x i| ≤ H) →
+                                    lo ≤ β →
+                                      β ≤ hi →
+                                        u 0 = 0 →
+                                          (∀ (j : Fin (2 * r + 1)), |u j| ≤ B) →
+                                            ∃ v pw a,
+                                              Function.Injective v ∧
+                                                v a = z ∧
+                                                  (∀ (j : Fin (r + 1)), 0 < pw j) ∧
+                                                    ∑ j, pw j = 1 ∧
+                                                      (∀ (j : Fin (r + 1)), |v j| ≤ R * H) ∧
+                                                        ClusterCardinal.massScale x w z * ClusterCardinal.profile β ≤
+                                                            pw a ∧
+                                                          (∀ (j : Fin (2 * r + 1)),
+                                                              j ≠ Fin.last (2 * r) →
+                                                                ∑ i, pw i * v i ^ ↑j =
+                                                                  ∑ i, w i * x i ^ ↑j +
+                                                                    ClusterCardinal.gapScale x w z * β * u j) ∧
+                                                            ∑ i, pw i * v i ^ (2 * r) =
+                                                              ∑ i, w i * x i ^ (2 * r) +
+                                                                ClusterCardinal.gapScale x w z * (β + A * H)
+'Round7Interfaces.exact_lower_moment_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Round7Interfaces.companion_interval_iff : ∀ {r : ℕ} (y w : Fin r → ℝ),
+  Function.Injective y →
+    (∀ (i : Fin r), 0 < w i) →
+      ∀ (A B : ℝ),
+        (∀ (i : Fin r), y i ∈ Set.Icc A B) ↔
+          ∀ (p : Polynomial ℝ),
+            p.natDegree < r →
+              0 ≤ ∑ i, w i * (y i - A) * Polynomial.eval (y i) p ^ 2 ∧
+                0 ≤ ∑ i, w i * (B - y i) * Polynomial.eval (y i) p ^ 2
+'Round7Interfaces.companion_interval_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Round7Contact.interval_from_tilted_quadrature : ∀ {r : ℕ} (y w : Fin r → ℝ),
+  Function.Injective y →
+    (∀ (i : Fin r), 0 < w i) →
+      ∀ (L : Polynomial ℝ →ₗ[ℝ] ℝ) (z a A B : ℝ),
+        (∀ (q : Polynomial ℝ),
+            q.natDegree < 2 * r → L q = a * Polynomial.eval z q + ∑ i, w i * Polynomial.eval (y i) q) →
+          ((∀ (i : Fin r), y i ∈ Set.Icc A B) ↔
+            ∀ (p : Polynomial ℝ),
+              p.natDegree < r →
+                a * (z - A) * Polynomial.eval z p ^ 2 ≤ L ((Polynomial.X - Polynomial.C A) * p ^ 2) ∧
+                  a * (B - z) * Polynomial.eval z p ^ 2 ≤ L ((Polynomial.C B - Polynomial.X) * p ^ 2))
+'Round7Contact.interval_from_tilted_quadrature' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Round7Contact.switch_branch_slope : ∀ {t β l p q : ℝ},
+  0 < β →
+    (1 - t) * β = t →
+      l ^ 2 = 1 / 4 →
+        ∀ (c v : ℝ → ℝ),
+          c 0 = 1 / l →
+            v 0 = -β →
+              HasDerivAt c p 0 →
+                HasDerivAt v q 0 →
+                  ((fun h => Round7Contact.endpointScore t l h (c h) (v h)) =ᶠ[nhds 0] fun x => 0) → p = 1 + 7 * β
+'Round7Contact.switch_branch_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Round7SharpAnchor.exact_reserved_recovery : ∀ (r : ℕ),
+  0 < r →
+    ∀ (lo hi B c : ℝ),
+      0 < lo →
+        lo ≤ hi →
+          0 ≤ c →
+            ∃ R A h,
+              1 ≤ R ∧
+                0 < A ∧
+                  0 < h ∧
+                    ∀ (x w : Fin r → ℝ) (z H β : ℝ) (u : Fin (2 * r + 1) → ℝ),
+                      Function.Injective x →
+                        (∀ (i : Fin r), z ≠ x i) →
+                          (∀ (i : Fin r), 0 < w i) →
+                            ∑ i, w i = 1 →
+                              0 < H →
+                                H ≤ h →
+                                  |z| ≤ H →
+                                    (∀ (i : Fin r), |x i| ≤ H) →
+                                      lo ≤ β →
+                                        β ≤ hi →
+                                          u 0 = 0 →
+                                            (∀ (j : Fin (2 * r + 1)), |u j| ≤ B) →
+                                              let δ := ClusterCardinal.gapScale x w z * β;
+                                              ∃ s,
+                                                |s - 1| ≤ A * H ∧
+                                                  ∃ y pw i₀,
+                                                    Function.Injective y ∧
+                                                      y i₀ = z ∧
+                                                        (∀ (i : Fin (r + 1)), 0 < pw i) ∧
+                                                          ∑ i, pw i = 1 ∧
+                                                            (∀ (i : Fin (r + 1)), |y i| ≤ R * H) ∧
+                                                              0 < 1 - c * δ ∧
+                                                                pw i₀ =
+                                                                    ClusterCardinal.massScale x w z *
+                                                                        ClusterCardinal.profile β /
+                                                                      (1 - c * δ) ∧
+                                                                  ∀ (j : Fin (2 * r + 1)),
+                                                                    ∑ i, pw i * y i ^ ↑j =
+                                                                      ∑ i, w i * x i ^ ↑j +
+                                                                        δ * if j = Fin.last (2 * r) then s else u j
+'Round7SharpAnchor.exact_reserved_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Round7SharpAnchor.variation : ∀ {r : ℕ},
+  0 < r →
+    ∀ {x w : Fin r → ℝ} {z η H R M s t : ℝ} {u : Fin (2 * r + 1) → ℝ}
+      (ds : ClusterAtomic.Data x w z η H R M (Round7SharpAnchor.replaceTop u s))
+      (dt : ClusterAtomic.Data x w z η H R M (Round7SharpAnchor.replaceTop u t)),
+      0 < η →
+        (ClusterGram.functional x w (Round7SharpAnchor.replaceTop u s) η) 1 = 1 →
+          ds.rep.factor / Polynomial.eval z ds.rep.Q - dt.rep.factor / Polynomial.eval z dt.rep.Q ≤
+            M * ClusterCardinal.massScale x w z * |s - t|
+'Round7SharpAnchor.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Round7SharpAnchor.crossing : ∀ {r : ℕ},
+  0 < r →
+    ∀ (x w : Fin r → ℝ) (z η H R M p q a : ℝ) (u : Fin (2 * r + 1) → ℝ),
+      p ≤ q →
+        0 < η →
+          0 ≤ M * ClusterCardinal.massScale x w z →
+            (∀ s ∈ Set.Icc p q, (ClusterGram.functional x w (Round7SharpAnchor.replaceTop u s) η) 1 = 1) →
+              (∀ s ∈ Set.Icc p q, Nonempty (ClusterAtomic.Data x w z η H R M (Round7SharpAnchor.replaceTop u s))) →
+                (∀ (d : ClusterAtomic.Data x w z η H R M (Round7SharpAnchor.replaceTop u p)),
+                    d.rep.factor / Polynomial.eval z d.rep.Q ≤ a) →
+                  (∀ (d : ClusterAtomic.Data x w z η H R M (Round7SharpAnchor.replaceTop u q)),
+                      a ≤ d.rep.factor / Polynomial.eval z d.rep.Q) →
+                    ∃ s ∈ Set.Icc p q, ∃ d, d.rep.factor / Polynomial.eval z d.rep.Q = a
+'Round7SharpAnchor.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Round7SharpAnchor.exact_quadrature_reading : ∀ {r : ℕ},
+  0 < r →
+    ∀ (g : ℕ → ℝ → ℝ) (R Z B A L : ℝ),
+      0 < R →
+        0 ≤ Z →
+          0 ≤ A →
+            1 ≤ L →
+              KernelMoving.chain (2 * r) g R →
+                (∀ y ∈ Set.Icc (-R) R, |g (2 * r) y| ≤ Z) →
+                  ∃ K h,
+                    0 < K ∧
+                      0 < h ∧
+                        ∀ (H δ s : ℝ) (u : Fin (2 * r + 1) → ℝ) (x w : Fin r → ℝ) (k : ℕ) (y pw : Fin k → ℝ),
+                          0 < H →
+                            H ≤ h →
+                              0 ≤ δ →
+                                |s - 1| ≤ A * H →
+                                  (∀ (j : Fin (2 * r + 1)), |u j| ≤ B) →
+                                    Function.Injective x →
+                                      (∀ (i : Fin r), |x i| ≤ H) →
+                                        (∀ (i : Fin k), 0 ≤ pw i) →
+                                          (∀ (i : Fin k), |y i| ≤ L * H) →
+                                            (∀ (j : Fin (2 * r + 1)),
+                                                ((ClusterReadings.lawEval pw y fun t => t ^ ↑j) -
+                                                    ClusterReadings.lawEval w x fun t => t ^ ↑j) =
+                                                  δ * Round7SharpAnchor.replaceTop u s j) →
+                                              ∀ (ω : ℝ),
+                                                (∀ (t : ℝ), |t| ≤ L * H → |g (2 * r) t - g (2 * r) 0| ≤ ω) →
+                                                  |ClusterReadings.lawEval pw y (g 0) -
+                                                          ClusterReadings.lawEval w x (g 0) -
+                                                        δ *
+                                                          ∑ j,
+                                                            g (↑j) 0 / ↑(↑j).factorial *
+                                                              Round7SharpAnchor.replaceTop u 1 j| ≤
+                                                    K * (δ * (H + ω))
+'Round7SharpAnchor.exact_quadrature_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+@KernelGlobal.barrier : ∀ {r : ℕ},
+  0 < r →
+    ∀ (f : Fin (2 * r + 1) → ℕ → ℝ → ℝ) (g u : ℕ → ℝ → ℝ) (R B : ℝ),
+      0 < R →
+        0 < B →
+          ∀ (D : Set ℝ),
+            (∀ (j : Fin (2 * r + 1)), KernelMoving.chain (2 * r) (f j) R) →
+              KernelMoving.chain (2 * r) g R →
+                KernelMoving.chain (2 * r) u R →
+                  (∀ (j : Fin (2 * r + 1)), ∀ y ∈ Set.Icc (-R) R, |f j (2 * r) y| ≤ B) →
+                    (∀ y ∈ Set.Icc (-R) R, |g (2 * r) y| ≤ B) →
+                      (∀ y ∈ Set.Icc (-R) R, |u (2 * r) y| ≤ B) →
+                        (∀ (j : Fin (2 * r + 1)), ∀ y ∈ D, |f j 0 y| ≤ B) →
+                          IsUnit (KernelMoving.jet f).det →
+                            (∀ m < 2 * r, g m 0 = 0) →
+                              (∀ m < 2 * r, u m 0 = 0) →
+                                ContinuousAt (g (2 * r)) 0 →
+                                  ContinuousAt (u (2 * r)) 0 →
+                                    0 < g (2 * r) 0 →
+                                      0 < u (2 * r) 0 →
+                                        (∀ y ∈ D, 0 ≤ g 0 y) →
+                                          (∀ (ρ : ℝ), 0 < ρ → ∃ m, 0 < m ∧ ∀ y ∈ D, ρ ≤ |y| → m ≤ u 0 y) →
+                                            ∃ W K C h,
+                                              0 < W ∧
+                                                0 < K ∧
+                                                  0 < C ∧
+                                                    0 < h ∧
+                                                      ∀ (H : ℝ),
+                                                        0 < H →
+                                                          H ≤ h →
+                                                            ∀ (V : Finset ℝ),
+                                                              V.card = r →
+                                                                (∀ y ∈ V, |y| ≤ H) →
+                                                                  ∃ b d,
+                                                                    ‖b‖ ≤ K * H ∧
+                                                                      ‖d‖ ≤ K * H ∧
+                                                                        (∀ y ∈ D,
+                                                                            0 ≤
+                                                                              KernelBarrier.moved f g b 0 y +
+                                                                                W * H * KernelBarrier.moved f u d 0 y) ∧
+                                                                          ∀ (ω : ℝ),
+                                                                            (∀ (y : ℝ),
+                                                                                |y| ≤ H →
+                                                                                  |g (2 * r) y - g (2 * r) 0| ≤ ω) →
+                                                                              ∀ (x : ℝ),
+                                                                                |x| ≤ H →
+                                                                                  |KernelBarrier.moved f g b 0 x +
+                                                                                          W * H *
+                                                                                            KernelBarrier.moved f u d 0
+                                                                                              x -
+                                                                                        Polynomial.eval x
+                                                                                              (Lagrange.nodal V id) ^
+                                                                                            2 *
+                                                                                          KernelBarrier.top (2 * r) g| ≤
+                                                                                    Polynomial.eval x
+                                                                                          (Lagrange.nodal V id) ^
+                                                                                        2 *
+                                                                                      (ω + C * H)
+'KernelGlobal.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ClusterExactNodes.exactNodes : ∀ {r : ℕ},
+  0 < r →
+    ∀ (x w : Fin r → ℝ) (z β H : ℝ),
+      0 < β →
+        Function.Injective x →
+          (∀ (i : Fin r), z ≠ x i) →
+            (∀ (i : Fin r), 0 < w i) →
+              ∑ i, w i = 1 →
+                (∀ (i : Fin r), |x i| ≤ H) →
+                  |z| ≤ H →
+                    ∃ V,
+                      V.card = r ∧
+                        ClusterCertificate.kernel x w z β = Lagrange.nodal V id ∧
+                          z ∉ V ∧
+                            (∀ s ∈ V, |s| ≤ (1 + ↑r * (2 * β)) * H) ∧
+                              ∃ y pw i,
+                                Function.Injective y ∧
+                                  y i = z ∧
+                                    (∀ (j : Fin (r + 1)), 0 < pw j) ∧
+                                      ∑ j, pw j = 1 ∧
+                                        pw i = ClusterCardinal.massScale x w z * ClusterCardinal.profile β ∧
+                                          (∀ (j : Fin (r + 1)), j ≠ i → y j ∈ V) ∧
+                                            ∀ (j : Fin (2 * r + 1)),
+                                              ∑ l, pw l * y l ^ ↑j =
+                                                ∑ l, w l * x l ^ ↑j +
+                                                  ClusterCardinal.gapScale x w z * β * ClusterExactNodes.topOnly r j
+'ClusterExactNodes.exactNodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ClusterJetCriterion.physical : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] {n M : ℕ} (t : Fin n → ℝ) (c : ℝ) (W : (Fin n → ℝ) ≃L[ℝ] E),
+  let f := PhysicalCollision.expDesign t ↑W;
+  let J := PhysicalCollision.expJet t (↑W) c;
+  let N := PhysicalCollision.nuisance M J;
+  let P := Nᗮ.orthogonalProjection;
+  PhysicalCollision.gamma M J (Set.Ici 0) f c = ‖P (J M)‖ ↔ ∀ (y : ℝ), 0 ≤ y → 0 ≤ inner (P (J M)) (P (f y - f c))
+'ClusterJetCriterion.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EndpointInverse.physical : ∀ {n : ℕ} {t : Fin n → ℝ},
+  StrictMono t →
+    (∀ (i : Fin n), 0 < t i) →
+      ∀ (S : Finset ℝ) (r : ℝ → ℕ) (fast : Bool),
+        (∑ y ∈ S, r y + if fast = true then 1 else 0) ≤ n →
+          ∀ {z E : ℝ},
+            z ∈ S →
+              z < E →
+                (∀ y ∈ S, 0 < r y) →
+                  (∀ y ∈ S, y = E ∨ Even (r y)) →
+                    ∃ b d,
+                      (∀ x ∈ S, ∀ j < r x, EndpointInverse.affineJet t b d x j = 0) ∧
+                        EndpointInverse.affineJet t b d z (r z) = ↑(r z).factorial ∧
+                          (∀ x ∈ S, d + EndpointFace.score t b x = 0) ∧
+                            (∀ x ≤ E, x ∉ S → 0 < d + EndpointFace.score t b x) ∧ if fast = true then d = 0 else 0 < d
+'EndpointInverse.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EndpointRealization.realize : ∀ {n M q : ℕ} {t : Fin n → ℝ},
+  StrictMono t →
+    (∀ (i : Fin n), 0 < t i) →
+      ∀ (S : Finset ℝ) (r : ℝ → ℕ) (fast : Bool),
+        (∑ y ∈ S, r y + if fast = true then 1 else 0) ≤ n →
+          ∀ {z E' : ℝ},
+            z ∈ S →
+              z < E' →
+                (∀ y ∈ S, 0 < r y) →
+                  (∀ y ∈ S, y = E' ∨ Even (r y)) →
+                    r z = M →
+                      ∀ (xs : Fin q → Option ℝ) (a : Fin q → ℝ),
+                        (∀ (i : Fin q), 0 ≤ a i) →
+                          (∀ (i : Fin q), EndpointRealization.contact S fast z (xs i)) →
+                            (∀ (i : Fin q), EndpointRealization.domain E' (xs i)) →
+                              let R :=
+                                EndpointRealization.derivative t z M + ∑ i, a i • EndpointRealization.site t z (xs i);
+                              ∃ b,
+                                let W := CovarianceRealization.metric b R;
+                                (∀ (x : EndpointRealization.E n), x ≠ 0 → 0 < inner x (W x)) ∧
+                                  W R = b ∧
+                                    R ∈ EndpointRealization.feasible t z E' M ∧
+                                      (∀ x ∈ EndpointRealization.feasible t z E' M,
+                                          1 ≤ inner x (W x) ∧ (inner x (W x) = 1 ↔ x = R)) ∧
+                                        ∀ (o : Option ℝ),
+                                          EndpointRealization.domain E' o →
+                                            o ≠ some z →
+                                              (inner b (EndpointRealization.site t z o) = 0 ↔
+                                                EndpointRealization.contact S fast z o)
+'EndpointRealization.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EndpointIdentification.unique_coefficients : ∀ {n M q : ℕ} {t : Fin n → ℝ},
+  StrictMono t →
+    ∀ {S : Finset ℝ} (r : ℝ → ℕ),
+      ∑ y ∈ S, r y ≤ n →
+        ∀ {z : ℝ},
+          z ∈ S →
+            r z = M →
+              (∀ y ∈ S, 0 < r y) →
+                ∀ (xs : Fin q → Option ℝ),
+                  Function.Injective xs →
+                    (∀ (i : Fin q) (x : ℝ), xs i = some x → x ∈ S ∧ x ≠ z) →
+                      ∀ (l : Fin (M - 1) → ℝ) (a : Fin q → ℝ),
+                        ∑ j, l j • EndpointRealization.derivative t z (↑j + 1) +
+                              ∑ i, a i • EndpointRealization.site t z (xs i) =
+                            0 →
+                          (∀ (j : Fin (M - 1)), l j = 0) ∧ ∀ (i : Fin q), a i = 0
+'EndpointIdentification.unique_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ClusterSchurOrthogonal.inverse_principal : ∀ {E : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : InnerProductSpace ℝ E] [inst_2 : FiniteDimensional ℝ E] (N : Submodule ℝ E) {W : E →ₗ[ℝ] E} {l u : ℝ}
+  (lp : 0 < l) (hw : ConeBudget.MetricBounds W l u),
+  ClusterSchurOrthogonal.block Nᗮ Nᗮ ↑(ClusterSchurOrthogonal.whole lp hw).symm =
+    ↑((ClusterSchurOrthogonal.blocks N hw).Ge lp).symm
+'ClusterSchurOrthogonal.inverse_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhysicalMetricTransport.endpoint_maximum : ∀ {N : Type u_1} [inst : Fintype N] (L₀ : Type u_2)
+  [inst_1 : NormedAddCommGroup L₀] [inst_2 : InnerProductSpace ℝ L₀] [inst_3 : FiniteDimensional ℝ L₀] {m : ℕ},
+  Even (m + 1) →
+    ∀ {t sc : N → ℝ},
+      Function.Injective t →
+        (∀ (i : N), 0 < t i) →
+          (∀ (i : N), 0 < sc i) →
+            m + 2 ≤ Fintype.card N →
+              ∀ {T l u : ℝ},
+                1 ≤ T →
+                  0 < l →
+                    l ≤ u →
+                      let V := EndpointRaw.phys m t sc;
+                      let v := EndpointAperture.unit (V 1);
+                      let c := min (EndpointAperture.pair V 1 0) (EndpointAperture.pair V 1 T);
+                      let S := {w | w ∈ EndpointCone.closedSpan (V '' EndpointCone.interiorSites T) ∧ ‖w‖ = 1};
+                      IsGreatest ((fun x => x⁻¹) '' ClusterSchurEnvelope.rawRatios L₀ l u v S)
+                        (BudgetDistortion.worstSq l u c)⁻¹
+'PhysicalMetricTransport.endpoint_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EndpointCone.finite_sharp : ∀ {N : Type u_1} [inst : Fintype N] {m : ℕ},
+  Even (m + 1) →
+    ∀ {t sc : N → ℝ},
+      Function.Injective t →
+        (∀ (i : N), 0 < t i) →
+          (∀ (i : N), 0 < sc i) →
+            m + 2 ≤ Fintype.card N →
+              ∀ {T l L : ℝ},
+                1 ≤ T →
+                  0 < l →
+                    l ≤ L →
+                      let U := EndpointRaw.phys m t sc;
+                      let C := min (EndpointAperture.pair U 1 0) (EndpointAperture.pair U 1 T);
+                      IsLeast
+                        (ConeBudget.possible l L (EndpointAperture.unit (U 1))
+                          {w | w ∈ EndpointCone.closedSpan (U '' EndpointCone.interiorSites T) ∧ ‖w‖ = 1})
+                        (BudgetDistortion.worstSq l L C)
+'EndpointCone.finite_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EndpointWorstDesign.finite_strict : ∀ {K c : ℝ},
+  1 < K → c ∈ EndpointWorstDesign.apertures → 1 / BudgetDistortion.worstSq 1 K c < (K + 1) ^ 2 / (4 * K)
+'EndpointWorstDesign.finite_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SingularBudget.sharp_inflation : ∀ {e : ℝ},
+  0 < e → SingularBudget.inflation e = 1 + max 0 (1 - 317 * e) ^ 2 / (16 * e * (81 + 83 * e))
+'SingularBudget.sharp_inflation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SingularFixed.raw_fixed : ∀ {l e : ℝ},
+  0 < l →
+    l < 1 →
+      0 < e →
+        e ≤ 1 →
+          Filter.Tendsto (fun h => sInf (SingularRates.rates l h e) / h ^ 4) (nhdsWithin 0 {0}ᶜ)
+            (nhds (SingularRecovery.B l ^ 2 * SingularFixed.G e))
+'SingularFixed.raw_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+StieltjesPerturbSupport.uniform_threshold : ∀ (r : ℕ) {L U : ℝ},
+  0 < L →
+    0 < U →
+      ∀ᶠ (eps : ℝ) in nhds 0,
+        0 ≤ eps →
+          ∀ (T : ℝ),
+            0 < T →
+              T ≤ U →
+                2 * StieltjesPerturb.F T ^ 2 * (2 + T) * (↑r * (eps / L) ^ 2) < ((1 - StieltjesPerturb.F T) / 2) ^ 2 ∧
+                  ↑r * eps * √T < L * ((1 - StieltjesPerturb.F T) / 2)
+'StieltjesPerturbSupport.uniform_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+@KernelNaturalLower.lower : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] {r : ℕ},
+  0 < r →
+    ∀ (Y : ℝ → E) (D U : Set ℝ),
+      IsOpen U →
+        ContDiffOn ℝ (2 * ↑r) Y U →
+          ∀ (R : ℝ),
+            0 < R →
+              Set.Icc (-R) R ⊆ U →
+                ∀ (Z : ℝ),
+                  0 < Z →
+                    (∀ s ∈ D, ‖Y s‖ ≤ Z) →
+                      (LinearIndependent ℝ fun j => KernelDesign.B Y U (↑j + 1)) →
+                        ∀ (g u : E →L[ℝ] ℝ),
+                          ‖g‖ ≤ 1 →
+                            (∀ (j : ℕ), 0 < j → j < 2 * r → g (KernelDesign.B Y U j) = 0) →
+                              (∀ (j : ℕ), 0 < j → j < 2 * r → u (KernelDesign.B Y U j) = 0) →
+                                0 < g (KernelDesign.B Y U (2 * r)) →
+                                  0 < u (KernelDesign.B Y U (2 * r)) →
+                                    (∀ x ∈ D, 0 ≤ g (Y x - Y 0)) →
+                                      (∀ (ρ : ℝ), 0 < ρ → ∃ m, 0 < m ∧ ∀ y ∈ D, ρ ≤ |y| → m ≤ u (Y y - Y 0)) →
+                                        ∀ (βmax : ℝ),
+                                          0 < βmax →
+                                            ∃ A' K P h,
+                                              1 ≤ A' ∧
+                                                0 < K ∧
+                                                  0 ≤ P ∧
+                                                    0 < h ∧
+                                                      ∀ (x w : Fin r → ℝ) (z H β : ℝ),
+                                                        Function.Injective x →
+                                                          (∀ (i : Fin r), z ≠ x i) →
+                                                            (∀ (i : Fin r), 0 < w i) →
+                                                              ∑ i, w i = 1 →
+                                                                (∀ (i : Fin r), |x i| ≤ H) →
+                                                                  |z| ≤ H →
+                                                                    z ∈ D →
+                                                                      0 < H →
+                                                                        H ≤ h →
+                                                                          0 < β →
+                                                                            β ≤ βmax →
+                                                                              ∀ (μ : MeasureTheory.Measure ℝ)
+                                                                                [inst_3 :
+                                                                                  MeasureTheory.IsProbabilityMeasure μ],
+                                                                                (∀ᵐ (y : ℝ) ∂μ, y ∈ D) →
+                                                                                  MeasureTheory.Integrable Y μ →
+                                                                                    ClusterCardinal.massScale x w z *
+                                                                                          ClusterCardinal.profile β ≤
+                                                                                        μ.real {z} →
+                                                                                      ∀ (ω : ℝ),
+                                                                                        (∀ (y : ℝ),
+                                                                                            |y| ≤ A' * H →
+                                                                                              ‖KernelDesign.A Y U
+                                                                                                      (2 * r) y -
+                                                                                                    KernelDesign.A Y U
+                                                                                                      (2 * r) 0‖ ≤
+                                                                                                ω) →
+                                                                                          ClusterCardinal.gapScale x w
+                                                                                                  z *
+                                                                                                β *
+                                                                                              (g
+                                                                                                  (KernelDesign.B Y U
+                                                                                                    (2 * r)) -
+                                                                                                (1 + 2 * β) *
+                                                                                                  (ω + K * H)) ≤
+                                                                                            (1 + P * H) *
+                                                                                              ‖KernelMeasurement.lawGap
+                                                                                                  Y x w μ‖
+'KernelNaturalLower.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+@KernelTransfer.raw_reading_transfer : ∀ {r : ℕ},
+  0 < r →
+    ∀ (g : ℕ → ℝ → ℝ) (R Z U : ℝ),
+      0 < R →
+        0 ≤ Z →
+          0 ≤ U →
+            KernelMoving.chain (2 * r) g R →
+              (∀ y ∈ Set.Icc (-R) R, |g (2 * r) y| ≤ Z) →
+                ∃ C H₀,
+                  0 < C ∧
+                    0 < H₀ ∧
+                      ∀ (H : ℝ),
+                        0 < H →
+                          H ≤ H₀ →
+                            ∀ (x w : Fin r → ℝ),
+                              Function.Injective x →
+                                (∀ (i : Fin r), |x i| ≤ H) →
+                                  ∀ (k : ℕ) (y v : Fin k → ℝ),
+                                    (∀ (i : Fin k), 0 ≤ v i) →
+                                      (∀ (i : Fin k), |y i| ≤ H) →
+                                        ∀ (η : ℝ) (u : Fin (2 * r + 1) → ℝ),
+                                          0 ≤ η →
+                                            (∀ (m : Fin (2 * r + 1)), |u m| ≤ U) →
+                                              (∀ (m : Fin (2 * r + 1)),
+                                                  ((ClusterReadings.lawEval v y fun s => s ^ ↑m) -
+                                                      ClusterReadings.lawEval w x fun s => s ^ ↑m) =
+                                                    η * u m) →
+                                                ∀ (ω : ℝ),
+                                                  (∀ (s : ℝ), |s| ≤ H → |g (2 * r) s - g (2 * r) 0| ≤ ω) →
+                                                    |ClusterReadings.lawEval v y (g 0) -
+                                                            ClusterReadings.lawEval w x (g 0) -
+                                                          η * ∑ m, g (↑m) 0 / ↑(↑m).factorial * u m| ≤
+                                                      C * (η * (H + ω))
+'KernelTransfer.raw_reading_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+@RoundFiveAlignment.witness_in_plane : ∀ {l h : ℝ},
+  SingularRecovery.H (h * SingularRecovery.V l h) + 1 / 4 ≠ 0 →
+    SingularMetric.g (SingularRecovery.X l h) (SingularRecovery.X l h + SingularRecovery.Y l h)
+        (3 * SingularRecovery.X l h / 4 + 3 * SingularRecovery.Y l h / 2 + SingularRecovery.Z l h) =
+      0
+'RoundFiveAlignment.witness_in_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CubicCriticalPhysical.active : ∀ {t β l : ℝ},
+  0 < t →
+    t < 1 →
+      (1 - t) * β = t →
+        l = -1 / 2 ∨ l = 1 / 2 →
+          ∃ C,
+            0 < C ∧
+              ∀ᶠ (h : ℝ) in nhds 0,
+                l * h < 0 →
+                  ∃ μ,
+                    MeasureTheory.IsProbabilityMeasure μ ∧
+                      (∀ᵐ (y : ℝ) ∂μ, y ∈ Set.Icc (-1 / 2) (1 / 2)) ∧
+                        t ≤ μ.real {h} ∧
+                          0 < μ.real {l} ∧
+                            |μ.real {l} - CubicCritical.leading β l * h ^ 3| ≤ C * |h| ^ 4 ∧
+                              ∀ (ν : MeasureTheory.Measure ℝ),
+                                MeasureTheory.IsProbabilityMeasure ν →
+                                  (∀ᵐ (y : ℝ) ∂ν, y ∈ Set.Icc (-1 / 2) (1 / 2)) →
+                                    t ≤ ν.real {h} → CubicCriticalPhysical.risk l μ ≤ CubicCriticalPhysical.risk l ν
+'CubicCriticalPhysical.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhysicalCollision.exponentialDistance : Prop :=
+∀ (r n : ℕ),
+  0 < r →
+    2 * r ≤ n →
+      ∀ (t : Fin n → ℝ),
+        Function.Injective t →
+          (∀ (i : Fin n), 0 < t i) →
+            ∀ (c : ℝ),
+              0 < c →
+                ∀ (W : (Fin n → ℝ) ≃L[ℝ] EuclideanSpace ℝ (Fin n)),
+                  let f := PhysicalCollision.expDesign t ↑W;
+                  let J := PhysicalCollision.expJet t (↑W) c;
+                  let g := PhysicalCollision.gamma (2 * r) J (Set.Ici 0) f c;
+                  0 < g ∧ PhysicalCollision.uniformGap r (Set.Ici 0) f c g fun x => 0
+def PhysicalCollision.uniformGap.{u_1} : {E : Type u_1} →
+  [inst : NormedAddCommGroup E] → [inst : NormedSpace ℝ E] → ℕ → Set ℝ → (ℝ → E) → ℝ → ℝ → (ℝ → ℝ) → Prop :=
+fun {E} [NormedAddCommGroup E] [NormedSpace ℝ E] r I f c g Ω =>
+  ∀ (lo hi : ℝ),
+    0 < lo →
+      lo ≤ hi →
+        hi < 1 →
+          ∃ C H₀,
+            0 < C ∧
+              0 < H₀ ∧
+                ∀ (H : ℝ),
+                  0 < H →
+                    H ≤ H₀ →
+                      ∀ (x w : Fin r → ℝ) (z lam : ℝ),
+                        Function.Injective x →
+                          (∀ (i : Fin r), z ≠ x i) →
+                            (∀ (i : Fin r), 0 < w i) →
+                              ∑ i, w i = 1 →
+                                (∀ (i : Fin r), |x i| ≤ H) →
+                                  |z| ≤ H →
+                                    lo ≤ lam →
+                                      lam ≤ hi →
+                                        |PhysicalCollision.finiteGap I f c x w z lam -
+                                              lam / (1 - lam) * ClusterCardinal.gapScale x w z * g| ≤
+                                          lam / (1 - lam) * ClusterCardinal.gapScale x w z * C * (H + Ω (C * H))
+def PhysicalCollision.finiteGap.{u_1} : {E : Type u_1} →
+  [inst : NormedAddCommGroup E] →
+    [inst : NormedSpace ℝ E] → {r : ℕ} → Set ℝ → (ℝ → E) → ℝ → (Fin r → ℝ) → (Fin r → ℝ) → ℝ → ℝ → ℝ :=
+fun {E} [NormedAddCommGroup E] [NormedSpace ℝ E] {r} I f c x w z lam =>
+  Metric.infDist (∑ i, w i • f (c + x i))
+    (PhysicalCollision.alternatives I f (c + z) (lam * ClusterCardinal.massScale x w z))
+def PhysicalCollision.alternatives.{u_1} : {E : Type u_1} →
+  [inst : NormedAddCommGroup E] → [inst : NormedSpace ℝ E] → Set ℝ → (ℝ → E) → ℝ → ℝ → Set E :=
+fun {E} [NormedAddCommGroup E] [NormedSpace ℝ E] I f q a =>
+  {m | ∃ μ, MeasureTheory.IsProbabilityMeasure μ ∧ (∀ᵐ (k : ℝ) ∂μ, k ∈ I) ∧ a ≤ μ.real {q} ∧ m = ∫ (k : ℝ), f k ∂μ}
+def PhysicalCollision.gamma.{u_1} : {E : Type u_1} →
+  [inst : NormedAddCommGroup E] → [inst : NormedSpace ℝ E] → ℕ → (ℕ → E) → Set ℝ → (ℝ → E) → ℝ → ℝ :=
+fun {E} [NormedAddCommGroup E] [NormedSpace ℝ E] M J I f c =>
+  Metric.infDist (-J M) (MeasuredCone.closedCone (↑(PhysicalCollision.nuisance M J) ∪ PhysicalCollision.changes I f c))
+def KernelDistance.values.{u_1} : {E : Type u_1} →
+  [inst : NormedAddCommGroup E] →
+    [inst : NormedSpace ℝ E] → {r : ℕ} → (ℝ → E) → Set ℝ → (Fin r → ℝ) → (Fin r → ℝ) → ℝ → ℝ → Set ℝ :=
+fun {E} [NormedAddCommGroup E] [NormedSpace ℝ E] {r} Y D x w z a =>
+  {v |
+    ∃ μ,
+      MeasureTheory.IsProbabilityMeasure μ ∧
+        (∀ᵐ (y : ℝ) ∂μ, y ∈ D) ∧ a ≤ μ.real {z} ∧ v = ‖KernelMeasurement.lawGap Y x w μ‖}
+def SingularRates.rates : ℝ → ℝ → ℝ → Set ℝ :=
+fun l h e =>
+  {v |
+    ∃ μ,
+      SingularRates.admissible l (SingularRates.D h) μ ∧
+        v =
+          SingularMetric.rawCost e (∫ (k : ℝ), Real.exp (-k) ∂μ - 1 / 2) (∫ (k : ℝ), Real.exp (-(2 * k)) ∂μ - 1 / 4)
+            (∫ (k : ℝ), Real.exp (-(3 * k)) ∂μ - 1 / 8)}
+def StieltjesAxis.admissible : {r m : ℕ} →
+  (Fin m → ℝ) → (Fin m → ℝ) → (Fin r → ℝ) → (Fin r → ℝ) → ℝ → MeasureTheory.Measure StieltjesAddedPoint.Axis → Prop :=
+fun {r m} t σ x w η μ =>
+  MeasureTheory.IsProbabilityMeasure μ ∧
+    (∀ᵐ (s : ℝ ⊕ Unit) ∂μ, Sum.elim (fun x => 0 ≤ x) (fun x => True) s) ∧
+      ∀ (j : Fin m),
+        |∫ (s : StieltjesAddedPoint.Axis), StieltjesAxis.signal (t j) s ∂μ - StieltjesDesign.baseline x w (t j)| ≤
+          η * σ j

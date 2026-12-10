@@ -1,0 +1,72 @@
+{
+  "source": "https://raw.githubusercontent.com/ARTS-Laboratory/Dataset-time-domain-NMR-hydrocarbon-and-fuel-relaxometry/b42b70089bf97f75e3062b1487f77cd35e85f800/v2/data/validationData.xlsx",
+  "workbook_sha256": "821c46568fd46f2843276c4785447f9c086e89d3bfeea5ee758f88f48fd8a5db",
+  "sample": "toluene",
+  "number_of_acquisitions": 5,
+  "channel_times_s": [
+    0.49936788874842,
+    1.0,
+    1.49936788874842
+  ],
+  "sample_covariance_volts_squared": [
+    [
+      2.103474041156984e-05,
+      1.0148547368863695e-05,
+      7.330115176092416e-06
+    ],
+    [
+      1.0148547368863695e-05,
+      1.004828157088201e-05,
+      7.96835190479767e-06
+    ],
+    [
+      7.330115176092416e-06,
+      7.96835190479767e-06,
+      6.621617133939609e-06
+    ]
+  ],
+  "sample_correlation": [
+    [
+      1.0,
+      0.6980546213703542,
+      0.6210980807980259
+    ],
+    [
+      0.6980546213703543,
+      1.0,
+      0.9768785517591901
+    ],
+    [
+      0.6210980807980259,
+      0.9768785517591901,
+      1.0
+    ]
+  ],
+  "leave_one_acquisition_out_pair_order": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "leave_one_acquisition_out_correlation_range": [
+    [
+      0.6836124663081358,
+      0.5439579790217807,
+      0.9700542712708231
+    ],
+    [
+      0.7851630101972373,
+      0.7588349646750346,
+      0.9860425548467564
+    ]
+  ],
+  "diagonal_relative_sample_condition_number": 144.24627002825358
+}

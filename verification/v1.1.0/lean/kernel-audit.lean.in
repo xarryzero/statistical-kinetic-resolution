@@ -1,0 +1,29 @@
+import Lean.Util.CollectAxioms
+open Lean Elab Command
+private def selected : List Name := [@@MODULES@@]
+run_cmd do
+  let env ← getEnv
+  let mods := selected.toArray
+  let mut roots : Array Name := #[]
+  let mut declared : Array Name := #[]
+  for (n, ci) in env.constants do
+    if let some idx := env.getModuleIdxFor? n then
+      let m := env.header.moduleNames[idx.toNat]!
+      if mods.contains m then
+        let deps := ci.getUsedConstantsAsSet.toList.filter fun d =>
+          match env.getModuleIdxFor? d with
+          | some j => mods.contains (env.header.moduleNames[j.toNat]!)
+          | none => false
+        logInfo m!"EDGE|{m}|{n}|{String.intercalate "," (deps.map toString)}"
+        match ci with
+        | .axiomInfo a =>
+          logInfo m!"PROJECT_AXIOM|{m}|{n}|unsafe={a.isUnsafe}"
+          if !a.isUnsafe then declared := declared.push n
+        | .thmInfo _ =>
+          roots := roots.push n
+          logInfo m!"ROOT|{m}|{n}"
+        | _ => pure ()
+  let (_, state) := ((roots.forM Lean.CollectAxioms.collect).run env).run {}
+  logInfo m!"COUNT|{roots.size}"
+  logInfo m!"SAFE_AXIOMS|{declared.toList}"
+  logInfo m!"AXIOM_UNION|{state.axioms.toList}"

@@ -1,0 +1,18 @@
+{
+  "companion_site": "0.6146620504165135219744288",
+  "supporting_quadratic_positive_coefficient": "2.7525928523707018546441275",
+  "finite_distance": "0.24189785013129762785174558",
+  "leading_distance": "0.41294741575873577782597554",
+  "replicates": [
+    106,
+    37
+  ],
+  "limiting_power": "0.29706238745463817056616162",
+  "stieltjes_constant": "10/3",
+  "stieltjes_corner": [
+    "31/63",
+    "12/35"
+  ],
+  "stieltjes_corrected_slack": "1/9387",
+  "stieltjes_old_slack": "-148/9387"
+}

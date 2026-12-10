@@ -1,0 +1,23 @@
+{
+  "compiled_in_empty_project_objects_directory": 181,
+  "flags": [
+    "-DwarningAsError=true"
+  ],
+  "module_sources_in_archive": 181,
+  "baseline_compilations": 178,
+  "new_modules": 3,
+  "flow": "179 project modules in the initial clean parallel build. Round7Contact and Round7SharpAnchor were then compiled against the fresh project objects. The 181-module union audit exited successfully; upstream mathlib/Lean revisions were pinned and their built libraries reused.",
+  "compile_log": "compilation.tsv",
+  "kernel_log": "kernel-audit.log",
+  "source_named": 932,
+  "public_source_named": 931,
+  "kernel_theorem_constants": 1776,
+  "safe_project_axioms": 0,
+  "axiom_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compiler_generated_unsafe_declarations": 109,
+  "queried_entries": 38
+}

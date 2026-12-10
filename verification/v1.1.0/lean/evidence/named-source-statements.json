@@ -1,0 +1,6526 @@
+[
+  {
+    "module": "BudgetDistortion",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "psd_discriminant"
+  },
+  {
+    "module": "BudgetDistortion",
+    "line": 28,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cross_bounds"
+  },
+  {
+    "module": "BudgetDistortion",
+    "line": 51,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "warped_le"
+  },
+  {
+    "module": "BudgetDistortion",
+    "line": 60,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "extremal_plane"
+  },
+  {
+    "module": "BudgetDistortion",
+    "line": 81,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "ray_minimum"
+  },
+  {
+    "module": "BudgetDistortion",
+    "line": 93,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "warped_mono"
+  },
+  {
+    "module": "BudgetDistortion",
+    "line": 104,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "budget_floor"
+  },
+  {
+    "module": "BudgetDistortion",
+    "line": 112,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "threshold"
+  },
+  {
+    "module": "BudgetDistortion",
+    "line": 128,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "eta_formula"
+  },
+  {
+    "module": "BudgetDistortion",
+    "line": 142,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "positive_floor"
+  },
+  {
+    "module": "BudgetDistortion",
+    "line": 155,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "universal_floor"
+  },
+  {
+    "module": "BudgetDistortion",
+    "line": 169,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "amplification_bound"
+  },
+  {
+    "module": "ClusterAtomic",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cardinalIdentity"
+  },
+  {
+    "module": "ClusterAtomic",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "span"
+  },
+  {
+    "module": "ClusterAtomic",
+    "line": 68,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "evalCombination"
+  },
+  {
+    "module": "ClusterAtomic",
+    "line": 79,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gramCombination"
+  },
+  {
+    "module": "ClusterAtomic",
+    "line": 114,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "fromNormalized"
+  },
+  {
+    "module": "ClusterAtomic",
+    "line": 190,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nodalFactorization"
+  },
+  {
+    "module": "ClusterAtomic",
+    "line": 246,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gain_bound"
+  },
+  {
+    "module": "ClusterAtomic",
+    "line": 267,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "uniformPolynomial"
+  },
+  {
+    "module": "ClusterBanachDual",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "weak"
+  },
+  {
+    "module": "ClusterBanachDual",
+    "line": 36,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "formula"
+  },
+  {
+    "module": "ClusterBanachPlan",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "minLift"
+  },
+  {
+    "module": "ClusterBanachPlan",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "match_plan"
+  },
+  {
+    "module": "ClusterBanachSlice",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "compactPlan"
+  },
+  {
+    "module": "ClusterBanachTaylor",
+    "line": 15,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "projectedTaylor"
+  },
+  {
+    "module": "ClusterBanachTaylor",
+    "line": 32,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "topLimit"
+  },
+  {
+    "module": "ClusterBanachTaylor",
+    "line": 47,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "normalizedLimit"
+  },
+  {
+    "module": "ClusterBarrier",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "halfLineBound"
+  },
+  {
+    "module": "ClusterBarrier",
+    "line": 28,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "growth_nonneg"
+  },
+  {
+    "module": "ClusterBarrier",
+    "line": 33,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "driftBound"
+  },
+  {
+    "module": "ClusterBarrier",
+    "line": 49,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "movingNear"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 35,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "slope_ne_zero"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 41,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "annihilator_ne_zero"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 45,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gapScale_eq_harmonic"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "harmonic_positive"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 68,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "coupling_square_le"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 86,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_rolle_step"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 122,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_iterated_rolle"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 136,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_double_rolle"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 154,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "poly_hasDerivAt"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 162,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "top_derivative_monic"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 171,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "hermite_remainder"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 220,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "hermiteTerm_value"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 230,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "hermiteTerm_slope"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 241,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exists_hermite_interpolant"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 264,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exponential_hermite_uniform"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 296,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lower_derivative_zero"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 312,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "chain_bound"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 339,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "hermite_coeff_bound"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 362,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "solve_nearby"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 387,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "matrix_perturb"
+  },
+  {
+    "module": "ClusterCardinal",
+    "line": 400,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nodal_square_coeff"
+  },
+  {
+    "module": "ClusterCertificate",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nodalDerivative"
+  },
+  {
+    "module": "ClusterCertificate",
+    "line": 20,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "signedScale"
+  },
+  {
+    "module": "ClusterCertificate",
+    "line": 28,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "kernelQuery"
+  },
+  {
+    "module": "ClusterCertificate",
+    "line": 44,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "kernelReference"
+  },
+  {
+    "module": "ClusterCertificate",
+    "line": 53,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "kernelEnergy"
+  },
+  {
+    "module": "ClusterCertificate",
+    "line": 67,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exactWitnessGap"
+  },
+  {
+    "module": "ClusterCompactChart",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "positiveFloor"
+  },
+  {
+    "module": "ClusterCompactChart",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "escape"
+  },
+  {
+    "module": "ClusterCompactChart",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "image_eq"
+  },
+  {
+    "module": "ClusterCompactChart",
+    "line": 50,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "integrableLaws"
+  },
+  {
+    "module": "ClusterDesignDistance",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cone_add"
+  },
+  {
+    "module": "ClusterDesignDistance",
+    "line": 26,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cone_scale"
+  },
+  {
+    "module": "ClusterDesignDistance",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cone_sum"
+  },
+  {
+    "module": "ClusterDesignDistance",
+    "line": 41,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gamma_eq"
+  },
+  {
+    "module": "ClusterDesignDistance",
+    "line": 100,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "getPlan"
+  },
+  {
+    "module": "ClusterDesignDistance",
+    "line": 109,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "allDesigns"
+  },
+  {
+    "module": "ClusterDiagonalAverage",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "total"
+  },
+  {
+    "module": "ClusterDiagonalAverage",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "total_pos"
+  },
+  {
+    "module": "ClusterDiagonalAverage",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sum_score"
+  },
+  {
+    "module": "ClusterDiagonalCriterion",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gramReplace"
+  },
+  {
+    "module": "ClusterDiagonalCriterion",
+    "line": 26,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "subReplace"
+  },
+  {
+    "module": "ClusterDiagonalCriterion",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cramer"
+  },
+  {
+    "module": "ClusterDiagonalCriterion",
+    "line": 40,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_sign"
+  },
+  {
+    "module": "ClusterDiagonalCriterion",
+    "line": 50,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "potential_iff"
+  },
+  {
+    "module": "ClusterDiagonalCriterion",
+    "line": 68,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "allObservations"
+  },
+  {
+    "module": "ClusterDiagonalGeometry",
+    "line": 20,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "col_inner"
+  },
+  {
+    "module": "ClusterDiagonalGeometry",
+    "line": 28,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "vec_score"
+  },
+  {
+    "module": "ClusterDiagonalGeometry",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "vec_col"
+  },
+  {
+    "module": "ClusterDiagonalGeometry",
+    "line": 45,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "dual_direction"
+  },
+  {
+    "module": "ClusterDiagonalGeometry",
+    "line": 91,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "proj_score_sign"
+  },
+  {
+    "module": "ClusterDiagonalGeometry",
+    "line": 103,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cone_iff"
+  },
+  {
+    "module": "ClusterDiagonalMinors",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "minor_rows"
+  },
+  {
+    "module": "ClusterDiagonalMinors",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "weightedBinet"
+  },
+  {
+    "module": "ClusterDiagonalMinors",
+    "line": 32,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "indexInjective"
+  },
+  {
+    "module": "ClusterDiagonalMinors",
+    "line": 39,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "maskGram"
+  },
+  {
+    "module": "ClusterDiagonalMinors",
+    "line": 50,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gramPos"
+  },
+  {
+    "module": "ClusterDiagonalMinors",
+    "line": 60,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mixed_positive_iff"
+  },
+  {
+    "module": "ClusterDiagonalPhysical",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "low"
+  },
+  {
+    "module": "ClusterDiagonalPhysical",
+    "line": 33,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "rawDiff"
+  },
+  {
+    "module": "ClusterDiagonalPhysical",
+    "line": 39,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical"
+  },
+  {
+    "module": "ClusterExactNodes",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "topOnlyCoeff"
+  },
+  {
+    "module": "ClusterExactNodes",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "highestGram"
+  },
+  {
+    "module": "ClusterExactNodes",
+    "line": 57,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exactNodes"
+  },
+  {
+    "module": "ClusterFactorBounds",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "rootPolyAppend"
+  },
+  {
+    "module": "ClusterFactorBounds",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "rootCoeffBound"
+  },
+  {
+    "module": "ClusterFactorBounds",
+    "line": 49,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "rootProdFactors"
+  },
+  {
+    "module": "ClusterFactorBounds",
+    "line": 55,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "monicFactorList"
+  },
+  {
+    "module": "ClusterFactorBounds",
+    "line": 68,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "blockSizeBounds"
+  },
+  {
+    "module": "ClusterFactorBounds",
+    "line": 80,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "rowSumBound"
+  },
+  {
+    "module": "ClusterGlobalLower",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "globalMeasuredBarrier"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 20,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lowerRootCoeff"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 41,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pairCoeff"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 71,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pairPerturb"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 79,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "topPerturb"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 104,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "scaleBound"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 120,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "normalizedBlockEstimates"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 150,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "perturbationRootLocation"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 190,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physicalRootRadius"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 211,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "rawMoments"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 220,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "factorSeparation"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 225,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "referenceBasis"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 242,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "perturbScale"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 250,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "perturbTwoScales"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 259,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "evalBasis"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 288,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "normGramEntries"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 346,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "solveDiagonal"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 400,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "measuredEntries"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 450,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "diagonalCoercivity"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 487,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "profileOfSolution"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 554,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "radiusFor"
+  },
+  {
+    "module": "ClusterGram",
+    "line": 563,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "uniformMeasuredSolution"
+  },
+  {
+    "module": "ClusterIntegratedLower",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "atomIntegral"
+  },
+  {
+    "module": "ClusterIntegratedLower",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "integrateSharp"
+  },
+  {
+    "module": "ClusterIntegratedLower",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "expIntegrable"
+  },
+  {
+    "module": "ClusterIntegratedLower",
+    "line": 68,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "uniformIntegratedBarrier"
+  },
+  {
+    "module": "ClusterJetCriterion",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "iff_generators"
+  },
+  {
+    "module": "ClusterJetCriterion",
+    "line": 50,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical"
+  },
+  {
+    "module": "ClusterJets",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "expJet_hasDerivAt"
+  },
+  {
+    "module": "ClusterJets",
+    "line": 20,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "dual_pointwise_remainder"
+  },
+  {
+    "module": "ClusterJets",
+    "line": 66,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "inverseJet_mul"
+  },
+  {
+    "module": "ClusterJets",
+    "line": 90,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "baseJet_stability"
+  },
+  {
+    "module": "ClusterJets",
+    "line": 108,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exponential_columns"
+  },
+  {
+    "module": "ClusterKernelInverse",
+    "line": 15,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "chart"
+  },
+  {
+    "module": "ClusterKernelPlan",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pack"
+  },
+  {
+    "module": "ClusterKernelPlan",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "design"
+  },
+  {
+    "module": "ClusterLocalHermite",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "rolle_nodes"
+  },
+  {
+    "module": "ClusterLocalHermite",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_rolle_step"
+  },
+  {
+    "module": "ClusterLocalHermite",
+    "line": 60,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_iterated_rolle"
+  },
+  {
+    "module": "ClusterLocalHermite",
+    "line": 74,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_double_rolle"
+  },
+  {
+    "module": "ClusterLocalHermite",
+    "line": 92,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "hermite_remainder"
+  },
+  {
+    "module": "ClusterLocalHermite",
+    "line": 136,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lower_derivative_zero"
+  },
+  {
+    "module": "ClusterLocalHermite",
+    "line": 152,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "chain_bound"
+  },
+  {
+    "module": "ClusterLocalHermite",
+    "line": 179,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "hermite_coeff_bound"
+  },
+  {
+    "module": "ClusterLocalHermite",
+    "line": 204,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "modulusRemainder"
+  },
+  {
+    "module": "ClusterLocalUpper",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "prescribedLaplaceReadings"
+  },
+  {
+    "module": "ClusterMassInverse",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "oddsProfile"
+  },
+  {
+    "module": "ClusterMassInverse",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "profileMono"
+  },
+  {
+    "module": "ClusterMassInverse",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "profileLip"
+  },
+  {
+    "module": "ClusterMassInverse",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "bracket"
+  },
+  {
+    "module": "ClusterMassInverse",
+    "line": 49,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physicalEnvelope"
+  },
+  {
+    "module": "ClusterMoving",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "smallInverse"
+  },
+  {
+    "module": "ClusterMoving",
+    "line": 26,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "moveWitness"
+  },
+  {
+    "module": "ClusterNodal",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exactQuadrature"
+  },
+  {
+    "module": "ClusterNodal",
+    "line": 37,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "positiveRecovery"
+  },
+  {
+    "module": "ClusterObservedNorm",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pairingBound"
+  },
+  {
+    "module": "ClusterObservedNorm",
+    "line": 28,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "extendBound"
+  },
+  {
+    "module": "ClusterObservedNorm",
+    "line": 44,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "extendedPair"
+  },
+  {
+    "module": "ClusterObservedNorm",
+    "line": 47,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "integralLinear"
+  },
+  {
+    "module": "ClusterObservedNorm",
+    "line": 67,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "extendedRead"
+  },
+  {
+    "module": "ClusterObservedNorm",
+    "line": 75,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physicalNormLower"
+  },
+  {
+    "module": "ClusterPhysicalDistance",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "measurableShift"
+  },
+  {
+    "module": "ClusterPhysicalDistance",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "shiftProb"
+  },
+  {
+    "module": "ClusterPhysicalDistance",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "shiftSupport"
+  },
+  {
+    "module": "ClusterPhysicalDistance",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "shiftAtom"
+  },
+  {
+    "module": "ClusterPhysicalDistance",
+    "line": 28,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "shiftInv"
+  },
+  {
+    "module": "ClusterPhysicalDistance",
+    "line": 35,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "measuredMean"
+  },
+  {
+    "module": "ClusterPhysicalDistance",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "reference"
+  },
+  {
+    "module": "ClusterPhysicalDistance",
+    "line": 66,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gap_eq"
+  },
+  {
+    "module": "ClusterPhysicalSites",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finiteWitness"
+  },
+  {
+    "module": "ClusterPlan",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "putJet_top"
+  },
+  {
+    "module": "ClusterPlan",
+    "line": 26,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "shiftJet_eq"
+  },
+  {
+    "module": "ClusterPlan",
+    "line": 73,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "designPlan"
+  },
+  {
+    "module": "ClusterRateBasis",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "atJet"
+  },
+  {
+    "module": "ClusterRateBasis",
+    "line": 37,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "atOffset"
+  },
+  {
+    "module": "ClusterRateBasis",
+    "line": 46,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "atResponse"
+  },
+  {
+    "module": "ClusterRateBasis",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physicalGamma"
+  },
+  {
+    "module": "ClusterReadings",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "reading_surrogate"
+  },
+  {
+    "module": "ClusterReadings",
+    "line": 83,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "eval_by_raw_moments"
+  },
+  {
+    "module": "ClusterReadings",
+    "line": 100,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "polynomial_moment_transfer"
+  },
+  {
+    "module": "ClusterReadings",
+    "line": 113,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_reading_transfer"
+  },
+  {
+    "module": "ClusterRealNodes",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "noQuadratic"
+  },
+  {
+    "module": "ClusterRealNodes",
+    "line": 39,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "splitsSimple"
+  },
+  {
+    "module": "ClusterRealNodes",
+    "line": 75,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "generateQuadrature"
+  },
+  {
+    "module": "ClusterRealNodes",
+    "line": 101,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "anchoredRecovery"
+  },
+  {
+    "module": "ClusterRecovery",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "profile_slack"
+  },
+  {
+    "module": "ClusterRecovery",
+    "line": 26,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "forcedMomentRecovery"
+  },
+  {
+    "module": "ClusterRemoteTools",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "smallGap"
+  },
+  {
+    "module": "ClusterRemoteTools",
+    "line": 33,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "compensatedOdds"
+  },
+  {
+    "module": "ClusterRemoteTools",
+    "line": 59,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "referenceNear"
+  },
+  {
+    "module": "ClusterRemoteTools",
+    "line": 94,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finiteLaw"
+  },
+  {
+    "module": "ClusterRemoteUpper",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "fullFiniteRecovery"
+  },
+  {
+    "module": "ClusterRolle",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "rolle_nodes"
+  },
+  {
+    "module": "ClusterScalarAllocation",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "signs"
+  },
+  {
+    "module": "ClusterScalarAllocation",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "plane"
+  },
+  {
+    "module": "ClusterScalarAllocation",
+    "line": 57,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "leading"
+  },
+  {
+    "module": "ClusterScalarAllocation",
+    "line": 75,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "contrast"
+  },
+  {
+    "module": "ClusterScalarAllocation",
+    "line": 83,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "realize"
+  },
+  {
+    "module": "ClusterScalarAllocation",
+    "line": 96,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "saturated"
+  },
+  {
+    "module": "ClusterScalarExchange",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exchange"
+  },
+  {
+    "module": "ClusterScalarFinite",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "certificate"
+  },
+  {
+    "module": "ClusterScalarFinite",
+    "line": 67,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "optimal"
+  },
+  {
+    "module": "ClusterScalarKinetic",
+    "line": 15,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finiteMenu"
+  },
+  {
+    "module": "ClusterScalarMenu",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "allocated_sum"
+  },
+  {
+    "module": "ClusterScalarMenu",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "certifiedOptimal"
+  },
+  {
+    "module": "ClusterScalarPivot",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "reconstruction"
+  },
+  {
+    "module": "ClusterScalarPivot",
+    "line": 28,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "update_sum"
+  },
+  {
+    "module": "ClusterScalarPivot",
+    "line": 40,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "update_extractor"
+  },
+  {
+    "module": "ClusterSchurEnvelope",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "ratios"
+  },
+  {
+    "module": "ClusterSchurEnvelope",
+    "line": 38,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_sharp"
+  },
+  {
+    "module": "ClusterSchurEnvelope",
+    "line": 49,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "reciprocal"
+  },
+  {
+    "module": "ClusterSchurInverse",
+    "line": 29,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "blockPair"
+  },
+  {
+    "module": "ClusterSchurInverse",
+    "line": 35,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "inj"
+  },
+  {
+    "module": "ClusterSchurInverse",
+    "line": 54,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gramBounds"
+  },
+  {
+    "module": "ClusterSchurInverse",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gInj"
+  },
+  {
+    "module": "ClusterSchurInverse",
+    "line": 73,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "solve"
+  },
+  {
+    "module": "ClusterSchurInverse",
+    "line": 91,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "inverse_principal"
+  },
+  {
+    "module": "ClusterSchurInverse",
+    "line": 97,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "minimum"
+  },
+  {
+    "module": "ClusterSchurOrthogonal",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pairing"
+  },
+  {
+    "module": "ClusterSchurOrthogonal",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_eq"
+  },
+  {
+    "module": "ClusterSchurOrthogonal",
+    "line": 48,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "equivariant"
+  },
+  {
+    "module": "ClusterSchurOrthogonal",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "inverse_principal"
+  },
+  {
+    "module": "ClusterSchurOrthogonal",
+    "line": 76,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "projected_minimum"
+  },
+  {
+    "module": "ClusterSharpDistance",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physicalNormUpper"
+  },
+  {
+    "module": "ClusterSharpDistance",
+    "line": 64,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "matchedDistance"
+  },
+  {
+    "module": "ClusterSlice",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "compactSlice"
+  },
+  {
+    "module": "ClusterSlice",
+    "line": 37,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "center"
+  },
+  {
+    "module": "ClusterSlice",
+    "line": 43,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "projectedColumn"
+  },
+  {
+    "module": "ClusterSlice",
+    "line": 82,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "normalizedPhysical"
+  },
+  {
+    "module": "ClusterSlice",
+    "line": 93,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finiteApprox"
+  },
+  {
+    "module": "ClusterStaticDesign",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "evaluate"
+  },
+  {
+    "module": "ClusterStaticDesign",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "packedPair"
+  },
+  {
+    "module": "ClusterStaticDesign",
+    "line": 25,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "packedCurve"
+  },
+  {
+    "module": "ClusterStaticDesign",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "packedZero"
+  },
+  {
+    "module": "ClusterStaticDesign",
+    "line": 41,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "packedJet"
+  },
+  {
+    "module": "ClusterStaticDesign",
+    "line": 53,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "staticEscape"
+  },
+  {
+    "module": "ClusterStaticDesign",
+    "line": 67,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physicalMargin"
+  },
+  {
+    "module": "ClusterStaticDesign",
+    "line": 93,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "subgridInjective"
+  },
+  {
+    "module": "ClusterSupport",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "independent"
+  },
+  {
+    "module": "ClusterSupport",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "contactBound"
+  },
+  {
+    "module": "ClusterTheoremOne",
+    "line": 8,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "oddsMono"
+  },
+  {
+    "module": "ClusterTheoremOne",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "profileOdds"
+  },
+  {
+    "module": "ClusterTheoremOne",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exponentialDistance"
+  },
+  {
+    "module": "CompactEscape",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "hull_representation"
+  },
+  {
+    "module": "CompactEscape",
+    "line": 25,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "compact_hull"
+  },
+  {
+    "module": "CompactEscape",
+    "line": 57,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "decomposition"
+  },
+  {
+    "module": "CompactEscape",
+    "line": 107,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finite_contacts"
+  },
+  {
+    "module": "CompactEscape",
+    "line": 131,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "independent_slice"
+  },
+  {
+    "module": "CompactEscape",
+    "line": 143,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sharp_contacts"
+  },
+  {
+    "module": "CompanionSupport",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cardinal_test"
+  },
+  {
+    "module": "CompanionSupport",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "positive_support_iff"
+  },
+  {
+    "module": "CompanionSupport",
+    "line": 44,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nonnegative_support_iff"
+  },
+  {
+    "module": "ConeBudget",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "energy_span"
+  },
+  {
+    "module": "ConeBudget",
+    "line": 25,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "restrict_plane"
+  },
+  {
+    "module": "ConeBudget",
+    "line": 36,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "ratio_rewrite"
+  },
+  {
+    "module": "ConeBudget",
+    "line": 47,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "uniform_floor"
+  },
+  {
+    "module": "ConeBudget",
+    "line": 73,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "stretch_cross"
+  },
+  {
+    "module": "ConeBudget",
+    "line": 79,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "stretch_admissible"
+  },
+  {
+    "module": "ConeBudget",
+    "line": 95,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "stretch_pair"
+  },
+  {
+    "module": "ConeBudget",
+    "line": 121,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sharp_cone"
+  },
+  {
+    "module": "ConeBudget",
+    "line": 164,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "closed_span_angle"
+  },
+  {
+    "module": "ConeBudget",
+    "line": 185,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sharp_closed_cone"
+  },
+  {
+    "module": "ConeExample",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "factorization"
+  },
+  {
+    "module": "ConeExample",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "certificate_nonnegative"
+  },
+  {
+    "module": "ConeExample",
+    "line": 25,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "allowed_coefficients"
+  },
+  {
+    "module": "ConeExample",
+    "line": 36,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "optimized_certificate"
+  },
+  {
+    "module": "ConeExample",
+    "line": 61,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "endpoint_ray"
+  },
+  {
+    "module": "ConeExample",
+    "line": 67,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "moving_query_value"
+  },
+  {
+    "module": "ConeExample",
+    "line": 75,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "measure_certificate"
+  },
+  {
+    "module": "CovarianceRealization",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pair_residual"
+  },
+  {
+    "module": "CovarianceRealization",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "normalized_ne"
+  },
+  {
+    "module": "CovarianceRealization",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pair_perp"
+  },
+  {
+    "module": "CovarianceRealization",
+    "line": 36,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "metric_symm"
+  },
+  {
+    "module": "CovarianceRealization",
+    "line": 42,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pairing"
+  },
+  {
+    "module": "CovarianceRealization",
+    "line": 53,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "metric_residual"
+  },
+  {
+    "module": "CovarianceRealization",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "on_axis"
+  },
+  {
+    "module": "CovarianceRealization",
+    "line": 67,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "positive_definite"
+  },
+  {
+    "module": "CovarianceRealization",
+    "line": 76,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "least_norm_unique"
+  },
+  {
+    "module": "CovarianceRealization",
+    "line": 90,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "metric_bijective"
+  },
+  {
+    "module": "CovarianceRealization",
+    "line": 111,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "metric_dual_pairing"
+  },
+  {
+    "module": "CubicAttainment",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact"
+  },
+  {
+    "module": "CubicClip",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact"
+  },
+  {
+    "module": "CubicContact",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "slope"
+  },
+  {
+    "module": "CubicContact",
+    "line": 26,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "factor"
+  },
+  {
+    "module": "CubicContact",
+    "line": 32,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sites"
+  },
+  {
+    "module": "CubicCritical",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "base"
+  },
+  {
+    "module": "CubicCritical",
+    "line": 47,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "strip"
+  },
+  {
+    "module": "CubicCritical",
+    "line": 63,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "regularity"
+  },
+  {
+    "module": "CubicCritical",
+    "line": 83,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mass_error"
+  },
+  {
+    "module": "CubicCriticalExpose",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "factor"
+  },
+  {
+    "module": "CubicCriticalExpose",
+    "line": 62,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "parameters"
+  },
+  {
+    "module": "CubicCriticalExpose",
+    "line": 82,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "active"
+  },
+  {
+    "module": "CubicCriticalPhysical",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "score"
+  },
+  {
+    "module": "CubicCriticalPhysical",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "certificate"
+  },
+  {
+    "module": "CubicCriticalPhysical",
+    "line": 54,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "active"
+  },
+  {
+    "module": "CubicCriticalRoot",
+    "line": 8,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "root"
+  },
+  {
+    "module": "CubicFinite",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "collapse"
+  },
+  {
+    "module": "CubicFinite",
+    "line": 36,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "inHull"
+  },
+  {
+    "module": "CubicFinite",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact"
+  },
+  {
+    "module": "CubicIdent",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "ident"
+  },
+  {
+    "module": "CubicIdent",
+    "line": 40,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "integrable_on"
+  },
+  {
+    "module": "CubicIdent",
+    "line": 45,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "residual"
+  },
+  {
+    "module": "CubicIdent",
+    "line": 64,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exposed"
+  },
+  {
+    "module": "CubicLaw",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "peel"
+  },
+  {
+    "module": "CubicLaw",
+    "line": 53,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "memHull"
+  },
+  {
+    "module": "CubicLimit",
+    "line": 20,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_cauchy"
+  },
+  {
+    "module": "CubicLimit",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lower"
+  },
+  {
+    "module": "CubicLimit",
+    "line": 37,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "witness_integral"
+  },
+  {
+    "module": "CubicLimit",
+    "line": 48,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "witness_ok"
+  },
+  {
+    "module": "CubicLimit",
+    "line": 79,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "upper"
+  },
+  {
+    "module": "CubicLimit",
+    "line": 96,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cubic_collision"
+  },
+  {
+    "module": "CubicPhysical",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "twoAtoms"
+  },
+  {
+    "module": "CubicPhysical",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "hulls"
+  },
+  {
+    "module": "CubicPhysical",
+    "line": 62,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact"
+  },
+  {
+    "module": "CubicRates",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "coordinate"
+  },
+  {
+    "module": "CubicRates",
+    "line": 55,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "reading"
+  },
+  {
+    "module": "CubicRates",
+    "line": 72,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact"
+  },
+  {
+    "module": "CubicUnique",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "normals"
+  },
+  {
+    "module": "CubicUnique",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "laws"
+  },
+  {
+    "module": "ECTBasis",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "channels"
+  },
+  {
+    "module": "ECTBasis",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "representation"
+  },
+  {
+    "module": "ECTBasis",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "faithful"
+  },
+  {
+    "module": "ECTBasis",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "degree_bound"
+  },
+  {
+    "module": "ECTBasis",
+    "line": 42,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "initial_zero_count"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "inner3"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 25,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "coordinates"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 29,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "derivative"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "jets"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 46,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "centre"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 48,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "face"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 51,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "face_positive"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 57,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "annihilation"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 67,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exposed"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 79,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "hits"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 89,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cone_halfspace"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 96,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "distance"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 120,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "global_sq"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 122,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_orthogonal"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 127,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_sq"
+  },
+  {
+    "module": "ECTCounterexample",
+    "line": 134,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "extremes"
+  },
+  {
+    "module": "EndpointAnchored",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exp_derivative"
+  },
+  {
+    "module": "EndpointAnchored",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "taylor"
+  },
+  {
+    "module": "EndpointAnchored",
+    "line": 26,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lift_zero"
+  },
+  {
+    "module": "EndpointAnchored",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "continuous_lift"
+  },
+  {
+    "module": "EndpointAnchored",
+    "line": 42,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact_lift"
+  },
+  {
+    "module": "EndpointAnchored",
+    "line": 51,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "combination"
+  },
+  {
+    "module": "EndpointAnchored",
+    "line": 70,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "null_impossible"
+  },
+  {
+    "module": "EndpointAnchored",
+    "line": 118,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nonsingular"
+  },
+  {
+    "module": "EndpointAnchored",
+    "line": 126,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "strict_orientation"
+  },
+  {
+    "module": "EndpointAngle",
+    "line": 8,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "positive"
+  },
+  {
+    "module": "EndpointAngle",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "order"
+  },
+  {
+    "module": "EndpointAngle",
+    "line": 25,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "monotonicity"
+  },
+  {
+    "module": "EndpointAngle",
+    "line": 52,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "minimum"
+  },
+  {
+    "module": "EndpointAperture",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "unit_norm"
+  },
+  {
+    "module": "EndpointAperture",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pair_formula"
+  },
+  {
+    "module": "EndpointAperture",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pair_comm"
+  },
+  {
+    "module": "EndpointAperture",
+    "line": 20,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pair_le_one"
+  },
+  {
+    "module": "EndpointAperture",
+    "line": 25,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "normalized_triple"
+  },
+  {
+    "module": "EndpointAperture",
+    "line": 39,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "outward"
+  },
+  {
+    "module": "EndpointAperture",
+    "line": 51,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "endpoint_minimum"
+  },
+  {
+    "module": "EndpointAperture",
+    "line": 71,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sharp_budget"
+  },
+  {
+    "module": "EndpointBinet",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "asymmetric"
+  },
+  {
+    "module": "EndpointBinet",
+    "line": 29,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "reindex"
+  },
+  {
+    "module": "EndpointBinet",
+    "line": 43,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cauchy_binet"
+  },
+  {
+    "module": "EndpointBinet",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "positive_mixed_gram"
+  },
+  {
+    "module": "EndpointBoundary",
+    "line": 7,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "overcomplete_zero"
+  },
+  {
+    "module": "EndpointBoundary",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "minimal_cosine"
+  },
+  {
+    "module": "EndpointBoundary",
+    "line": 41,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_minimal_cosine"
+  },
+  {
+    "module": "EndpointBoundary",
+    "line": 49,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "fixed_strict"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 8,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cut_nonneg"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cut_le"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cut_vanish"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cut_one"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "continuous_cut"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "continuous_entry"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "at_inf"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 32,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "at_centre"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "combo_exact"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 44,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finite_constraint"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 70,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "null_impossible"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 142,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nonsingular"
+  },
+  {
+    "module": "EndpointCompact",
+    "line": 155,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "strict_orientation"
+  },
+  {
+    "module": "EndpointCone",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "closed_add"
+  },
+  {
+    "module": "EndpointCone",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "closed_scale"
+  },
+  {
+    "module": "EndpointCone",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "span_subset"
+  },
+  {
+    "module": "EndpointCone",
+    "line": 33,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "dense"
+  },
+  {
+    "module": "EndpointCone",
+    "line": 41,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "continuous_ray"
+  },
+  {
+    "module": "EndpointCone",
+    "line": 55,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_closed"
+  },
+  {
+    "module": "EndpointCone",
+    "line": 87,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finite_sharp"
+  },
+  {
+    "module": "EndpointContacts",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "count_conditions"
+  },
+  {
+    "module": "EndpointContacts",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finite_and_infinite"
+  },
+  {
+    "module": "EndpointContacts",
+    "line": 53,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "limit_at_infinity"
+  },
+  {
+    "module": "EndpointContacts",
+    "line": 71,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "collocation_det_ne_zero"
+  },
+  {
+    "module": "EndpointFace",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "deriv_score"
+  },
+  {
+    "module": "EndpointFace",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "face_count"
+  },
+  {
+    "module": "EndpointFace",
+    "line": 62,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "one_surplus"
+  },
+  {
+    "module": "EndpointIdentification",
+    "line": 7,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "interpolate"
+  },
+  {
+    "module": "EndpointIdentification",
+    "line": 20,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "separate"
+  },
+  {
+    "module": "EndpointIdentification",
+    "line": 43,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "unique_coefficients"
+  },
+  {
+    "module": "EndpointInverse",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pad_pair"
+  },
+  {
+    "module": "EndpointInverse",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pad_jet"
+  },
+  {
+    "module": "EndpointInverse",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pad_score"
+  },
+  {
+    "module": "EndpointInverse",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "constants"
+  },
+  {
+    "module": "EndpointInverse",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical"
+  },
+  {
+    "module": "EndpointNormalization",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "time_den"
+  },
+  {
+    "module": "EndpointNormalization",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "polynomial_den"
+  },
+  {
+    "module": "EndpointNormalization",
+    "line": 29,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "denominator_leading"
+  },
+  {
+    "module": "EndpointNormalization",
+    "line": 35,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "translated_reference"
+  },
+  {
+    "module": "EndpointNormalization",
+    "line": 41,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "penalty"
+  },
+  {
+    "module": "EndpointNormalization",
+    "line": 52,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "example_comparison"
+  },
+  {
+    "module": "EndpointNormalization",
+    "line": 65,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "majorant"
+  },
+  {
+    "module": "EndpointOneSurplus",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "apply_curve"
+  },
+  {
+    "module": "EndpointOneSurplus",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "continuous_curve"
+  },
+  {
+    "module": "EndpointOneSurplus",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "compact_endpoint"
+  },
+  {
+    "module": "EndpointOrientation",
+    "line": 8,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sign_on_chord"
+  },
+  {
+    "module": "EndpointOrientation",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "chord_zero"
+  },
+  {
+    "module": "EndpointOrientation",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "chord_one"
+  },
+  {
+    "module": "EndpointOrientation",
+    "line": 25,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "chord_mono"
+  },
+  {
+    "module": "EndpointOrientation",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "chord_pattern"
+  },
+  {
+    "module": "EndpointOrientation",
+    "line": 49,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "order_pattern"
+  },
+  {
+    "module": "EndpointOrientation",
+    "line": 62,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "fixed_confluence_orientation"
+  },
+  {
+    "module": "EndpointOrientation",
+    "line": 84,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "frequency_orientation"
+  },
+  {
+    "module": "EndpointPhysical",
+    "line": 15,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "eqcolumn"
+  },
+  {
+    "module": "EndpointPhysical",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "kernel"
+  },
+  {
+    "module": "EndpointPhysical",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "strict_gram"
+  },
+  {
+    "module": "EndpointPhysical",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "ray_pos"
+  },
+  {
+    "module": "EndpointPhysical",
+    "line": 43,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "two_order"
+  },
+  {
+    "module": "EndpointPhysical",
+    "line": 47,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "two_nonneg"
+  },
+  {
+    "module": "EndpointPhysical",
+    "line": 50,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "ray_order"
+  },
+  {
+    "module": "EndpointPhysical",
+    "line": 64,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_sharp"
+  },
+  {
+    "module": "EndpointPhysicalFace",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lift_eq"
+  },
+  {
+    "module": "EndpointPhysicalFace",
+    "line": 20,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_face"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 15,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_cont"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_at"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_eq"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 47,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "factors_cont"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 50,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "factors_ne"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 53,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "factors_split"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 60,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "avoid"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 63,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "smooth_cont"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 82,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "saturated"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 115,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nonzero_smooth"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 125,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "unit_score"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 145,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nowhere_sign"
+  },
+  {
+    "module": "EndpointPrescribed",
+    "line": 151,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "expose"
+  },
+  {
+    "module": "EndpointProjection",
+    "line": 15,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "det_shear"
+  },
+  {
+    "module": "EndpointProjection",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "adjust"
+  },
+  {
+    "module": "EndpointProjection",
+    "line": 26,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mixed"
+  },
+  {
+    "module": "EndpointProjection",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gram_det"
+  },
+  {
+    "module": "EndpointProjection",
+    "line": 44,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "orthogonal"
+  },
+  {
+    "module": "EndpointProjection",
+    "line": 49,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "determinant"
+  },
+  {
+    "module": "EndpointProjection",
+    "line": 56,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "projected_positive"
+  },
+  {
+    "module": "EndpointRaw",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "scale_pos"
+  },
+  {
+    "module": "EndpointRaw",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "affine_column"
+  },
+  {
+    "module": "EndpointRaw",
+    "line": 52,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "residual_add"
+  },
+  {
+    "module": "EndpointRaw",
+    "line": 57,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "residual_smul"
+  },
+  {
+    "module": "EndpointRaw",
+    "line": 62,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "residual_lower"
+  },
+  {
+    "module": "EndpointRaw",
+    "line": 73,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "rank"
+  },
+  {
+    "module": "EndpointRaw",
+    "line": 82,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_factor"
+  },
+  {
+    "module": "EndpointRaw",
+    "line": 101,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_tp"
+  },
+  {
+    "module": "EndpointRaw",
+    "line": 121,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "unit_scale"
+  },
+  {
+    "module": "EndpointRaw",
+    "line": 125,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "endpoint_sharp"
+  },
+  {
+    "module": "EndpointRaw",
+    "line": 139,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_reading"
+  },
+  {
+    "module": "EndpointRayMinimum",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "norm_sq_ray"
+  },
+  {
+    "module": "EndpointRayMinimum",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "optimum"
+  },
+  {
+    "module": "EndpointRayMinimum",
+    "line": 37,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exposed_ray"
+  },
+  {
+    "module": "EndpointRayMinimum",
+    "line": 53,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "two_endpoint"
+  },
+  {
+    "module": "EndpointRealization",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "dot"
+  },
+  {
+    "module": "EndpointRealization",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "dot_site"
+  },
+  {
+    "module": "EndpointRealization",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "dot_jet"
+  },
+  {
+    "module": "EndpointRealization",
+    "line": 43,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "realize"
+  },
+  {
+    "module": "EndpointSecant",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "unit_mul"
+  },
+  {
+    "module": "EndpointSecant",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "contraction"
+  },
+  {
+    "module": "EndpointSecant",
+    "line": 38,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "metric_turn"
+  },
+  {
+    "module": "EndpointSecant",
+    "line": 61,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "realize"
+  },
+  {
+    "module": "EndpointSecant",
+    "line": 102,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "optimal"
+  },
+  {
+    "module": "EndpointSecant",
+    "line": 151,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "face_geometry"
+  },
+  {
+    "module": "EndpointSecant",
+    "line": 166,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "on_face"
+  },
+  {
+    "module": "EndpointSecant",
+    "line": 175,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "first_order"
+  },
+  {
+    "module": "EndpointSecant",
+    "line": 188,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "optimum_iff"
+  },
+  {
+    "module": "EndpointSecant",
+    "line": 225,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "minimum_condition"
+  },
+  {
+    "module": "EndpointSubgrid",
+    "line": 8,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sorted"
+  },
+  {
+    "module": "EndpointSubgrid",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "augmented_times"
+  },
+  {
+    "module": "EndpointSubgrid",
+    "line": 44,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sorted_null"
+  },
+  {
+    "module": "EndpointSubgrid",
+    "line": 63,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_null"
+  },
+  {
+    "module": "EndpointSubgrid",
+    "line": 75,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "minor_ne"
+  },
+  {
+    "module": "EndpointSubgrid",
+    "line": 93,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_strict"
+  },
+  {
+    "module": "EndpointSubgrid",
+    "line": 125,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "join"
+  },
+  {
+    "module": "EndpointSubgrid",
+    "line": 129,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lower_ne"
+  },
+  {
+    "module": "EndpointSubgrid",
+    "line": 145,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "projected_tp"
+  },
+  {
+    "module": "EndpointSupportBudget",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "jets"
+  },
+  {
+    "module": "EndpointSupportBudget",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nuisance_rank"
+  },
+  {
+    "module": "EndpointSupportBudget",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "remote_count"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "ip"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 28,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "curve_expansion"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 33,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "D_pos"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 36,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "tangent_norm"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 39,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "drop_orth"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 42,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "residual"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 53,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "dropped_gram"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 59,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gram_identity"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 65,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "H_pos"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 74,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "minor"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 83,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gram_at"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 88,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "site_pos"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 92,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "site_nonzero"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 97,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "site_order"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 112,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_sharp"
+  },
+  {
+    "module": "EndpointThree",
+    "line": 124,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exponential_observations"
+  },
+  {
+    "module": "EndpointWhitening",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "descend"
+  },
+  {
+    "module": "EndpointWhitening",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "from_candidate"
+  },
+  {
+    "module": "EndpointWhitening",
+    "line": 48,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "scalar_face"
+  },
+  {
+    "module": "EndpointWhitening",
+    "line": 71,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "relative"
+  },
+  {
+    "module": "EndpointWhitening",
+    "line": 152,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "absolute"
+  },
+  {
+    "module": "EndpointWitness",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "zero_frequency"
+  },
+  {
+    "module": "EndpointWitness",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "centre_column"
+  },
+  {
+    "module": "EndpointWitness",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "positive_response"
+  },
+  {
+    "module": "EndpointWitness",
+    "line": 57,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "escape_basis"
+  },
+  {
+    "module": "EndpointWitness",
+    "line": 100,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "escape_finite"
+  },
+  {
+    "module": "EndpointWitness",
+    "line": 115,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "rate_limit"
+  },
+  {
+    "module": "EndpointWitness",
+    "line": 125,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "compact_floor"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cross"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "low"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 29,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "normal"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 35,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "weighted_project"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 45,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "centre"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 50,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "fast"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 63,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mass_pos"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 68,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mass_one"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 69,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "times_pos"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 73,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "times_strict"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 78,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "moments"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 93,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "small_pair"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 115,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "scaled"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 120,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "r_limit"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 143,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "admissible"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 159,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "family_mem"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 163,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "family_limit"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 168,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "zero_aperture"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 175,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "all_designs"
+  },
+  {
+    "module": "EndpointWorstDesign",
+    "line": 204,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finite_strict"
+  },
+  {
+    "module": "ExponentialConfluence",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "repeated_rolle"
+  },
+  {
+    "module": "ExponentialConfluence",
+    "line": 59,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exp_confluent_unisolvence"
+  },
+  {
+    "module": "ExponentialConfluence",
+    "line": 149,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "firstEqual_mem"
+  },
+  {
+    "module": "ExponentialConfluence",
+    "line": 154,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "firstEqual_le"
+  },
+  {
+    "module": "ExponentialConfluence",
+    "line": 158,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "firstEqual_congr"
+  },
+  {
+    "module": "ExponentialConfluence",
+    "line": 165,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "localOrder_index"
+  },
+  {
+    "module": "ExponentialConfluence",
+    "line": 185,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "hermiteRows_bijective"
+  },
+  {
+    "module": "ExponentialConfluence",
+    "line": 221,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mem_jetConditions"
+  },
+  {
+    "module": "ExponentialConfluence",
+    "line": 227,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "expJet_vanish_of_monomials"
+  },
+  {
+    "module": "ExponentialConfluence",
+    "line": 242,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "bundled_jet_injective"
+  },
+  {
+    "module": "ExponentialConfluence",
+    "line": 270,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "total_jet_count"
+  },
+  {
+    "module": "ExponentialConfluence",
+    "line": 284,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "prescribed_jet_interpolation"
+  },
+  {
+    "module": "GaussianBudgetPhysical",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact"
+  },
+  {
+    "module": "GaussianContinuity",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "l1"
+  },
+  {
+    "module": "GaussianContinuity",
+    "line": 40,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pdf_int"
+  },
+  {
+    "module": "GaussianContinuity",
+    "line": 43,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pdf_mass"
+  },
+  {
+    "module": "GaussianContinuity",
+    "line": 48,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "translate_l1"
+  },
+  {
+    "module": "GaussianContinuity",
+    "line": 62,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "continuous_error"
+  },
+  {
+    "module": "GaussianContinuity",
+    "line": 84,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "closure_errors"
+  },
+  {
+    "module": "GaussianCoordinates",
+    "line": 15,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "ji"
+  },
+  {
+    "module": "GaussianCoordinates",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "jone"
+  },
+  {
+    "module": "GaussianCoordinates",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "jp"
+  },
+  {
+    "module": "GaussianCoordinates",
+    "line": 43,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "prob_reduce"
+  },
+  {
+    "module": "GaussianCoordinates",
+    "line": 55,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "complement"
+  },
+  {
+    "module": "GaussianCoordinates",
+    "line": 61,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "missed_reduce"
+  },
+  {
+    "module": "GaussianCoordinates",
+    "line": 68,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "continuous_prob"
+  },
+  {
+    "module": "GaussianCoordinates",
+    "line": 94,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "along_nuisance"
+  },
+  {
+    "module": "GaussianCoordinates",
+    "line": 102,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "boundary"
+  },
+  {
+    "module": "GaussianCoordinates",
+    "line": 130,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "risk"
+  },
+  {
+    "module": "GaussianCoordinates",
+    "line": 151,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_test"
+  },
+  {
+    "module": "GaussianCoordinates",
+    "line": 181,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "zero_separation"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 25,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "reject_law"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "int_reject"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 35,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "int_accept"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 42,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "midpoint_sym"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 48,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pdf_reflect"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 53,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "midpoint_equal"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "two_point"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 84,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "budget_iff"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 93,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "accept_law"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 100,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "midpoint_accept"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 119,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "phi_mono"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 124,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "acceptance_bounds"
+  },
+  {
+    "module": "GaussianDecision",
+    "line": 134,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "projected_minimax"
+  },
+  {
+    "module": "GaussianExperiment",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "bounded_int"
+  },
+  {
+    "module": "GaussianExperiment",
+    "line": 42,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "detection"
+  },
+  {
+    "module": "GaussianExperiment",
+    "line": 47,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "missed"
+  },
+  {
+    "module": "GaussianExperiment",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "marginal_detector"
+  },
+  {
+    "module": "GaussianExperiment",
+    "line": 66,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "minimax"
+  },
+  {
+    "module": "GaussianIsotropy",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "syn_cont"
+  },
+  {
+    "module": "GaussianIsotropy",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "projected"
+  },
+  {
+    "module": "GaussianIsotropy",
+    "line": 38,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "characteristic"
+  },
+  {
+    "module": "GaussianIsotropy",
+    "line": 47,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "basis_invariant"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "avg_cont"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "prod_integral"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mean_law"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 48,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "density_pi"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 70,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "prob_law"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 83,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "adapted"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 101,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "coords_apply"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 105,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "map_coords"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 128,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "affine_pres"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 142,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "chart_law"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 171,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "transport"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 193,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_average_test"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 248,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_average"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 263,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_projection"
+  },
+  {
+    "module": "GaussianObserved",
+    "line": 282,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "zero_readout"
+  },
+  {
+    "module": "GaussianQuantile",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "positive_side"
+  },
+  {
+    "module": "GaussianQuantile",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "symmetry"
+  },
+  {
+    "module": "GaussianQuantile",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "continuous_phi"
+  },
+  {
+    "module": "GaussianQuantile",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "upper_limit"
+  },
+  {
+    "module": "GaussianQuantile",
+    "line": 28,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "unique_quantile"
+  },
+  {
+    "module": "GaussianQuantile",
+    "line": 37,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "quantile_value"
+  },
+  {
+    "module": "GaussianQuantile",
+    "line": 41,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "target_pair"
+  },
+  {
+    "module": "GaussianReplication",
+    "line": 8,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "product_integral"
+  },
+  {
+    "module": "GaussianReplication",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "linear_normal"
+  },
+  {
+    "module": "GaussianReplication",
+    "line": 40,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "average"
+  },
+  {
+    "module": "GaussianTail",
+    "line": 14,
+    "visibility": "default",
+    "kind": "lemma",
+    "name": "K_pos"
+  },
+  {
+    "module": "GaussianTail",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "bounds"
+  },
+  {
+    "module": "GaussianTail",
+    "line": 54,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "log_tail"
+  },
+  {
+    "module": "GaussianTail",
+    "line": 80,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "risk_exponent"
+  },
+  {
+    "module": "GaussianThreshold",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "accept_shift"
+  },
+  {
+    "module": "GaussianThreshold",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "reject_shift"
+  },
+  {
+    "module": "GaussianThreshold",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "tilt"
+  },
+  {
+    "module": "GaussianThreshold",
+    "line": 38,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "weighted"
+  },
+  {
+    "module": "GaussianThreshold",
+    "line": 65,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "strict_cdf"
+  },
+  {
+    "module": "GaussianThreshold",
+    "line": 79,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "targets"
+  },
+  {
+    "module": "KernelBarrier",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_bound"
+  },
+  {
+    "module": "KernelBarrier",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "moved_chain"
+  },
+  {
+    "module": "KernelBarrier",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "near_point"
+  },
+  {
+    "module": "KernelBarrier",
+    "line": 47,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "near_error"
+  },
+  {
+    "module": "KernelCoordinates",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "value"
+  },
+  {
+    "module": "KernelCoordinates",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "jets"
+  },
+  {
+    "module": "KernelCoordinates",
+    "line": 29,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mod_bound"
+  },
+  {
+    "module": "KernelCoordinates",
+    "line": 39,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "bounded"
+  },
+  {
+    "module": "KernelDesign",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "duals"
+  },
+  {
+    "module": "KernelDesign",
+    "line": 32,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "aff_value"
+  },
+  {
+    "module": "KernelDesign",
+    "line": 35,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "aff_top"
+  },
+  {
+    "module": "KernelDesign",
+    "line": 39,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "aff_chain"
+  },
+  {
+    "module": "KernelDesign",
+    "line": 51,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "aff_cont"
+  },
+  {
+    "module": "KernelDesign",
+    "line": 56,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "aff_mod"
+  },
+  {
+    "module": "KernelDesign",
+    "line": 61,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "dictionary"
+  },
+  {
+    "module": "KernelDistance",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "chart"
+  },
+  {
+    "module": "KernelGlobal",
+    "line": 7,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "compact_margin"
+  },
+  {
+    "module": "KernelGlobal",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "positive_near"
+  },
+  {
+    "module": "KernelGlobal",
+    "line": 29,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "barrier"
+  },
+  {
+    "module": "KernelLocal",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "prescribedReadings"
+  },
+  {
+    "module": "KernelMeasurement",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "affineGap"
+  },
+  {
+    "module": "KernelMeasurement",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sum_bound"
+  },
+  {
+    "module": "KernelMeasurement",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "affine_rep"
+  },
+  {
+    "module": "KernelMeasurement",
+    "line": 36,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "certificate_norm"
+  },
+  {
+    "module": "KernelMoving",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "stability"
+  },
+  {
+    "module": "KernelMoving",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "scalar_column"
+  },
+  {
+    "module": "KernelMoving",
+    "line": 50,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "move"
+  },
+  {
+    "module": "KernelNaturalLower",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "compactBound"
+  },
+  {
+    "module": "KernelNaturalLower",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lower"
+  },
+  {
+    "module": "KernelPhysical",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "norm_lower"
+  },
+  {
+    "module": "KernelReference",
+    "line": 6,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "near"
+  },
+  {
+    "module": "KernelRemote",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finiteRecovery"
+  },
+  {
+    "module": "KernelSurrogate",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "surrogate"
+  },
+  {
+    "module": "KernelTransfer",
+    "line": 7,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_reading_transfer"
+  },
+  {
+    "module": "KernelUpper",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physicalNormUpper"
+  },
+  {
+    "module": "LocalRankBlind",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "jets"
+  },
+  {
+    "module": "LocalRankBlind",
+    "line": 46,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "zero_gamma"
+  },
+  {
+    "module": "LocalRankBlind",
+    "line": 61,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "no_global_witness"
+  },
+  {
+    "module": "LocalRankBlind",
+    "line": 73,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "invisible"
+  },
+  {
+    "module": "MeasuredCone",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cone_positive"
+  },
+  {
+    "module": "MeasuredCone",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "measured_duality"
+  },
+  {
+    "module": "NormConeDual",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "attained"
+  },
+  {
+    "module": "OddResponse",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "support_halfspace"
+  },
+  {
+    "module": "OddResponse",
+    "line": 42,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finite_lower"
+  },
+  {
+    "module": "OddResponse",
+    "line": 53,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "witness"
+  },
+  {
+    "module": "OddResponse",
+    "line": 67,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "bracket"
+  },
+  {
+    "module": "OddResponse",
+    "line": 75,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "collision"
+  },
+  {
+    "module": "OddWeighted",
+    "line": 20,
+    "visibility": "default",
+    "kind": "lemma",
+    "name": "pos"
+  },
+  {
+    "module": "OddWeighted",
+    "line": 21,
+    "visibility": "default",
+    "kind": "lemma",
+    "name": "weights"
+  },
+  {
+    "module": "OddWeighted",
+    "line": 22,
+    "visibility": "default",
+    "kind": "lemma",
+    "name": "weightSquare"
+  },
+  {
+    "module": "OddWeighted",
+    "line": 25,
+    "visibility": "default",
+    "kind": "lemma",
+    "name": "root_pos"
+  },
+  {
+    "module": "OddWeighted",
+    "line": 26,
+    "visibility": "default",
+    "kind": "lemma",
+    "name": "radius_pos"
+  },
+  {
+    "module": "OddWeighted",
+    "line": 28,
+    "visibility": "default",
+    "kind": "lemma",
+    "name": "root_cube"
+  },
+  {
+    "module": "OddWeighted",
+    "line": 32,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "halfspace"
+  },
+  {
+    "module": "OddWeighted",
+    "line": 62,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lower"
+  },
+  {
+    "module": "OddWeighted",
+    "line": 82,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "witness"
+  },
+  {
+    "module": "OddWeighted",
+    "line": 109,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "bracket"
+  },
+  {
+    "module": "OddWeighted",
+    "line": 117,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "error"
+  },
+  {
+    "module": "OddWeighted",
+    "line": 137,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "chebyshev"
+  },
+  {
+    "module": "PhysicalCollision",
+    "line": 51,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_dual"
+  },
+  {
+    "module": "PhysicalDecision",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "convex_alternatives"
+  },
+  {
+    "module": "PhysicalDecision",
+    "line": 33,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "separating_coordinates"
+  },
+  {
+    "module": "PhysicalLimit",
+    "line": 15,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "moment_pair"
+  },
+  {
+    "module": "PhysicalLimit",
+    "line": 20,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "kinetic_risks_eq"
+  },
+  {
+    "module": "PhysicalLimit",
+    "line": 59,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "kinetic_collision"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 18,
+    "visibility": "default",
+    "kind": "lemma",
+    "name": "map_closed"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 31,
+    "visibility": "default",
+    "kind": "lemma",
+    "name": "cone_image"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 49,
+    "visibility": "default",
+    "kind": "lemma",
+    "name": "gram"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 66,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "minimize"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 92,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "saturated"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 125,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "least"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 170,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nuisance_image"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 184,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gamma_transport"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 195,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 209,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_sq"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 249,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "normalized"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 269,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exponential"
+  },
+  {
+    "module": "PhysicalMetricTransport",
+    "line": 286,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "endpoint_maximum"
+  },
+  {
+    "module": "PhysicalMomentModel",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "shift_measurable"
+  },
+  {
+    "module": "PhysicalMomentModel",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "shift_finite"
+  },
+  {
+    "module": "PhysicalMomentModel",
+    "line": 28,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "shift_preserves_query"
+  },
+  {
+    "module": "PhysicalMomentModel",
+    "line": 37,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "shift_mean_limit"
+  },
+  {
+    "module": "PhysicalMomentModel",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "compact_in_closure"
+  },
+  {
+    "module": "PhysicalMomentModel",
+    "line": 70,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "means_closure_eq"
+  },
+  {
+    "module": "PhysicalMomentModel",
+    "line": 80,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finite_compact_distance"
+  },
+  {
+    "module": "PhysicalMomentModel",
+    "line": 93,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_eq_survival"
+  },
+  {
+    "module": "PhysicalMomentModel",
+    "line": 123,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_compact_distance"
+  },
+  {
+    "module": "PoissonWindow",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sandwich"
+  },
+  {
+    "module": "PoissonWindow",
+    "line": 57,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "channels"
+  },
+  {
+    "module": "PoissonWindow",
+    "line": 70,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "inf_separation"
+  },
+  {
+    "module": "QuotientMetric",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nuisance_coercive"
+  },
+  {
+    "module": "QuotientMetric",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nuisance_injective"
+  },
+  {
+    "module": "QuotientMetric",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "square_completion"
+  },
+  {
+    "module": "QuotientMetric",
+    "line": 40,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "schur_minimum"
+  },
+  {
+    "module": "QuotientMetric",
+    "line": 73,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "schur_bounds"
+  },
+  {
+    "module": "QuotientMetric",
+    "line": 111,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "schur_range"
+  },
+  {
+    "module": "RateCoordinates",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "decodeEncode"
+  },
+  {
+    "module": "RateCoordinates",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "encodeDecode"
+  },
+  {
+    "module": "RateCoordinates",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "measurableEncode"
+  },
+  {
+    "module": "RateCoordinates",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "measurableDecode"
+  },
+  {
+    "module": "RateCoordinates",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "imagePhysical"
+  },
+  {
+    "module": "RateCoordinates",
+    "line": 33,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "inversePhysical"
+  },
+  {
+    "module": "RateCoordinates",
+    "line": 46,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "readingKernel"
+  },
+  {
+    "module": "RateCoordinates",
+    "line": 53,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mapInversePhysical"
+  },
+  {
+    "module": "RateCoordinates",
+    "line": 75,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mapForwardPhysical"
+  },
+  {
+    "module": "RateCoordinates",
+    "line": 92,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "observedIntegral"
+  },
+  {
+    "module": "RateCoordinates",
+    "line": 98,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "atomMass"
+  },
+  {
+    "module": "RateCoordinates",
+    "line": 106,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "consecutiveMoment"
+  },
+  {
+    "module": "ReferenceCalibration",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "independent"
+  },
+  {
+    "module": "ReferenceCalibration",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "overlap"
+  },
+  {
+    "module": "ReplicationAsymptotics",
+    "line": 8,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "rounded"
+  },
+  {
+    "module": "ReplicationAsymptotics",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "scaled"
+  },
+  {
+    "module": "ReplicationAsymptotics",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "inflation"
+  },
+  {
+    "module": "Round5Alignment",
+    "line": 8,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "witness_in_plane"
+  },
+  {
+    "module": "Round5Alignment",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "limiting_raw"
+  },
+  {
+    "module": "Round5Alignment",
+    "line": 26,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "limiting_dual_alignment"
+  },
+  {
+    "module": "Round7Contact",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "interval_from_tilted_quadrature"
+  },
+  {
+    "module": "Round7Contact",
+    "line": 46,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "switch_branch_slope"
+  },
+  {
+    "module": "Round7Interfaces",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact_lower_moment_recovery"
+  },
+  {
+    "module": "Round7Interfaces",
+    "line": 65,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "companion_interval_iff"
+  },
+  {
+    "module": "Round7SharpAnchor",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "functional_top"
+  },
+  {
+    "module": "Round7SharpAnchor",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mass_test"
+  },
+  {
+    "module": "Round7SharpAnchor",
+    "line": 37,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "variation"
+  },
+  {
+    "module": "Round7SharpAnchor",
+    "line": 68,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "crossing"
+  },
+  {
+    "module": "Round7SharpAnchor",
+    "line": 95,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "profile_secant"
+  },
+  {
+    "module": "Round7SharpAnchor",
+    "line": 114,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact_reserved_recovery"
+  },
+  {
+    "module": "Round7SharpAnchor",
+    "line": 246,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact_quadrature_reading"
+  },
+  {
+    "module": "SeparationGeometry",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "optimal_margin"
+  },
+  {
+    "module": "SeparationGeometry",
+    "line": 38,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "no_remote_gain"
+  },
+  {
+    "module": "SharpLimit",
+    "line": 7,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "two_channel_collision"
+  },
+  {
+    "module": "SharpTwo",
+    "line": 25,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "atom_polynomial"
+  },
+  {
+    "module": "SharpTwo",
+    "line": 57,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "halfspace"
+  },
+  {
+    "module": "SharpTwo",
+    "line": 69,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "var_pos"
+  },
+  {
+    "module": "SharpTwo",
+    "line": 76,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "dual_energy"
+  },
+  {
+    "module": "SharpTwo",
+    "line": 89,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lifted_energy"
+  },
+  {
+    "module": "SharpTwo",
+    "line": 97,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pair_admissible"
+  },
+  {
+    "module": "SharpTwo",
+    "line": 109,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "two_atom_coordinates"
+  },
+  {
+    "module": "SharpTwo",
+    "line": 120,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sharp_bracket"
+  },
+  {
+    "module": "SingularBudget",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "wedge_is_positive_hull"
+  },
+  {
+    "module": "SingularBudget",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "positive"
+  },
+  {
+    "module": "SingularBudget",
+    "line": 28,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "square_decomposition"
+  },
+  {
+    "module": "SingularBudget",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "local_opt"
+  },
+  {
+    "module": "SingularBudget",
+    "line": 52,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "face_decomposition"
+  },
+  {
+    "module": "SingularBudget",
+    "line": 58,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "face_opt"
+  },
+  {
+    "module": "SingularBudget",
+    "line": 77,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sharp_inflation"
+  },
+  {
+    "module": "SingularBudget",
+    "line": 88,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "scaled_budget_limit"
+  },
+  {
+    "module": "SingularBudget",
+    "line": 105,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact_quotient"
+  },
+  {
+    "module": "SingularFixed",
+    "line": 15,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "optimal_pair"
+  },
+  {
+    "module": "SingularFixed",
+    "line": 46,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lower_bound"
+  },
+  {
+    "module": "SingularFixed",
+    "line": 77,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "atoms_ok"
+  },
+  {
+    "module": "SingularFixed",
+    "line": 100,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "atoms_integral"
+  },
+  {
+    "module": "SingularFixed",
+    "line": 116,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "homog"
+  },
+  {
+    "module": "SingularFixed",
+    "line": 120,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "free_cost"
+  },
+  {
+    "module": "SingularFixed",
+    "line": 127,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "fixed_upper"
+  },
+  {
+    "module": "SingularFixed",
+    "line": 140,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "base_eq"
+  },
+  {
+    "module": "SingularFixed",
+    "line": 150,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_fixed"
+  },
+  {
+    "module": "SingularJoint",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "certificate_lower"
+  },
+  {
+    "module": "SingularJoint",
+    "line": 40,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "var_zero"
+  },
+  {
+    "module": "SingularJoint",
+    "line": 43,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lower_zero"
+  },
+  {
+    "module": "SingularJoint",
+    "line": 46,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "neighborhood"
+  },
+  {
+    "module": "SingularJoint",
+    "line": 82,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_envelope"
+  },
+  {
+    "module": "SingularJoint",
+    "line": 98,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "squared_joint"
+  },
+  {
+    "module": "SingularJoint",
+    "line": 131,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "joint_physical"
+  },
+  {
+    "module": "SingularMetric",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "axes"
+  },
+  {
+    "module": "SingularMetric",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "resolution"
+  },
+  {
+    "module": "SingularMetric",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "positive_eigenvalues"
+  },
+  {
+    "module": "SingularMetric",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "dual_square"
+  },
+  {
+    "module": "SingularMetric",
+    "line": 40,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "dual_bound"
+  },
+  {
+    "module": "SingularMetric",
+    "line": 53,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finite_plane"
+  },
+  {
+    "module": "SingularMetric",
+    "line": 59,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "safe_scale"
+  },
+  {
+    "module": "SingularMetric",
+    "line": 68,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "measured_contrasts"
+  },
+  {
+    "module": "SingularMetric",
+    "line": 72,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "det_exact"
+  },
+  {
+    "module": "SingularRates",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mE"
+  },
+  {
+    "module": "SingularRates",
+    "line": 12,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mD"
+  },
+  {
+    "module": "SingularRates",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "DE"
+  },
+  {
+    "module": "SingularRates",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "ED"
+  },
+  {
+    "module": "SingularRates",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "E_mem"
+  },
+  {
+    "module": "SingularRates",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "D_mem"
+  },
+  {
+    "module": "SingularRates",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "mass"
+  },
+  {
+    "module": "SingularRates",
+    "line": 32,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "forward"
+  },
+  {
+    "module": "SingularRates",
+    "line": 40,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "backward"
+  },
+  {
+    "module": "SingularRates",
+    "line": 56,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_integrals"
+  },
+  {
+    "module": "SingularRates",
+    "line": 98,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "region_eq"
+  },
+  {
+    "module": "SingularRates",
+    "line": 110,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_joint"
+  },
+  {
+    "module": "SingularRecovery",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cancellation"
+  },
+  {
+    "module": "SingularRecovery",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "masses_zero"
+  },
+  {
+    "module": "SingularRecovery",
+    "line": 44,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "witness_ok"
+  },
+  {
+    "module": "SingularRecovery",
+    "line": 67,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "integrate"
+  },
+  {
+    "module": "SingularRecovery",
+    "line": 78,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "upper_mem"
+  },
+  {
+    "module": "SingularRecovery",
+    "line": 92,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "upper_zero"
+  },
+  {
+    "module": "StaticProjection",
+    "line": 10,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "match_plan"
+  },
+  {
+    "module": "StieltjesAddedPoint",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "emb"
+  },
+  {
+    "module": "StieltjesAddedPoint",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "complement"
+  },
+  {
+    "module": "StieltjesAddedPoint",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "fin_apply"
+  },
+  {
+    "module": "StieltjesAddedPoint",
+    "line": 26,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "fin_univ"
+  },
+  {
+    "module": "StieltjesAddedPoint",
+    "line": 32,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "total"
+  },
+  {
+    "module": "StieltjesAddedPoint",
+    "line": 37,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "at_point"
+  },
+  {
+    "module": "StieltjesAddedPoint",
+    "line": 41,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "expectation"
+  },
+  {
+    "module": "StieltjesAddedPoint",
+    "line": 54,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_support"
+  },
+  {
+    "module": "StieltjesAddedPoint",
+    "line": 65,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "no_infinity"
+  },
+  {
+    "module": "StieltjesAxis",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pair"
+  },
+  {
+    "module": "StieltjesAxis",
+    "line": 21,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "lift"
+  },
+  {
+    "module": "StieltjesAxis",
+    "line": 29,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "added_point_max"
+  },
+  {
+    "module": "StieltjesCompact",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact_deficit"
+  },
+  {
+    "module": "StieltjesDeficit",
+    "line": 8,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "deficit_inverse"
+  },
+  {
+    "module": "StieltjesDesign",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pole_order"
+  },
+  {
+    "module": "StieltjesDesign",
+    "line": 20,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_scale"
+  },
+  {
+    "module": "StieltjesDesign",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_equiv"
+  },
+  {
+    "module": "StieltjesDesign",
+    "line": 39,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sign_order"
+  },
+  {
+    "module": "StieltjesDesign",
+    "line": 63,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "one_based"
+  },
+  {
+    "module": "StieltjesDesign",
+    "line": 68,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "time_max"
+  },
+  {
+    "module": "StieltjesEndpoint",
+    "line": 9,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "reading_integrable_finite"
+  },
+  {
+    "module": "StieltjesEndpoint",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "tilted_sub"
+  },
+  {
+    "module": "StieltjesEndpoint",
+    "line": 35,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "atom_with_infinity"
+  },
+  {
+    "module": "StieltjesEndpoint",
+    "line": 82,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "endpoint_value"
+  },
+  {
+    "module": "StieltjesGram",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "eval_poly"
+  },
+  {
+    "module": "StieltjesGram",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "deg_poly"
+  },
+  {
+    "module": "StieltjesGram",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "corner_nodes"
+  },
+  {
+    "module": "StieltjesGram",
+    "line": 44,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "quadratic"
+  },
+  {
+    "module": "StieltjesGram",
+    "line": 75,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "atom_inverse"
+  },
+  {
+    "module": "StieltjesLift",
+    "line": 18,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "den_pos"
+  },
+  {
+    "module": "StieltjesLift",
+    "line": 23,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "eval_comp"
+  },
+  {
+    "module": "StieltjesLift",
+    "line": 30,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_lift"
+  },
+  {
+    "module": "StieltjesLift",
+    "line": 64,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "strict_squares"
+  },
+  {
+    "module": "StieltjesMoments",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pole_expansion"
+  },
+  {
+    "module": "StieltjesMoments",
+    "line": 47,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "reading_integrable"
+  },
+  {
+    "module": "StieltjesMoments",
+    "line": 56,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "tilted_moment"
+  },
+  {
+    "module": "StieltjesMoments",
+    "line": 74,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_reading"
+  },
+  {
+    "module": "StieltjesMoments",
+    "line": 86,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "atom_corner"
+  },
+  {
+    "module": "StieltjesPerturb",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "dot_sq"
+  },
+  {
+    "module": "StieltjesPerturb",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "nonneg_q"
+  },
+  {
+    "module": "StieltjesPerturb",
+    "line": 29,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sq_shift"
+  },
+  {
+    "module": "StieltjesPerturb",
+    "line": 36,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "point_lower"
+  },
+  {
+    "module": "StieltjesPerturb",
+    "line": 48,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "trial_value"
+  },
+  {
+    "module": "StieltjesPerturb",
+    "line": 60,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "signed_sandwich"
+  },
+  {
+    "module": "StieltjesPerturbMatrix",
+    "line": 16,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "kernel_pair"
+  },
+  {
+    "module": "StieltjesPerturbMatrix",
+    "line": 25,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "form"
+  },
+  {
+    "module": "StieltjesPerturbMatrix",
+    "line": 35,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "diag"
+  },
+  {
+    "module": "StieltjesPerturbMatrix",
+    "line": 39,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "symm_pair"
+  },
+  {
+    "module": "StieltjesPerturbMatrix",
+    "line": 43,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "from_poly"
+  },
+  {
+    "module": "StieltjesPerturbMatrix",
+    "line": 49,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "poly_inj"
+  },
+  {
+    "module": "StieltjesPerturbMatrix",
+    "line": 54,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "strict_pos"
+  },
+  {
+    "module": "StieltjesPerturbMatrix",
+    "line": 88,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "determinant"
+  },
+  {
+    "module": "StieltjesPerturbMatrix",
+    "line": 99,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "inverse_min"
+  },
+  {
+    "module": "StieltjesPerturbMatrix",
+    "line": 144,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "inverse_gram_error"
+  },
+  {
+    "module": "StieltjesPerturbPole",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cpos"
+  },
+  {
+    "module": "StieltjesPerturbPole",
+    "line": 31,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "prob"
+  },
+  {
+    "module": "StieltjesPerturbPole",
+    "line": 37,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "scale_v"
+  },
+  {
+    "module": "StieltjesPerturbPole",
+    "line": 46,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "signed_eq"
+  },
+  {
+    "module": "StieltjesPerturbPole",
+    "line": 64,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "width_le"
+  },
+  {
+    "module": "StieltjesPerturbPole",
+    "line": 80,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finite_error"
+  },
+  {
+    "module": "StieltjesPerturbPoly",
+    "line": 19,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "at_ref"
+  },
+  {
+    "module": "StieltjesPerturbPoly",
+    "line": 27,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "at_query"
+  },
+  {
+    "module": "StieltjesPerturbPoly",
+    "line": 37,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "fam_degree"
+  },
+  {
+    "module": "StieltjesPerturbPoly",
+    "line": 47,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "covers"
+  },
+  {
+    "module": "StieltjesPerturbPoly",
+    "line": 66,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "at_pole"
+  },
+  {
+    "module": "StieltjesPerturbPoly",
+    "line": 81,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "risk_eq"
+  },
+  {
+    "module": "StieltjesPerturbPoly",
+    "line": 94,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "poly_set"
+  },
+  {
+    "module": "StieltjesPerturbRaw",
+    "line": 14,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "corner_expr"
+  },
+  {
+    "module": "StieltjesPerturbRaw",
+    "line": 28,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "gram_eq"
+  },
+  {
+    "module": "StieltjesPerturbRaw",
+    "line": 42,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_inverse_error"
+  },
+  {
+    "module": "StieltjesPerturbSupport",
+    "line": 11,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "point_strong"
+  },
+  {
+    "module": "StieltjesPerturbSupport",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "stable"
+  },
+  {
+    "module": "StieltjesPerturbSupport",
+    "line": 39,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "last_close"
+  },
+  {
+    "module": "StieltjesPerturbSupport",
+    "line": 52,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "risk_zero"
+  },
+  {
+    "module": "StieltjesPerturbSupport",
+    "line": 56,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "size_opt"
+  },
+  {
+    "module": "StieltjesPerturbSupport",
+    "line": 69,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "cleared"
+  },
+  {
+    "module": "StieltjesPerturbSupport",
+    "line": 78,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "good_nodes"
+  },
+  {
+    "module": "StieltjesPerturbSupport",
+    "line": 129,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exact_degree"
+  },
+  {
+    "module": "StieltjesPerturbSupport",
+    "line": 142,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "reproducer_support"
+  },
+  {
+    "module": "StieltjesPerturbSupport",
+    "line": 196,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "uniform_threshold"
+  },
+  {
+    "module": "StieltjesPhysical",
+    "line": 17,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "quadrature"
+  },
+  {
+    "module": "StieltjesPhysical",
+    "line": 57,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "raw_reproducer"
+  },
+  {
+    "module": "StieltjesPhysical",
+    "line": 76,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "residue_scale"
+  },
+  {
+    "module": "StieltjesPhysical",
+    "line": 84,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "physical_max"
+  },
+  {
+    "module": "StieltjesTimeCompact",
+    "line": 13,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "box"
+  },
+  {
+    "module": "StieltjesTimeCompact",
+    "line": 24,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "compact_max"
+  },
+  {
+    "module": "StieltjesUnique",
+    "line": 8,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "finite_identification"
+  },
+  {
+    "module": "StieltjesUnique",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "saturate"
+  },
+  {
+    "module": "StieltjesUnique",
+    "line": 91,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "unique_certificate"
+  },
+  {
+    "module": "StieltjesUnique",
+    "line": 125,
+    "visibility": "private",
+    "kind": "theorem",
+    "name": "corner_nodes_compat"
+  },
+  {
+    "module": "StieltjesUnique",
+    "line": 133,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "inverse_unique"
+  },
+  {
+    "module": "TwoReadings",
+    "line": 20,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pairIntegral"
+  },
+  {
+    "module": "TwoReadings",
+    "line": 29,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pairProbability"
+  },
+  {
+    "module": "TwoReadings",
+    "line": 34,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pairAnchor"
+  },
+  {
+    "module": "TwoReadings",
+    "line": 38,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pairSupport"
+  },
+  {
+    "module": "TwoReadings",
+    "line": 44,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "contactBound"
+  },
+  {
+    "module": "TwoReadings",
+    "line": 81,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "equalitySupport"
+  },
+  {
+    "module": "TwoReadings",
+    "line": 128,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "pairDetermination"
+  },
+  {
+    "module": "TwoReadings",
+    "line": 171,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "attainedPair"
+  },
+  {
+    "module": "TwoReadings",
+    "line": 191,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "exactOneRate"
+  },
+  {
+    "module": "TwoReadings",
+    "line": 250,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "uniformOneRate"
+  },
+  {
+    "module": "TwoReadings",
+    "line": 301,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "rawUniformOneRate"
+  },
+  {
+    "module": "TwoReadings",
+    "line": 346,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "oneRateHankel"
+  },
+  {
+    "module": "WindowConfidence",
+    "line": 22,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "compact_mark"
+  },
+  {
+    "module": "WindowConfidence",
+    "line": 26,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "law_mem"
+  },
+  {
+    "module": "WindowConfidence",
+    "line": 49,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "integrate_atoms"
+  },
+  {
+    "module": "WindowConfidence",
+    "line": 56,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "represent"
+  },
+  {
+    "module": "WindowConfidence",
+    "line": 80,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "split_form"
+  },
+  {
+    "module": "WindowConfidence",
+    "line": 85,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "sharp"
+  },
+  {
+    "module": "WindowConfidence",
+    "line": 156,
+    "visibility": "default",
+    "kind": "theorem",
+    "name": "simultaneous"
+  }
+]

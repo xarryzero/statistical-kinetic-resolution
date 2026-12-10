@@ -1,0 +1,122 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "reportlab": "4.4.9",
+  "runs": [
+    {
+      "script": "computations/high_order.py",
+      "returncode": 0,
+      "output": "1 [(1.0000000006208816, 1.0000000006208818), (1.0013020789081084, 1.0013046319967593)]\n2 [(1.0010232951173375, 1.0010235123914761), (1.0041042289681612, 1.0041124958969463)]\n3 [(1.0011243440988815, 1.0011244860234418), (1.0033806302603299, 1.0033844630358133)]"
+    },
+    {
+      "script": "computations/contact_realization.py",
+      "returncode": 0,
+      "output": "Five global polynomial quotients, prescribed remote supports and exact SPD identities verified."
+    },
+    {
+      "script": "computations/correlated_cubic.py",
+      "returncode": 0,
+      "output": "24 rational brackets verified; largest width in units of 1e-18: 1\n-1/256 [441798282252103476, 441798282252103477] 3.17124073768\n-1/1024 [445827253012782468, 445827253012782469] 3.19257870931\n-1/8192 [447039078967753296, 447039078967753297] 3.19906373519\n-1/65536 [447191761655485774, 447191761655485775] 3.19988283181\n1/256 [452990723498282176, 452990723498282177] 3.23129104229\n1/1024 [448622526856575936, 448622526856575937] 3.2075794959\n1/8192 [447388464958100985, 447388464958100986] 3.20093873673\n1/65536 [447235434858891752, 447235434858891753] 3.20011720681"
+    },
+    {
+      "script": "computations/plot_transition.py",
+      "returncode": 0,
+      "output": ""
+    },
+    {
+      "script": "applications/synthetic/synthetic_gaussian.py",
+      "returncode": 0,
+      "output": "seed 20261129; 9 scenarios; 54 power rows; 6 design rows\npower ranges:\nmatched_one_sided simple_null 0.048175 0.050725\nmatched_one_sided least_favourable_alt 0.79505 0.802\nknown_reference_omnibus simple_null 0.048225 0.0518\nknown_reference_omnibus least_favourable_alt 0.5925 0.600325\none_rate_LS_GOF simple_null 0.047025 0.0523\none_rate_LS_GOF least_favourable_alt 0.67255 0.70045\ngrid_1_2_best_allocation 0.015 1.25 81740472\ngrid_1_2_best_allocation 0.06 1.25 364342\ngrid_1_2_best_allocation 0.2 1.25 4355\noptimal_design 0.015 2.6156173543804315 18909445\noptimal_design 0.06 2.6156173543804315 87958\noptimal_design 0.2 2.6156173543804315 1212"
+    },
+    {
+      "script": "reviews/check_statistics.py",
+      "returncode": 0,
+      "output": "{'independent_distance_cases': 9, 'max_distance_difference': 2.7972416050126014e-15, 'pointwise_MC_95_intervals_checked': 36, 'intervals_covering_prediction': 33, 'max_abs_binomial_MC_standard_errors': np.float64(2.485084832483397), 'integer_budgets_checked': 9}"
+    },
+    {
+      "script": "applications/optics.py",
+      "returncode": 0,
+      "output": "12800 {'Hoeffding': [0.0, 0.0], 'KL': [0.069509992849168, 0.0695102472703], 'CP': [0.25716902707388006, 0.257169281495]}\n100000 {'Hoeffding': [0.5449350893838822, 0.5449362391727], 'KL': [0.5987252679930494, 0.5987264177819], 'CP': [0.6589690922955281, 0.6589702420844]}"
+    },
+    {
+      "script": "applications/optics_joint.py",
+      "returncode": 0,
+      "output": "12800 [0.1315, 0.1318] ['1/10000', '1/100000']\n100000 [0.4747, 0.475] ['1/100000', '1/100000']"
+    },
+    {
+      "script": "applications/optics_hypergeom.py",
+      "returncode": 0,
+      "output": "61697 7847 [(11282, 12804), (8987, 10385), (7564, 8870), (6088, 7282), (5695, 6857), (4217, 5240), (4060, 5067), (3206, 4114), (2608, 3439), (2579, 3406)] [0.0, 0.0]"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "applications/optics_hypergeom_results.json",
+      "same_bytes": true,
+      "same_text": true,
+      "replay_sha256": "741205a4553a5a062b6d1bbd58968c1f1f016f2f59070a1fd0637d6e440624bb"
+    },
+    {
+      "file": "applications/optics_joint_results.json",
+      "same_bytes": true,
+      "same_text": true,
+      "replay_sha256": "f065fc1fa8c9e3a0e51acfd4d14585867bdf51428e77db1d340b6aa8d3e13b2e"
+    },
+    {
+      "file": "applications/optics_results.json",
+      "same_bytes": true,
+      "same_text": true,
+      "replay_sha256": "0f779ec9ac563f43fe96940334b145cdef7eedaff1197988e9e52e991d45774f"
+    },
+    {
+      "file": "applications/synthetic/synthetic_design.csv",
+      "same_bytes": true,
+      "same_text": true,
+      "replay_sha256": "4945c36c4c1f2defe4686f23ee961270741015bc3406608861a7eab834e52be3"
+    },
+    {
+      "file": "applications/synthetic/synthetic_distances.csv",
+      "same_bytes": true,
+      "same_text": true,
+      "replay_sha256": "c314853fd6dfd05be5103be44dd7320ff51157993ff45743309fb24cd2a5b0df"
+    },
+    {
+      "file": "applications/synthetic/synthetic_power.csv",
+      "same_bytes": true,
+      "same_text": true,
+      "replay_sha256": "9905c2d6428d620eb30d4f5e496d56a73ec59201db05e3437bf0071d0d576873"
+    },
+    {
+      "file": "computations/contact_realization_results.json",
+      "same_bytes": true,
+      "same_text": true,
+      "replay_sha256": "05c13823a8b4ce63d9477dd03bafbf243b83729b2b367f8a732d42f778af4aa3"
+    },
+    {
+      "file": "computations/correlated_cubic_results.json",
+      "same_bytes": true,
+      "same_text": true,
+      "replay_sha256": "0f5b35c760edb4cd92408ff9190ce7bf5ecc2391a9528b8ae606bebb94b48dbf"
+    },
+    {
+      "file": "computations/high_order_results.json",
+      "same_bytes": true,
+      "same_text": true,
+      "replay_sha256": "8135b0ca9c743d5d47fa1f083f54c9e8c0129dd6af8b4163a611b39bfe9cd1b9"
+    },
+    {
+      "file": "reviews/check_statistics.json",
+      "same_bytes": true,
+      "same_text": true,
+      "replay_sha256": "2f0de406852c05ad174981ded2cfe90232604f8622c190056ef7166453ff67a5"
+    },
+    {
+      "file": "transition.pdf",
+      "same_bytes": true,
+      "same_text": null,
+      "replay_sha256": "383598839ee15b67aab8dc416c23de7a3f2239703b05fad3cfee41691712c03e"
+    }
+  ]
+}

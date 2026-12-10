@@ -1,0 +1,96 @@
+{
+  "python": "3.12.14",
+  "system": "Windows-11-10.0.22631-SP0",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "reportlab": "4.4.9",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "runs": [
+    {
+      "script": "v1-figures/computations/correlated_cubic.py",
+      "exit": 0,
+      "result": "24 rational brackets verified; largest width in units of 1e-18: 1\r\n-1/256 [441798282252103476, 441798282252103477] 3.17124073768\r\n-1/1024 [445827253012782468, 445827253012782469] 3.19257870931\r\n-1/8192 [447039078967753296, 447039078967753297] 3.19906373519\r\n-1/65536 [447191761655485774, 447191761655485775] 3.19988283181\r\n1/256 [452990723498282176, 452990723498282177] 3.23129104229\r\n1/1024 [448622526856575936, 448622526856575937] 3.2075794959\r\n1/8192 [447388464958100985, 447388464958100986] 3.20093873673\r\n1/65536 [447235434858891752, 447235434858891753] 3.20011720681"
+    },
+    {
+      "script": "v1-figures/computations/r2_condition_stress.py",
+      "exit": 0,
+      "result": "24 extremizing comparisons; 288 random metrics."
+    },
+    {
+      "script": "v1-figures/computations/plot_transition.py",
+      "exit": 0,
+      "result": ""
+    },
+    {
+      "script": "v1-figures/computations/r2_plot.py",
+      "exit": 0,
+      "result": ""
+    },
+    {
+      "script": "covariance-power/render.py",
+      "exit": 0,
+      "result": ""
+    },
+    {
+      "script": "covariance-power/check.py",
+      "exit": 0,
+      "result": "Metric checks 15; ordered positive minors 3479; exact one-sided lower/upper pairs 96."
+    }
+  ],
+  "comparisons": {
+    "v1-figures/computations/correlated_cubic_results.json": {
+      "mode": "identical bytes",
+      "actual_sha256": "0f5b35c760edb4cd92408ff9190ce7bf5ecc2391a9528b8ae606bebb94b48dbf",
+      "archived_sha256": "0f5b35c760edb4cd92408ff9190ce7bf5ecc2391a9528b8ae606bebb94b48dbf"
+    },
+    "v1-figures/computations/r2_condition_results.json": {
+      "mode": "identical bytes",
+      "actual_sha256": "57f0e54d7b15ca2151cee21cb6162449e5e379fce624bd3623023317c37f80a0",
+      "archived_sha256": "57f0e54d7b15ca2151cee21cb6162449e5e379fce624bd3623023317c37f80a0"
+    },
+    "v1-figures/transition.pdf": {
+      "mode": "identical bytes",
+      "actual_sha256": "383598839ee15b67aab8dc416c23de7a3f2239703b05fad3cfee41691712c03e",
+      "archived_sha256": "383598839ee15b67aab8dc416c23de7a3f2239703b05fad3cfee41691712c03e"
+    },
+    "v1-figures/r2-budget-figure.pdf": {
+      "mode": "identical bytes",
+      "actual_sha256": "99e14b4994fe40c355ede0fe36db6104806f7b7092ea133b0e47fafc58d374c7",
+      "archived_sha256": "99e14b4994fe40c355ede0fe36db6104806f7b7092ea133b0e47fafc58d374c7"
+    },
+    "covariance-power/fixed-designs.csv": {
+      "mode": "identical bytes",
+      "actual_sha256": "075b2edda89fb624864041b113b428e88e4a475f34ea9569b0ee0fa60ea86cfd",
+      "archived_sha256": "075b2edda89fb624864041b113b428e88e4a475f34ea9569b0ee0fa60ea86cfd"
+    },
+    "covariance-power/covariance-budget.csv": {
+      "mode": "identical bytes",
+      "actual_sha256": "81a6260ec8797d6a5f0d31e0396b48ff0ccc94c13e683147fc170cfe10d65b75",
+      "archived_sha256": "81a6260ec8797d6a5f0d31e0396b48ff0ccc94c13e683147fc170cfe10d65b75"
+    },
+    "covariance-power/gaussian-power.csv": {
+      "mode": "identical bytes",
+      "actual_sha256": "5ccb81107586b69b0a348554123841017e10769605bf7c9cd060ccfd92ebe041",
+      "archived_sha256": "5ccb81107586b69b0a348554123841017e10769605bf7c9cd060ccfd92ebe041"
+    },
+    "covariance-power/covariance-power.pdf": {
+      "mode": "identical bytes",
+      "actual_sha256": "0b538d4b10252ffe4c79445bf9baf6d9f2568f3a723063cd4e0a28f229ea9380",
+      "archived_sha256": "0b538d4b10252ffe4c79445bf9baf6d9f2568f3a723063cd4e0a28f229ea9380"
+    },
+    "covariance-power/covariance-power.svg": {
+      "mode": "identical bytes",
+      "actual_sha256": "4dd5a49b81b6eee5094c6b181dcc144aeb6d1e362f133962aae05cdde190ba00",
+      "archived_sha256": "4dd5a49b81b6eee5094c6b181dcc144aeb6d1e362f133962aae05cdde190ba00"
+    },
+    "covariance-power/covariance-checks.json": {
+      "mode": "identical bytes",
+      "actual_sha256": "7d68845381d27d81087f44dc68fa8ccd6b5564c5127e305ec11db7c676d6c43a",
+      "archived_sha256": "7d68845381d27d81087f44dc68fa8ccd6b5564c5127e305ec11db7c676d6c43a"
+    }
+  }
+}

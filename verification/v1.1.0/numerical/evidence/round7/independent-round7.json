@@ -1,0 +1,144 @@
+{
+  "python": "3.12.14",
+  "system": "Windows-11-10.0.22631-SP0",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "reportlab": "4.4.9",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "runs": [
+    {
+      "script": "checks/collision_moment_stress.py",
+      "exit": 0,
+      "result": "44 rational cases passed, max normalized shift error = 5.50881164"
+    },
+    {
+      "script": "checks/stieltjes_boundary_check.py",
+      "exit": 0,
+      "result": [
+        {
+          "eta": "1/100",
+          "det": "853/60000",
+          "companion": "67/148",
+          "query_mass_candidate": "2559/4580",
+          "corner": [
+            "49/100",
+            "103/300"
+          ],
+          "positive_companion": true,
+          "companion_in_[1,2]": false
+        },
+        {
+          "eta": "1/10",
+          "det": "11/75",
+          "companion": "-23/58",
+          "query_mass_candidate": "132/139",
+          "corner": [
+            "2/5",
+            "13/30"
+          ],
+          "positive_companion": false,
+          "companion_in_[1,2]": false
+        }
+      ]
+    },
+    {
+      "script": "checks/reader_stieltjes_endpoints.py",
+      "exit": 0,
+      "result": [
+        {
+          "physical_query_mass": "3/4",
+          "companion_rate": "0",
+          "H0": "1/4",
+          "H1": "0",
+          "penalty_at_infinity": "7/4"
+        },
+        {
+          "compact_query_mass": "1/2",
+          "companion_rate": "infinity",
+          "Gram_determinant": "1/96",
+          "reproducer_degree": 0,
+          "penalty_at_infinity": "0",
+          "physical_supremum_attained": false
+        }
+      ]
+    },
+    {
+      "script": "checks/v1-independent-calculations.py",
+      "exit": 0,
+      "result": {
+        "companion_site": "0.6146620504165135219744288",
+        "supporting_quadratic_positive_coefficient": "2.7525928523707018546441275",
+        "finite_distance": "0.24189785013129762785174558",
+        "leading_distance": "0.41294741575873577782597554",
+        "replicates": [
+          106,
+          37
+        ],
+        "limiting_power": "0.29706238745463817056616162",
+        "stieltjes_constant": "10/3",
+        "stieltjes_corner": [
+          "31/63",
+          "12/35"
+        ],
+        "stieltjes_corrected_slack": "1/9387",
+        "stieltjes_old_slack": "-148/9387"
+      }
+    },
+    {
+      "script": "covariance-power/render.py",
+      "exit": 0,
+      "result": ""
+    },
+    {
+      "script": "covariance-power/check.py",
+      "exit": 0,
+      "result": "Metric checks 15; ordered positive minors 3479; exact one-sided lower/upper pairs 96."
+    }
+  ],
+  "comparisons": {
+    "fresh-collision.csv": {
+      "mode": "identical bytes",
+      "actual_sha256": "dbf183fad0ce9ff669f16e31163500df338ed5d91690acd1b45e5f3ac93aef00",
+      "archived_sha256": "dbf183fad0ce9ff669f16e31163500df338ed5d91690acd1b45e5f3ac93aef00"
+    },
+    "fresh-independent.json": {
+      "mode": "identical bytes",
+      "actual_sha256": "86b43624c59b502dd410857883a0b31df8193b1a95db2643f5c4e21b949038e9",
+      "archived_sha256": "86b43624c59b502dd410857883a0b31df8193b1a95db2643f5c4e21b949038e9"
+    },
+    "covariance-power/fixed-designs.csv": {
+      "mode": "identical bytes",
+      "actual_sha256": "075b2edda89fb624864041b113b428e88e4a475f34ea9569b0ee0fa60ea86cfd",
+      "archived_sha256": "075b2edda89fb624864041b113b428e88e4a475f34ea9569b0ee0fa60ea86cfd"
+    },
+    "covariance-power/covariance-budget.csv": {
+      "mode": "identical bytes",
+      "actual_sha256": "81a6260ec8797d6a5f0d31e0396b48ff0ccc94c13e683147fc170cfe10d65b75",
+      "archived_sha256": "81a6260ec8797d6a5f0d31e0396b48ff0ccc94c13e683147fc170cfe10d65b75"
+    },
+    "covariance-power/gaussian-power.csv": {
+      "mode": "identical bytes",
+      "actual_sha256": "5ccb81107586b69b0a348554123841017e10769605bf7c9cd060ccfd92ebe041",
+      "archived_sha256": "5ccb81107586b69b0a348554123841017e10769605bf7c9cd060ccfd92ebe041"
+    },
+    "covariance-power/covariance-power.pdf": {
+      "mode": "identical bytes",
+      "actual_sha256": "0b538d4b10252ffe4c79445bf9baf6d9f2568f3a723063cd4e0a28f229ea9380",
+      "archived_sha256": "0b538d4b10252ffe4c79445bf9baf6d9f2568f3a723063cd4e0a28f229ea9380"
+    },
+    "covariance-power/covariance-power.svg": {
+      "mode": "identical bytes",
+      "actual_sha256": "4dd5a49b81b6eee5094c6b181dcc144aeb6d1e362f133962aae05cdde190ba00",
+      "archived_sha256": "4dd5a49b81b6eee5094c6b181dcc144aeb6d1e362f133962aae05cdde190ba00"
+    },
+    "covariance-power/covariance-checks.json": {
+      "mode": "identical bytes",
+      "actual_sha256": "7d68845381d27d81087f44dc68fa8ccd6b5564c5127e305ec11db7c676d6c43a",
+      "archived_sha256": "7d68845381d27d81087f44dc68fa8ccd6b5564c5127e305ec11db7c676d6c43a"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "historical_sources": "newly generated logs",
+  "first_round_byte_identical": 11,
+  "second_round_byte_identical": 7,
+  "round3_fresh_generators": 3,
+  "round3_diagnostics_abs_tolerance": 5e-15,
+  "round3_diagnostics_rel_tolerance": 5e-14,
+  "round3_checks": {
+    "joint": {
+      "exact_fields": 272,
+      "display_fields": 182,
+      "max_display_abs_error": 0.0
+    },
+    "stieltjes": {
+      "exact_fields": 15,
+      "display_fields": 10,
+      "max_display_abs_error": 0.0
+    },
+    "cubic": {
+      "exact_fields": 91,
+      "display_fields": 0,
+      "max_display_abs_error": 0.0
+    }
+  },
+  "maximum_display_abs_error": 0.0,
+  "comparator_regressions": "one tolerated rounding change and four rejected corruptions"
+}

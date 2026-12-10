@@ -1,0 +1,26 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "reportlab": "4.4.9",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "inputs": {
+    "currentIRF.mat": {
+      "bytes": 27732,
+      "sha256": "0714ef383081ee6ce820bb832a1344282a4fcb7ee28d7513f3d78527f946b23d"
+    },
+    "sampled_decay_counts50to100000_300samples.mat": {
+      "bytes": 3415271,
+      "sha256": "1e0388f75840e3be8738728e6b0206aa53922729af4772702799d5388f0f8d25"
+    },
+    "validationData.xlsx": {
+      "bytes": 2867013,
+      "sha256": "821c46568fd46f2843276c4785447f9c086e89d3bfeea5ee758f88f48fd8a5db"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "h": "1/32",
+    "relative_top_error_over_h": 3.1273414634263337,
+    "physical_root_radius_bound": "4h",
+    "all_exact_checks": "passed"
+  },
+  {
+    "h": "1/128",
+    "relative_top_error_over_h": 3.349642115652465,
+    "physical_root_radius_bound": "4h",
+    "all_exact_checks": "passed"
+  },
+  {
+    "h": "1/1024",
+    "relative_top_error_over_h": 3.4185633881873216,
+    "physical_root_radius_bound": "4h",
+    "all_exact_checks": "passed"
+  },
+  {
+    "h": "1/8192",
+    "relative_top_error_over_h": 3.427318164669657,
+    "physical_root_radius_bound": "4h",
+    "all_exact_checks": "passed"
+  },
+  {
+    "h": "1/65536",
+    "relative_top_error_over_h": 3.4284147352054335,
+    "physical_root_radius_bound": "4h",
+    "all_exact_checks": "passed"
+  }
+]

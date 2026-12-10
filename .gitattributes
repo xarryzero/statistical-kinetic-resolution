@@ -1,0 +1,2 @@
+# Preserve the byte checksums of the distributed files on every platform.
+* -text whitespace=cr-at-eol

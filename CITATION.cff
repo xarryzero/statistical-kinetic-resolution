@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite this version and the accompanying paper."
 type: software
 title: "Global statistical resolution of positive kinetic mixtures under correlated measurements — software and mathematical certificates"
-version: "1.0.0"
+version: "1.1.0"
 license: MIT
 authors:
   - family-names: "Zhang"
@@ -15,7 +15,7 @@ authors:
     orcid: "https://orcid.org/0009-0003-4485-8092"
 keywords: ["kinetic inverse problems", "positive mixtures", "statistical resolution", "correlated measurements", "Lean 4", "reproducible research"]
 repository-code: "https://github.com/xarryzero/statistical-kinetic-resolution"
-doi: "10.5281/zenodo.24756587"
+doi: "10.5281/zenodo.25054755"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24756586"

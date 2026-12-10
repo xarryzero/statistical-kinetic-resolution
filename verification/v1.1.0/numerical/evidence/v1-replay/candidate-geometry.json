@@ -1,0 +1,70 @@
+{
+  "shear": {
+    "physical_brackets": 24,
+    "largest_bracket_width": 1e-18,
+    "global_over_local": 0.4472135954999579,
+    "leading_budget_factor": 5,
+    "limiting_power": 0.2970623874546385
+  },
+  "grids": [
+    {
+      "times": [
+        1,
+        2
+      ],
+      "endpoint_cos2": [
+        "1",
+        "1"
+      ],
+      "Kcrit": "infinity",
+      "B100": 1
+    },
+    {
+      "times": [
+        1,
+        2,
+        3
+      ],
+      "endpoint_cos2": [
+        "6241/6405",
+        "1849/2013"
+      ],
+      "cstar": 0.9583994771877853,
+      "Kcrit": 47.076318872914776,
+      "B100": 1.148743364556744,
+      "attaining_rho": 0.359838222309706,
+      "design_ceiling": 25.5025
+    },
+    {
+      "times": [
+        1,
+        2,
+        4
+      ],
+      "endpoint_cos2": [
+        "3481/3706",
+        "361/442"
+      ],
+      "cstar": 0.9037378388935388,
+      "Kcrit": 19.776595673850473,
+      "B100": 1.8135619886018313,
+      "attaining_rho": 0.6697752918658367,
+      "design_ceiling": 25.5025
+    }
+  ],
+  "singular": {
+    "fixed_diagonal_switch": "1/317",
+    "scaled_budget_limit": "1/1296",
+    "exact_null_vector": [
+      -4,
+      7,
+      -4
+    ],
+    "normalized_raw_witness": [
+      "-1",
+      "1",
+      "11/4"
+    ],
+    "limiting_squared_cost": 16
+  }
+}

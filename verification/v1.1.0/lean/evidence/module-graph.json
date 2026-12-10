@@ -1,0 +1,588 @@
+{
+  "BudgetDistortion": [],
+  "ClusterAtomic": [
+    "ClusterGram",
+    "ClusterRealNodes"
+  ],
+  "ClusterBanachDual": [
+    "ClusterKernelPlan"
+  ],
+  "ClusterBanachPlan": [
+    "CompactEscape"
+  ],
+  "ClusterBanachSlice": [
+    "ClusterBanachTaylor"
+  ],
+  "ClusterBanachTaylor": [
+    "ClusterBanachPlan"
+  ],
+  "ClusterBarrier": [
+    "ClusterMoving",
+    "ClusterExactNodes"
+  ],
+  "ClusterCardinal": [
+    "ClusterRolle"
+  ],
+  "ClusterCertificate": [
+    "ClusterAtomic"
+  ],
+  "ClusterCompactChart": [
+    "ClusterKernelPlan"
+  ],
+  "ClusterDesignDistance": [
+    "ClusterPlan"
+  ],
+  "ClusterDiagonalAverage": [
+    "ClusterDiagonalCriterion"
+  ],
+  "ClusterDiagonalCriterion": [
+    "ClusterDiagonalMinors"
+  ],
+  "ClusterDiagonalGeometry": [
+    "ClusterDiagonalCriterion",
+    "ClusterJetCriterion"
+  ],
+  "ClusterDiagonalMinors": [
+    "EndpointBinet"
+  ],
+  "ClusterDiagonalPhysical": [
+    "ClusterDiagonalGeometry",
+    "ClusterDiagonalAverage"
+  ],
+  "ClusterExactNodes": [
+    "ClusterCertificate"
+  ],
+  "ClusterFactorBounds": [],
+  "ClusterGlobalLower": [
+    "ClusterBarrier"
+  ],
+  "ClusterGram": [
+    "ClusterCardinal",
+    "ClusterFactorBounds"
+  ],
+  "ClusterIntegratedLower": [
+    "ClusterGlobalLower"
+  ],
+  "ClusterJetCriterion": [
+    "ClusterPhysicalSites"
+  ],
+  "ClusterJets": [
+    "ClusterCardinal"
+  ],
+  "ClusterKernelInverse": [
+    "KernelDistance",
+    "ClusterMassInverse"
+  ],
+  "ClusterKernelPlan": [
+    "ClusterBanachSlice",
+    "KernelUpper"
+  ],
+  "ClusterLocalHermite": [
+    "ClusterCardinal"
+  ],
+  "ClusterLocalUpper": [
+    "ClusterRecovery",
+    "ClusterReadings"
+  ],
+  "ClusterMassInverse": [
+    "ClusterPhysicalSites"
+  ],
+  "ClusterMoving": [
+    "ClusterJets"
+  ],
+  "ClusterNodal": [],
+  "ClusterObservedNorm": [
+    "ClusterIntegratedLower",
+    "ClusterRemoteUpper"
+  ],
+  "ClusterPhysicalDistance": [
+    "ClusterRateBasis"
+  ],
+  "ClusterPhysicalSites": [
+    "ClusterSupport"
+  ],
+  "ClusterPlan": [
+    "ClusterStaticDesign",
+    "StaticProjection"
+  ],
+  "ClusterRateBasis": [
+    "ClusterDesignDistance",
+    "PhysicalCollision"
+  ],
+  "ClusterReadings": [
+    "ClusterCardinal"
+  ],
+  "ClusterRealNodes": [
+    "ClusterNodal"
+  ],
+  "ClusterRecovery": [
+    "ClusterAtomic"
+  ],
+  "ClusterRemoteTools": [
+    "ClusterLocalUpper",
+    "ClusterBarrier"
+  ],
+  "ClusterRemoteUpper": [
+    "ClusterRemoteTools"
+  ],
+  "ClusterRolle": [],
+  "ClusterScalarAllocation": [
+    "ClusterCertificate"
+  ],
+  "ClusterScalarExchange": [
+    "ClusterScalarMenu"
+  ],
+  "ClusterScalarFinite": [
+    "ClusterScalarPivot"
+  ],
+  "ClusterScalarKinetic": [
+    "ClusterScalarFinite"
+  ],
+  "ClusterScalarMenu": [
+    "ClusterScalarAllocation"
+  ],
+  "ClusterScalarPivot": [
+    "ClusterScalarExchange"
+  ],
+  "ClusterSchurEnvelope": [
+    "ClusterSchurInverse",
+    "EndpointBoundary"
+  ],
+  "ClusterSchurInverse": [
+    "QuotientMetric",
+    "EndpointCone"
+  ],
+  "ClusterSchurOrthogonal": [
+    "ClusterSchurEnvelope",
+    "ClusterJetCriterion"
+  ],
+  "ClusterSharpDistance": [
+    "ClusterObservedNorm"
+  ],
+  "ClusterSlice": [
+    "EndpointWitness",
+    "ClusterSharpDistance"
+  ],
+  "ClusterStaticDesign": [
+    "ClusterSlice"
+  ],
+  "ClusterSupport": [
+    "ClusterTheoremOne",
+    "EndpointSubgrid"
+  ],
+  "ClusterTheoremOne": [
+    "ClusterPhysicalDistance"
+  ],
+  "CompactEscape": [
+    "MeasuredCone"
+  ],
+  "CompanionSupport": [],
+  "ConeBudget": [
+    "BudgetDistortion"
+  ],
+  "ConeExample": [
+    "SharpTwo"
+  ],
+  "CovarianceRealization": [
+    "SeparationGeometry"
+  ],
+  "CubicAttainment": [
+    "CubicUnique"
+  ],
+  "CubicClip": [],
+  "CubicContact": [],
+  "CubicCritical": [
+    "CubicAttainment"
+  ],
+  "CubicCriticalExpose": [
+    "CubicCriticalRoot"
+  ],
+  "CubicCriticalPhysical": [
+    "CubicCriticalExpose",
+    "ClusterRemoteTools"
+  ],
+  "CubicCriticalRoot": [
+    "CubicCritical"
+  ],
+  "CubicFinite": [
+    "CompactEscape",
+    "CubicContact",
+    "CubicClip"
+  ],
+  "CubicIdent": [
+    "CubicRates"
+  ],
+  "CubicLaw": [
+    "CubicFinite"
+  ],
+  "CubicLimit": [
+    "ConeExample"
+  ],
+  "CubicPhysical": [
+    "CubicLaw",
+    "PhysicalDecision"
+  ],
+  "CubicRates": [
+    "CubicPhysical",
+    "RateCoordinates"
+  ],
+  "CubicUnique": [
+    "CubicIdent"
+  ],
+  "ECTBasis": [
+    "ECTCounterexample"
+  ],
+  "ECTCounterexample": [
+    "ClusterJetCriterion",
+    "KernelDesign"
+  ],
+  "EndpointAnchored": [
+    "EndpointOrientation"
+  ],
+  "EndpointAngle": [
+    "EndpointCone"
+  ],
+  "EndpointAperture": [
+    "ConeBudget"
+  ],
+  "EndpointBinet": [],
+  "EndpointBoundary": [
+    "EndpointRaw"
+  ],
+  "EndpointCompact": [
+    "EndpointAnchored"
+  ],
+  "EndpointCone": [
+    "EndpointBoundary"
+  ],
+  "EndpointContacts": [
+    "ExponentialConfluence"
+  ],
+  "EndpointFace": [
+    "EndpointContacts",
+    "ConeBudget"
+  ],
+  "EndpointIdentification": [
+    "EndpointRealization"
+  ],
+  "EndpointInverse": [
+    "EndpointPrescribed",
+    "EndpointCompact"
+  ],
+  "EndpointNormalization": [
+    "StieltjesAxis",
+    "KernelMeasurement"
+  ],
+  "EndpointOneSurplus": [
+    "EndpointPhysicalFace",
+    "NormConeDual"
+  ],
+  "EndpointOrientation": [
+    "EndpointContacts"
+  ],
+  "EndpointPhysical": [
+    "EndpointSubgrid",
+    "EndpointAperture"
+  ],
+  "EndpointPhysicalFace": [
+    "EndpointRayMinimum"
+  ],
+  "EndpointPrescribed": [
+    "EndpointAnchored",
+    "EndpointFace"
+  ],
+  "EndpointProjection": [
+    "EndpointBinet"
+  ],
+  "EndpointRaw": [
+    "EndpointPhysical",
+    "EndpointWitness"
+  ],
+  "EndpointRayMinimum": [
+    "EndpointFace",
+    "EndpointSlice"
+  ],
+  "EndpointRealization": [
+    "EndpointInverse",
+    "EndpointPhysical",
+    "CovarianceRealization"
+  ],
+  "EndpointSecant": [
+    "EndpointAperture"
+  ],
+  "EndpointSlice": [
+    "EndpointCone",
+    "ExponentialConfluence"
+  ],
+  "EndpointSubgrid": [
+    "EndpointCompact",
+    "EndpointProjection"
+  ],
+  "EndpointSupportBudget": [
+    "EndpointWhitening",
+    "EndpointAngle"
+  ],
+  "EndpointThree": [
+    "EndpointAperture"
+  ],
+  "EndpointWhitening": [
+    "EndpointOneSurplus",
+    "ClusterRateBasis"
+  ],
+  "EndpointWitness": [
+    "EndpointSubgrid"
+  ],
+  "EndpointWorstDesign": [
+    "EndpointRaw",
+    "EndpointBoundary"
+  ],
+  "ExponentialConfluence": [],
+  "GaussianBudgetPhysical": [
+    "GaussianObserved",
+    "GaussianQuantile"
+  ],
+  "GaussianContinuity": [
+    "GaussianDecision"
+  ],
+  "GaussianCoordinates": [
+    "GaussianContinuity",
+    "GaussianExperiment",
+    "GaussianThreshold",
+    "PhysicalDecision"
+  ],
+  "GaussianDecision": [],
+  "GaussianExperiment": [
+    "GaussianDecision",
+    "SeparationGeometry"
+  ],
+  "GaussianIsotropy": [
+    "GaussianReplication"
+  ],
+  "GaussianObserved": [
+    "GaussianIsotropy",
+    "GaussianCoordinates"
+  ],
+  "GaussianQuantile": [
+    "GaussianCoordinates"
+  ],
+  "GaussianReplication": [
+    "GaussianContinuity"
+  ],
+  "GaussianTail": [
+    "GaussianDecision"
+  ],
+  "GaussianThreshold": [
+    "GaussianDecision"
+  ],
+  "KernelBarrier": [
+    "KernelMoving"
+  ],
+  "KernelCoordinates": [
+    "KernelNaturalLower",
+    "ClusterCompactChart"
+  ],
+  "KernelDesign": [
+    "KernelPhysical",
+    "KernelUpper",
+    "ClusterBanachTaylor"
+  ],
+  "KernelDistance": [
+    "KernelCoordinates"
+  ],
+  "KernelGlobal": [
+    "KernelBarrier"
+  ],
+  "KernelLocal": [
+    "KernelTransfer",
+    "ClusterRecovery"
+  ],
+  "KernelMeasurement": [
+    "KernelGlobal",
+    "ClusterIntegratedLower"
+  ],
+  "KernelMoving": [
+    "ClusterLocalHermite",
+    "ClusterMoving"
+  ],
+  "KernelNaturalLower": [
+    "KernelDesign"
+  ],
+  "KernelPhysical": [
+    "KernelMeasurement"
+  ],
+  "KernelReference": [
+    "KernelLocal"
+  ],
+  "KernelRemote": [
+    "KernelReference",
+    "ClusterRemoteTools"
+  ],
+  "KernelSurrogate": [
+    "KernelBarrier",
+    "ClusterReadings"
+  ],
+  "KernelTransfer": [
+    "KernelSurrogate"
+  ],
+  "KernelUpper": [
+    "KernelRemote",
+    "KernelMeasurement"
+  ],
+  "LocalRankBlind": [
+    "ClusterBanachTaylor",
+    "ClusterRemoteTools"
+  ],
+  "MeasuredCone": [
+    "NormConeDual"
+  ],
+  "NormConeDual": [],
+  "OddResponse": [
+    "TwoReadings"
+  ],
+  "OddWeighted": [
+    "OddResponse"
+  ],
+  "PhysicalCollision": [
+    "MeasuredCone",
+    "ClusterCardinal",
+    "PhysicalMomentModel"
+  ],
+  "PhysicalDecision": [
+    "PhysicalCollision",
+    "SeparationGeometry",
+    "GaussianExperiment"
+  ],
+  "PhysicalLimit": [
+    "SharpLimit",
+    "RateCoordinates"
+  ],
+  "PhysicalMetricTransport": [
+    "ClusterRateBasis",
+    "QuotientMetric",
+    "ClusterSchurEnvelope",
+    "EndpointAngle"
+  ],
+  "PhysicalMomentModel": [
+    "RateCoordinates"
+  ],
+  "PoissonWindow": [],
+  "QuotientMetric": [
+    "ConeBudget"
+  ],
+  "RateCoordinates": [],
+  "ReferenceCalibration": [
+    "GaussianReplication",
+    "GaussianCoordinates"
+  ],
+  "ReplicationAsymptotics": [
+    "GaussianBudgetPhysical"
+  ],
+  "Round5Alignment": [
+    "SingularRates"
+  ],
+  "Round7Contact": [
+    "Round7Interfaces",
+    "CubicCriticalPhysical"
+  ],
+  "Round7Interfaces": [
+    "ClusterRecovery",
+    "CompanionSupport"
+  ],
+  "Round7SharpAnchor": [
+    "ClusterRemoteTools",
+    "ClusterAtomic",
+    "KernelTransfer"
+  ],
+  "SeparationGeometry": [],
+  "SharpLimit": [
+    "SharpTwo"
+  ],
+  "SharpTwo": [
+    "TwoReadings"
+  ],
+  "SingularBudget": [
+    "SingularMetric"
+  ],
+  "SingularFixed": [
+    "SingularBudget",
+    "SingularRates"
+  ],
+  "SingularJoint": [
+    "SingularRecovery"
+  ],
+  "SingularMetric": [
+    "ConeExample"
+  ],
+  "SingularRates": [
+    "SingularJoint",
+    "RateCoordinates"
+  ],
+  "SingularRecovery": [
+    "SingularMetric"
+  ],
+  "StaticProjection": [
+    "CompactEscape"
+  ],
+  "StieltjesAddedPoint": [
+    "StieltjesTimeCompact"
+  ],
+  "StieltjesAxis": [
+    "StieltjesAddedPoint"
+  ],
+  "StieltjesCompact": [
+    "StieltjesDeficit"
+  ],
+  "StieltjesDeficit": [
+    "StieltjesEndpoint"
+  ],
+  "StieltjesDesign": [
+    "StieltjesPhysical"
+  ],
+  "StieltjesEndpoint": [
+    "StieltjesDesign"
+  ],
+  "StieltjesGram": [
+    "StieltjesMoments"
+  ],
+  "StieltjesLift": [
+    "StieltjesMoments",
+    "ClusterRealNodes"
+  ],
+  "StieltjesMoments": [],
+  "StieltjesPerturb": [
+    "ConeExample"
+  ],
+  "StieltjesPerturbMatrix": [
+    "StieltjesPerturbPoly"
+  ],
+  "StieltjesPerturbPole": [
+    "StieltjesPerturb",
+    "ClusterGram"
+  ],
+  "StieltjesPerturbPoly": [
+    "StieltjesPerturbPole",
+    "StieltjesGram"
+  ],
+  "StieltjesPerturbRaw": [
+    "StieltjesPerturbMatrix"
+  ],
+  "StieltjesPerturbSupport": [
+    "StieltjesPerturbRaw"
+  ],
+  "StieltjesPhysical": [
+    "StieltjesPerturbSupport",
+    "StieltjesLift",
+    "StieltjesUnique",
+    "ClusterRemoteTools"
+  ],
+  "StieltjesTimeCompact": [
+    "StieltjesCompact"
+  ],
+  "StieltjesUnique": [
+    "StieltjesGram"
+  ],
+  "TwoReadings": [],
+  "WindowConfidence": [
+    "CompactEscape"
+  ]
+}

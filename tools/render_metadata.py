@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 
 TITLE="Global statistical resolution of positive kinetic mixtures under correlated measurements"
 SOFTWARE=TITLE+" — software and mathematical certificates"
-VERSION="1.0.0"
+VERSION="1.1.0"
 PEOPLE=[("Kaizhe","Zhang","School of Energy and Environment, City University of Hong Kong, Hong Kong SAR, China","0009-0007-5676-122X"),
         ("Mingkang","Zhao","School of Physics and Astronomy, Sun Yat-sen University, China","0009-0003-4485-8092")]
 FIELDS=("repository_url","software_version_doi","software_concept_doi","paper_doi","arxiv_id")
@@ -46,12 +46,18 @@ def render(data,template):
     if data["software_version_doi"]: cff.append("doi: "+fmt(data["software_version_doi"]))
     if data["software_concept_doi"]:
         cff.extend(["identifiers:","  - type: doi","    value: "+fmt(data["software_concept_doi"]),"    description: "+fmt("Concept DOI covering all versions of this software")])
+    if data["paper_doi"]:
+        cff.extend(["preferred-citation:", "  type: article", "  title: " + fmt(TITLE),
+                    "  doi: " + fmt(data["paper_doi"]), "  year: 2026", "  authors:"])
+        for given, family, affiliation, orcid in PEOPLE:
+            cff.extend(["    - family-names: " + fmt(family), "      given-names: " + fmt(given),
+                        "      affiliation: " + fmt(affiliation), "      orcid: " + fmt("https://orcid.org/" + orcid)])
     related=[{"identifier":"10.5281/zenodo.24566956","relation":"references"},{"identifier":"10.1371/journal.pone.0169337","relation":"references"},
              {"identifier":KAYE,"relation":"requires"},{"identifier":NMR,"relation":"requires"}]
     if data["repository_url"]: related.append({"identifier":data["repository_url"].rstrip("/")+"/tree/v"+VERSION,"relation":"isIdenticalTo"})
     if data["paper_doi"]: related.append({"identifier":data["paper_doi"],"relation":"isSupplementTo"})
     if data["arxiv_id"]: related.append({"identifier":"https://arxiv.org/abs/"+data["arxiv_id"],"relation":"isSupplementTo"})
-    zen={"title":SOFTWARE,"version":VERSION,"upload_type":"software","license":"mit","access_right":"open","description":"Lean 4 proofs, numerical certificates and reproduction scripts accompanying the seven results on positive kinetic mixtures, correlated measurements and experimental budgets. The archive includes checksum-verified retrieval of third-party data.","creators":authors,"keywords":KEYWORDS,"related_identifiers":related}
+    zen={"title":SOFTWARE,"version":VERSION,"upload_type":"software","license":"mit","access_right":"open","description":"Lean 4 proofs, numerical certificates, editable plots and reproducibility scripts for statistical resolution of positive kinetic mixtures under correlated measurements. Version 1.1.0 includes 181 Lean files, 932 explicit theorem or lemma declarations and 1,776 kernel theorem constants.","creators":authors,"keywords":KEYWORDS,"related_identifiers":related}
     if data["software_version_doi"] or data["software_concept_doi"]:
         zen["notes"]=" ".join(label+": https://doi.org/"+data[key]+"." for label,key in [("Software version DOI","software_version_doi"),("Software concept DOI","software_concept_doi")] if data[key])
     links=[]

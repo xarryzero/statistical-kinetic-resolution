@@ -1,10 +1,10 @@
 {
   "title": "Global statistical resolution of positive kinetic mixtures under correlated measurements — software and mathematical certificates",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "upload_type": "software",
   "license": "mit",
   "access_right": "open",
-  "description": "Lean 4 proofs, numerical certificates and reproduction scripts accompanying the seven results on positive kinetic mixtures, correlated measurements and experimental budgets. The archive includes checksum-verified retrieval of third-party data.",
+  "description": "Lean 4 proofs, numerical certificates, editable plots and reproducibility scripts for statistical resolution of positive kinetic mixtures under correlated measurements. Version 1.1.0 includes 181 Lean files, 932 explicit theorem or lemma declarations and 1,776 kernel theorem constants.",
   "creators": [
     {
       "name": "Zhang, Kaizhe",
@@ -43,13 +43,17 @@
       "relation": "requires"
     },
     {
-      "identifier": "https://github.com/xarryzero/statistical-kinetic-resolution/tree/v1.0.0",
+      "identifier": "https://github.com/xarryzero/statistical-kinetic-resolution/tree/v1.1.0",
       "relation": "isIdenticalTo"
     },
     {
       "identifier": "10.5281/zenodo.24756333",
       "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.04465v2",
+      "relation": "isSupplementTo"
     }
   ],
-  "notes": "Software version DOI: https://doi.org/10.5281/zenodo.24756587. Software concept DOI: https://doi.org/10.5281/zenodo.24756586."
+  "notes": "Software version DOI: https://doi.org/10.5281/zenodo.25054755. Software concept DOI: https://doi.org/10.5281/zenodo.24756586."
 }

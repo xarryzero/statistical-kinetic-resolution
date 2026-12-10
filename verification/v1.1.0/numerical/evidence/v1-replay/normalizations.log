@@ -1,0 +1,4 @@
+Stieltjes: endpoint=10/3; slacks=1/9387/-148/9387; irregular affine invariance=exact
+Theorem 6 physical reference=(Fraction(58, 153), Fraction(23, 98)); exponential Taylor chain and factorials=exact; nested gap chart error/h=0.995
+Relative Schur covariance identity=1/2; worst squared-distance ratio at c=0,K=4=25/16
+Gaussian: finite distance=0.2418978501, leading distance=0.4129474158; vector repetitions=106/37
